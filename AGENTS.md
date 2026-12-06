@@ -18,3 +18,5 @@ Este repositorio es la fuente de verdad de los datos curriculares y los programa
 6. Describa qué cambió y por qué. No atribuya aprobación institucional a propuestas o ediciones sin respaldo; el original aprobado de `CLIE` conserva su carácter histórico.
 
 Consulte `README.md` para los comandos de generación y la estructura del repositorio.
+
+Contrato operativo y dependencias: [CONTEXT.md](CONTEXT.md).
