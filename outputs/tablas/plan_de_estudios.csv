@@ -117,12 +117,12 @@ SCF0806,8,EE0806,Máquinas y mecanismos,Teórico,EE0706,,3,4,5
 SCF0807,8,EE8807,Aplicaciones de sistemas embebidos,Teórico - Práctico,EE0705,,3,4,5
 SCF0808,8,EE8808,Fundamentos de ciberseguridad,Teórico,,EE8807,1,2,1
 SCF0901,9,EE8901,Modelado numérico y simulación computacional,Teórico - Práctico,EE0707; EE8104,,3,4,5
-SCF0902,9,EE8902,Aplicaciones de circuitos integrados,Teórico - Práctico,EE0805,,2,3,3
+SCF0902,9,EE0902,Aplicaciones de circuitos integrados,Teórico - Práctico,EE0805,,2,3,3
 SCF0903,9,EE8903,Aplicaciones de Inteligencia Artificial,Teórico - Práctico,EE8807,,3,4,5
 SCF0905,9,EE1101,Seminario de graduación I,Teórico - Práctico,EE0701,,3,4,5
 SCF0906,9,EE8906,Robótica,Teórico - Práctico,EE0806,EE8907,3,4,5
 SCF0907,9,EE8907,Automatización y digitalización industrial,Teórico - Práctico,EE8807,,3,4,5
-SCF1001,10,EE9001,Taller de integración de sistemas,Práctico,EE8901; EE8902,,2,4,2
+SCF1001,10,EE9001,Taller de integración de sistemas,Práctico,EE8901; EE0902,,2,4,2
 SCF1002,10,EE9002,Diseño de interfaces humano-máquina,Teórico - Práctico,,EE9001,3,4,5
 SCF1005,10,EE1102,Seminario de graduación II,No aplica,EE1101,,4,0,12
 SCF1007,10,EE9007,Visión de máquina,Teórico - Práctico,,EE8907,3,4,5
