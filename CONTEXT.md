@@ -3,6 +3,7 @@
 One job: maintain current curricular definitions and generate their products.
 
 ## Inputs
+- Reference for recovered design intent: [CHAT_CONTEXT.md](CHAT_CONTEXT.md).
 - Working: `inputs/cursos/` (select the CSVs and course IDs relevant to the task).
 - Reference: `AGENTS.md`, `README.md`, `inputs/saberes/`, and the selected
   bibliography under `inputs/bibliografias/` when the task needs them.
