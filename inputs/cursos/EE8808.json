@@ -1,0 +1,199 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE8808",
+  "nombre": "Fundamentos de ciberseguridad",
+  "creditos": 1,
+  "ubicaciones": [
+    {
+      "plan": "SCF",
+      "area": "SCF",
+      "semestre": 8,
+      "fila": 8,
+      "modalidad": "obligatorio",
+      "horasTeoria": 2,
+      "horasPractica": 0,
+      "requisitos": [],
+      "correquisitos": [
+        "EE8807"
+      ],
+      "saberes": [
+        {
+          "codSaber": [
+            "CIS"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 0,
+      "electivo": 0,
+      "asistencia": 0,
+      "suficiencia": 1,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Comprender los principios fundamentales de la ciberseguridad aplicados al diseño y desarrollo de sistemas ciberfísicos."
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Aplicar medidas de ciberseguridad en el diseño de sistemas ciberfísicos, garantizando la protección de datos y la integridad de las aplicaciones."
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Implementar protocolos de seguridad en sistemas ciberfísicos, asegurando la confiabilidad y resiliencia de los dispositivos y redes"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Desarrollar soluciones de protección mediante programación y criptografía, aplicando técnicas de cifrado, automatización de tareas de seguridad y herramientas para la detección y mitigación de riesgos"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Introducción a la ciberseguridad",
+      "subtemas": [
+        "Historia y evolución de la ciberseguridad",
+        "Principios básicos de ciberseguridad",
+        "Importancia de la ciberseguridad en el mundo actual"
+      ]
+    },
+    {
+      "tema": "Redes y protocolos",
+      "subtemas": [
+        "Tipos de redes (LAN, WAN, MAN)",
+        "Protocolos de comunicación (TCP/IP, HTTP, HTTPS, MQTT)",
+        "Seguridad en redes: firewalls y sistemas de detección de intrusos (IDS/IPS)"
+      ]
+    },
+    {
+      "tema": "Programación para la ciberseguridad",
+      "subtemas": [
+        "Scripts y automatización para la seguridad informática",
+        "Ejercicios prácticos de programación para detectar y mitigar vulnerabilidades"
+      ]
+    },
+    {
+      "tema": "Amenazas y vulnerabilidades",
+      "subtemas": [
+        "Tipos de amenazas (malware, phishing, ataques DDoS)",
+        "Análisis de vulnerabilidades y gestión de parches",
+        "Uso de software antivirus y antimalware"
+      ]
+    },
+    {
+      "tema": "Criptografía",
+      "subtemas": [
+        "Fundamentos de criptografía (simétrica y asimétrica)",
+        "Aplicaciones prácticas del cifrado en la protección de datos",
+        "Implementación de técnicas de cifrado en proyectos prácticos"
+      ]
+    },
+    {
+      "tema": "Seguridad en redes",
+      "subtemas": [
+        "Configuración y gestión de firewalls",
+        "Seguridad en redes inalámbricas (WPA2, WPA3)",
+        "Control de acceso y autenticación multifactor (MFA)"
+      ]
+    },
+    {
+      "tema": "Seguridad en aplicaciones",
+      "subtemas": [
+        "Desarrollo seguro de software (principios y prácticas)",
+        "Pruebas de penetración y análisis de seguridad en aplicaciones web",
+        "Herramientas y técnicas para asegurar aplicaciones"
+      ]
+    },
+    {
+      "tema": "Gestión de incidentes",
+      "subtemas": [
+        "Respuesta a incidentes de ciberseguridad",
+        "Recuperación y análisis forense",
+        "Estudios de caso de incidentes reales y lecciones aprendidas"
+      ]
+    },
+    {
+      "tema": "Cumplimiento y normativas",
+      "subtemas": [
+        "Normativas y estándares de ciberseguridad (ISO 27001, GDPR)",
+        "Políticas de seguridad y su implementación",
+        "Evaluación de cumplimiento y auditorías de seguridad"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán clases magistrales con material audiovisual y discusión en grupo sobre conceptos fundamentales de ciberseguridad."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Desarrollarán proyectos integradores que fomenten la colaboración y el aprendizaje interdisciplinario, permitiéndoles trabajar en equipos para abordar problemas complejos e integrar conocimientos de diferentes áreas de la ciberseguridad."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Resolverán ejercicios de diagnóstico y autoevaluación relacionados con vulnerabilidades, criptografía y cumplimiento normativo, para monitorear su progreso en la identificación de amenazas, el uso de técnicas de cifrado y la aplicación de estándares de seguridad."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Realizarán pruebas de penetración controladas sobre aplicaciones y servicios simulados, con el fin de identificar vulnerabilidades, aplicar técnicas de análisis y proponer soluciones basadas en buenas prácticas de desarrollo seguro."
+    },
+    {
+      "consecutivo": 5,
+      "metodologia": "Llevarán a cabo actividades de investigación orientadas a fomentar el pensamiento crítico y la capacidad de análisis, investigando nuevas amenazas y técnicas de ciberseguridad para mantenerse actualizados con las últimas tendencias del sector."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "stallings2018",
+        "stuttard2011",
+        "stallings2013",
+        "erickson2008"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "HEV0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE0705",
+        "CA0205"
+      ],
+      "despues": [
+        "EE8903"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE8808",
+      "nombre": ""
+    }
+  ]
+}

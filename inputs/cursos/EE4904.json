@@ -1,0 +1,190 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE4904",
+  "nombre": "Laboratorio de refrigeración y aire acondicionado",
+  "creditos": 1,
+  "ubicaciones": [
+    {
+      "plan": "INS",
+      "area": "INS",
+      "semestre": 9,
+      "fila": 4,
+      "modalidad": "obligatorio",
+      "horasTeoria": 0,
+      "horasPractica": 2,
+      "requisitos": [],
+      "correquisitos": [
+        "EE4903"
+      ],
+      "saberes": [
+        {
+          "codSaber": [
+            "IEM",
+            "MET"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 1,
+      "electivo": 0,
+      "asistencia": 1,
+      "suficiencia": 0,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Aplicar principios y técnicas de refrigeración y aire acondicionado mediante prácticas experimentales, orientadas al análisis, operación y evaluación de sistemas reales, promoviendo la eficiencia energética, el confort térmico y la sostenibilidad"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Analizar los componentes principales de los sistemas de refrigeración y aire acondicionado en condiciones reales"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Aplicar métodos experimentales para evaluar el desempeño de sistemas de refrigeración y aire acondicionado"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Diagnosticar fallas en sistemas de refrigeración y aire acondicionado mediante herramientas y procedimientos técnicos"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Implementar prácticas de mantenimiento preventivo y correctivo en equipos de refrigeración y aire acondicionado"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Componentes básicos de un sistema de refrigeración real",
+      "subtemas": []
+    },
+    {
+      "tema": "Funcionamiento y fallas principales de compresores de pistón y tornillo",
+      "subtemas": []
+    },
+    {
+      "tema": "Ajuste de controles de presión y temperatura",
+      "subtemas": []
+    },
+    {
+      "tema": "Procedimientos para hacer vacío y cargar refrigerante por el lado de baja",
+      "subtemas": []
+    },
+    {
+      "tema": "Aplicación práctica de carga de refrigerante en sistemas reales",
+      "subtemas": []
+    },
+    {
+      "tema": "Operación y medición de parámetros en paneles de refrigeración",
+      "subtemas": []
+    },
+    {
+      "tema": "Simulación de fallas en sistemas de refrigeración y análisis de parámetros",
+      "subtemas": []
+    },
+    {
+      "tema": "Procedimientos de recuperación de refrigerante y normativa ambiental",
+      "subtemas": []
+    },
+    {
+      "tema": "Diagnóstico y solución de fallas en sistemas comerciales e industriales",
+      "subtemas": []
+    },
+    {
+      "tema": "Laboratorio de aire acondicionado: diagnóstico y medición de desempeño",
+      "subtemas": []
+    },
+    {
+      "tema": "Mantenimiento preventivo y correctivo en sistemas de refrigeración y aire acondicionado",
+      "subtemas": []
+    },
+    {
+      "tema": "Estudio de casos sobre fallas en refrigeración y aire acondicionado",
+      "subtemas": []
+    },
+    {
+      "tema": "Optimización del rendimiento energético en sistemas de refrigeración",
+      "subtemas": []
+    },
+    {
+      "tema": "Evaluación del desempeño de un sistema de agua helada",
+      "subtemas": []
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Analizarán el ciclo de refrigeración en sistemas reales y didácticos."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Evaluarán el desempeño de los componentes principales de un sistema de refrigeración y aire acondicionado."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Diagnosticarán fallas en compresores, controles de presión y temperatura, y tuberías."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Aplicarán procedimientos de carga, recuperación y mantenimiento de refrigerantes."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "arora2010refrigeration",
+        "minambiente2014manual",
+        "pita2018air",
+        "dossat1996refrigeration",
+        "ashrae2021fundamentals"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "OMR0",
+        "JAC0",
+        "JGC0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE0407",
+        "CM4108",
+        "EE0607",
+        "EE0707"
+      ],
+      "despues": [
+        "EE1501"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE4904",
+      "nombre": ""
+    }
+  ]
+}

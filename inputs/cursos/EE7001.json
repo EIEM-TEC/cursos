@@ -1,0 +1,195 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE7001",
+  "nombre": "Gestión del ciclo de vida de la aeronave",
+  "creditos": 2,
+  "ubicaciones": [
+    {
+      "plan": "AER",
+      "area": "AER",
+      "semestre": 10,
+      "fila": 1,
+      "modalidad": "obligatorio",
+      "horasTeoria": 3,
+      "horasPractica": 0,
+      "requisitos": [
+        "EE6901",
+        "EE6908"
+      ],
+      "correquisitos": [],
+      "saberes": [
+        {
+          "codSaber": [
+            "GCA"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 0,
+      "electivo": 0,
+      "asistencia": 0,
+      "suficiencia": 1,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Gestionar el ciclo de vida de las aeronaves, optimizando su mantenimiento y eficiencia operativa, a través del análisis de estrategias de gestión, regulaciones aeronáuticas y metodologías de mantenimiento"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Analizar las etapas del ciclo de vida de una aeronave, identificando su impacto en la operación y mantenimiento"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Evaluar metodologías de mantenimiento aeronáutico y estrategias para la optimización su eficiencia"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Aplicar regulaciones y normativas aeronáuticas en la gestión de mantenimiento y operación de aeronaves"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Integrar herramientas de gestión para la toma de decisiones en el mantenimiento de aeronaves"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Introducción a la gestión del ciclo de vida de la aeronave",
+      "subtemas": [
+        "Concepto de ciclo de vida de la aeronave",
+        "Etapas del ciclo de vida de la aeronave",
+        "Importancia en la seguridad y operatividad"
+      ]
+    },
+    {
+      "tema": "Estrategias de mantenimiento aeronáutico",
+      "subtemas": [
+        "Tipos de mantenimiento: preventivo, correctivo y predictivo",
+        "Programación de revisiones y recursos",
+        "Estrategias de planificación eficiente",
+        "Optimización de procesos de mantenimiento"
+      ]
+    },
+    {
+      "tema": "Normativas y regulaciones en la gestión de aeronaves",
+      "subtemas": [
+        "Legislación nacional e internacional",
+        "Certificación y estándares de mantenimiento"
+      ]
+    },
+    {
+      "tema": "Análisis del costo del ciclo de vida",
+      "subtemas": [
+        "Introducción al LCCA (Life Cycle Cost Analysis)",
+        "Componentes del costo del ciclo de vida",
+        "Metodologías de cálculo (método del valor presente neto, tasa interna de retorno, retorno de inversión, Woodward)",
+        "Norma IEC 60300-3-3: guía de aplicación del cálculo del costo del ciclo de vida útil"
+      ]
+    },
+    {
+      "tema": "Enfoque INCOSE y pensamiento sistémico",
+      "subtemas": [
+        "Introducción a INCOSE y su relevancia en sistemas complejos",
+        "Principios del enfoque de sistemas aplicados al ciclo de vida",
+        "Relación entre ingeniería de sistemas y gestión del ciclo de vida"
+      ]
+    },
+    {
+      "tema": "Aplicación de tecnologías en la optimización del mantenimiento",
+      "subtemas": [
+        "Digitalización y mantenimiento basado en datos",
+        "Uso de software especializado en mantenimiento aeronáutico"
+      ]
+    },
+    {
+      "tema": "Herramientas computacionales en la gestión de aeronaves",
+      "subtemas": [
+        "Software de simulación y análisis",
+        "Aplicaciones en la planificación y control de mantenimiento"
+      ]
+    },
+    {
+      "tema": "Estudio de casos en mantenimiento y operación de aeronaves",
+      "subtemas": [
+        "Casos reales de optimización de mantenimiento",
+        "Aplicación de estrategias exitosas"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán clases magistrales con material audiovisual y discusión en grupo sobre conceptos de gestión del ciclo de vida de aeronaves"
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Analizarán los requisitos del sistema de mantenimiento aeronáutico."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Evaluarán distintas configuraciones y estrategias de mantenimiento."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Aplicarán normativas aeronáuticas en la planificación de mantenimiento."
+    },
+    {
+      "consecutivo": 5,
+      "metodologia": "Optimizarán la eficiencia operativa de aeronaves mediante herramientas de gestión."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "Kinnison2012",
+        "Moir2012",
+        "FederalAviation2018",
+        "Woodward1997",
+        "incose2023"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "CPS0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE6808",
+        "EE6901",
+        "EE6908"
+      ],
+      "despues": []
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE7001",
+      "nombre": ""
+    }
+  ]
+}

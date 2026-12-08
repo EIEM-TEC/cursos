@@ -1,0 +1,946 @@
+{
+  "$schema": "../schemas/externos.schema.json",
+  "version": 2,
+  "cursos": [
+    {
+      "codigo": "MA0101",
+      "nombre": "Matemática general",
+      "creditos": 2,
+      "ubicaciones": [
+        {
+          "plan": "TRC",
+          "area": "CIB",
+          "semestre": 0,
+          "fila": 1,
+          "modalidad": "obligatorio",
+          "horasTeoria": 5,
+          "horasPractica": 0,
+          "requisitos": [],
+          "correquisitos": [],
+          "saberes": [
+            {
+              "codSaber": [
+                "MAT"
+              ]
+            }
+          ]
+        }
+      ],
+      "equivalencias": [
+        {
+          "codigo": "MA0101",
+          "nombre": ""
+        }
+      ]
+    },
+    {
+      "codigo": "CI0205",
+      "nombre": "Prueba avanzada de inglés",
+      "creditos": 0,
+      "ubicaciones": [
+        {
+          "plan": "TRC",
+          "area": "CYD",
+          "semestre": 0,
+          "fila": 2,
+          "modalidad": "obligatorio",
+          "horasTeoria": 0,
+          "horasPractica": 0,
+          "requisitos": [],
+          "correquisitos": [],
+          "saberes": [
+            {
+              "codSaber": [
+                "ING"
+              ]
+            }
+          ]
+        }
+      ],
+      "equivalencias": [
+        {
+          "codigo": "CI0205",
+          "nombre": ""
+        }
+      ]
+    },
+    {
+      "codigo": "MA1102",
+      "nombre": "Cálculo diferencial e integral",
+      "creditos": 4,
+      "ubicaciones": [
+        {
+          "plan": "TRC",
+          "area": "CIB",
+          "semestre": 1,
+          "fila": 1,
+          "modalidad": "obligatorio",
+          "horasTeoria": 5,
+          "horasPractica": 0,
+          "requisitos": [
+            "MA0101"
+          ],
+          "correquisitos": [],
+          "saberes": [
+            {
+              "codSaber": [
+                "MAT"
+              ]
+            }
+          ]
+        }
+      ],
+      "equivalencias": [
+        {
+          "codigo": "MA1102",
+          "nombre": ""
+        }
+      ]
+    },
+    {
+      "codigo": "FI1101",
+      "nombre": "Física general I",
+      "creditos": 3,
+      "ubicaciones": [
+        {
+          "plan": "TRC",
+          "area": "CIB",
+          "semestre": 1,
+          "fila": 2,
+          "modalidad": "obligatorio",
+          "horasTeoria": 4,
+          "horasPractica": 0,
+          "requisitos": [],
+          "correquisitos": [
+            "MA1102"
+          ],
+          "saberes": [
+            {
+              "codSaber": [
+                "FIS"
+              ]
+            }
+          ]
+        }
+      ],
+      "equivalencias": [
+        {
+          "codigo": "FI1101",
+          "nombre": ""
+        }
+      ]
+    },
+    {
+      "codigo": "FI1201",
+      "nombre": "Laboratorio de física general I",
+      "creditos": 1,
+      "ubicaciones": [
+        {
+          "plan": "TRC",
+          "area": "CIB",
+          "semestre": 1,
+          "fila": 3,
+          "modalidad": "obligatorio",
+          "horasTeoria": 0,
+          "horasPractica": 2,
+          "requisitos": [],
+          "correquisitos": [
+            "FI1101"
+          ],
+          "saberes": [
+            {
+              "codSaber": [
+                "FIS"
+              ]
+            }
+          ]
+        }
+      ],
+      "equivalencias": [
+        {
+          "codigo": "FI2201",
+          "nombre": ""
+        }
+      ]
+    },
+    {
+      "codigo": "QU1902",
+      "nombre": "Fundamentos de química",
+      "creditos": 4,
+      "ubicaciones": [
+        {
+          "plan": "TRC",
+          "area": "CIB",
+          "semestre": 1,
+          "fila": 4,
+          "modalidad": "obligatorio",
+          "horasTeoria": 5,
+          "horasPractica": 0,
+          "requisitos": [],
+          "correquisitos": [],
+          "saberes": [
+            {
+              "codSaber": [
+                "QUI"
+              ]
+            }
+          ]
+        }
+      ],
+      "equivalencias": [
+        {
+          "codigo": "QU1902",
+          "nombre": ""
+        }
+      ]
+    },
+    {
+      "codigo": "CI1106",
+      "nombre": "Comunicación escrita",
+      "creditos": 2,
+      "ubicaciones": [
+        {
+          "plan": "TRC",
+          "area": "CYD",
+          "semestre": 1,
+          "fila": 6,
+          "modalidad": "obligatorio",
+          "horasTeoria": 3,
+          "horasPractica": 0,
+          "requisitos": [],
+          "correquisitos": [],
+          "saberes": [
+            {
+              "codSaber": [
+                "COE"
+              ]
+            }
+          ]
+        }
+      ],
+      "equivalencias": [
+        {
+          "codigo": "CI1106",
+          "nombre": ""
+        }
+      ]
+    },
+    {
+      "codigo": "MA1103",
+      "nombre": "Cálculo y álgebra lineal",
+      "creditos": 4,
+      "ubicaciones": [
+        {
+          "plan": "TRC",
+          "area": "CIB",
+          "semestre": 2,
+          "fila": 1,
+          "modalidad": "obligatorio",
+          "horasTeoria": 4,
+          "horasPractica": 0,
+          "requisitos": [
+            "MA1102"
+          ],
+          "correquisitos": [],
+          "saberes": [
+            {
+              "codSaber": [
+                "MAT"
+              ]
+            }
+          ]
+        }
+      ],
+      "equivalencias": [
+        {
+          "codigo": "MA1103",
+          "nombre": ""
+        }
+      ]
+    },
+    {
+      "codigo": "FI1102",
+      "nombre": "Física general II",
+      "creditos": 3,
+      "ubicaciones": [
+        {
+          "plan": "TRC",
+          "area": "CIB",
+          "semestre": 2,
+          "fila": 2,
+          "modalidad": "obligatorio",
+          "horasTeoria": 4,
+          "horasPractica": 0,
+          "requisitos": [
+            "FI1101",
+            "MA1102"
+          ],
+          "correquisitos": [],
+          "saberes": [
+            {
+              "codSaber": [
+                "FIS"
+              ]
+            }
+          ]
+        }
+      ],
+      "equivalencias": [
+        {
+          "codigo": "FI1102",
+          "nombre": ""
+        }
+      ]
+    },
+    {
+      "codigo": "FI1202",
+      "nombre": "Laboratorio de física general II",
+      "creditos": 1,
+      "ubicaciones": [
+        {
+          "plan": "TRC",
+          "area": "CIB",
+          "semestre": 2,
+          "fila": 3,
+          "modalidad": "obligatorio",
+          "horasTeoria": 0,
+          "horasPractica": 2,
+          "requisitos": [
+            "FI1201"
+          ],
+          "correquisitos": [
+            "FI1102"
+          ],
+          "saberes": [
+            {
+              "codSaber": [
+                "FIS"
+              ]
+            }
+          ]
+        }
+      ],
+      "equivalencias": [
+        {
+          "codigo": "FI1202",
+          "nombre": ""
+        }
+      ]
+    },
+    {
+      "codigo": "CA0205",
+      "nombre": "Introducción a la arquitectura de computadores",
+      "creditos": 2,
+      "ubicaciones": [
+        {
+          "plan": "TRC",
+          "area": "AUT",
+          "semestre": 2,
+          "fila": 5,
+          "modalidad": "obligatorio",
+          "horasTeoria": 3,
+          "horasPractica": 0,
+          "requisitos": [
+            "EE0108"
+          ],
+          "correquisitos": [],
+          "saberes": [
+            {
+              "codSaber": [
+                "PRO",
+                "MAC"
+              ]
+            }
+          ]
+        }
+      ],
+      "equivalencias": [
+        {
+          "codigo": "CA2026",
+          "nombre": ""
+        }
+      ]
+    },
+    {
+      "codigo": "CI1107",
+      "nombre": "Comunicación oral",
+      "creditos": 1,
+      "ubicaciones": [
+        {
+          "plan": "TRC",
+          "area": "CYD",
+          "semestre": 2,
+          "fila": 6,
+          "modalidad": "obligatorio",
+          "horasTeoria": 3,
+          "horasPractica": 0,
+          "requisitos": [
+            "CI1106"
+          ],
+          "correquisitos": [],
+          "saberes": [
+            {
+              "codSaber": [
+                "COE"
+              ]
+            }
+          ]
+        }
+      ],
+      "equivalencias": [
+        {
+          "codigo": "CI1107",
+          "nombre": ""
+        }
+      ]
+    },
+    {
+      "codigo": "CS2303",
+      "nombre": "Relaciones laborales",
+      "creditos": 2,
+      "ubicaciones": [
+        {
+          "plan": "TRC",
+          "area": "FPH",
+          "semestre": 2,
+          "fila": 8,
+          "modalidad": "obligatorio",
+          "horasTeoria": 3,
+          "horasPractica": 0,
+          "requisitos": [
+            "EE0108"
+          ],
+          "correquisitos": [],
+          "saberes": [
+            {
+              "codSaber": [
+                "ECS",
+                "HIP"
+              ]
+            }
+          ]
+        }
+      ],
+      "equivalencias": [
+        {
+          "codigo": "CS2303",
+          "nombre": ""
+        }
+      ]
+    },
+    {
+      "codigo": "CS1502",
+      "nombre": "Introducción a la técnica ciencia y tecnología",
+      "creditos": 1,
+      "ubicaciones": [
+        {
+          "plan": "TRC",
+          "area": "FPH",
+          "semestre": 2,
+          "fila": 9,
+          "modalidad": "obligatorio",
+          "horasTeoria": 2,
+          "horasPractica": 0,
+          "requisitos": [],
+          "correquisitos": [
+            "CS2303"
+          ],
+          "saberes": [
+            {
+              "codSaber": [
+                "ECS"
+              ]
+            }
+          ]
+        }
+      ],
+      "equivalencias": [
+        {
+          "codigo": "CS1502",
+          "nombre": ""
+        }
+      ]
+    },
+    {
+      "codigo": "MA2105",
+      "nombre": "Ecuaciones diferenciales",
+      "creditos": 4,
+      "ubicaciones": [
+        {
+          "plan": "TRC",
+          "area": "CIB",
+          "semestre": 3,
+          "fila": 1,
+          "modalidad": "obligatorio",
+          "horasTeoria": 4,
+          "horasPractica": 0,
+          "requisitos": [
+            "MA1103"
+          ],
+          "correquisitos": [],
+          "saberes": [
+            {
+              "codSaber": [
+                "MAT"
+              ]
+            }
+          ]
+        }
+      ],
+      "equivalencias": [
+        {
+          "codigo": "MA2105",
+          "nombre": ""
+        }
+      ]
+    },
+    {
+      "codigo": "FI2103",
+      "nombre": "Física general III",
+      "creditos": 3,
+      "ubicaciones": [
+        {
+          "plan": "TRC",
+          "area": "CIB",
+          "semestre": 3,
+          "fila": 2,
+          "modalidad": "obligatorio",
+          "horasTeoria": 4,
+          "horasPractica": 0,
+          "requisitos": [
+            "FI1101",
+            "MA1102"
+          ],
+          "correquisitos": [],
+          "saberes": [
+            {
+              "codSaber": [
+                "MAT"
+              ]
+            }
+          ]
+        }
+      ],
+      "equivalencias": [
+        {
+          "codigo": "FI2103",
+          "nombre": ""
+        }
+      ]
+    },
+    {
+      "codigo": "CS3404",
+      "nombre": "Seminario de ética para la ingeniería",
+      "creditos": 2,
+      "ubicaciones": [
+        {
+          "plan": "TRC",
+          "area": "FPH",
+          "semestre": 3,
+          "fila": 8,
+          "modalidad": "obligatorio",
+          "horasTeoria": 3,
+          "horasPractica": 0,
+          "requisitos": [
+            "CS1502"
+          ],
+          "correquisitos": [],
+          "saberes": [
+            {
+              "codSaber": [
+                "ECS"
+              ]
+            }
+          ]
+        }
+      ],
+      "equivalencias": [
+        {
+          "codigo": "CS3404",
+          "nombre": ""
+        }
+      ]
+    },
+    {
+      "codigo": "SE1100",
+      "nombre": "Actividad cultural I",
+      "creditos": 0,
+      "ubicaciones": [
+        {
+          "plan": "TRC",
+          "area": "FPH",
+          "semestre": 3,
+          "fila": 9,
+          "modalidad": "obligatorio",
+          "horasTeoria": 2,
+          "horasPractica": 0,
+          "requisitos": [],
+          "correquisitos": [],
+          "saberes": [
+            {
+              "codSaber": [
+                "HIP"
+              ]
+            }
+          ]
+        }
+      ],
+      "equivalencias": [
+        {
+          "codigo": "SE1100",
+          "nombre": ""
+        }
+      ]
+    },
+    {
+      "codigo": "MA2104",
+      "nombre": "Cálculo superior",
+      "creditos": 4,
+      "ubicaciones": [
+        {
+          "plan": "TRC",
+          "area": "CIB",
+          "semestre": 4,
+          "fila": 1,
+          "modalidad": "obligatorio",
+          "horasTeoria": 4,
+          "horasPractica": 0,
+          "requisitos": [
+            "MA1103"
+          ],
+          "correquisitos": [],
+          "saberes": [
+            {
+              "codSaber": [
+                "MAT"
+              ]
+            }
+          ]
+        }
+      ],
+      "equivalencias": [
+        {
+          "codigo": "MA2104",
+          "nombre": ""
+        }
+      ]
+    },
+    {
+      "codigo": "CM3207",
+      "nombre": "Métodos numéricos para ingeniería",
+      "creditos": 3,
+      "ubicaciones": [
+        {
+          "plan": "TRC",
+          "area": "CIB",
+          "semestre": 4,
+          "fila": 2,
+          "modalidad": "obligatorio",
+          "horasTeoria": 4,
+          "horasPractica": 0,
+          "requisitos": [
+            "MA2105"
+          ],
+          "correquisitos": [],
+          "saberes": [
+            {
+              "codSaber": [
+                "MAT"
+              ]
+            }
+          ]
+        }
+      ],
+      "equivalencias": [
+        {
+          "codigo": "CM3207",
+          "nombre": ""
+        }
+      ]
+    },
+    {
+      "codigo": "CS4402",
+      "nombre": "Seminario de estudios costarricenses",
+      "creditos": 2,
+      "ubicaciones": [
+        {
+          "plan": "TRC",
+          "area": "FPH",
+          "semestre": 4,
+          "fila": 8,
+          "modalidad": "obligatorio",
+          "horasTeoria": 3,
+          "horasPractica": 0,
+          "requisitos": [
+            "CS3404"
+          ],
+          "correquisitos": [],
+          "saberes": [
+            {
+              "codSaber": [
+                "ECS"
+              ]
+            }
+          ]
+        }
+      ],
+      "equivalencias": [
+        {
+          "codigo": "CS4402",
+          "nombre": ""
+        }
+      ]
+    },
+    {
+      "codigo": "SE1200",
+      "nombre": "Actividad deportiva I",
+      "creditos": 0,
+      "ubicaciones": [
+        {
+          "plan": "TRC",
+          "area": "FPH",
+          "semestre": 4,
+          "fila": 9,
+          "modalidad": "obligatorio",
+          "horasTeoria": 0,
+          "horasPractica": 2,
+          "requisitos": [],
+          "correquisitos": [],
+          "saberes": [
+            {
+              "codSaber": [
+                "HIP"
+              ]
+            }
+          ]
+        }
+      ],
+      "equivalencias": [
+        {
+          "codigo": "SE1200",
+          "nombre": ""
+        }
+      ]
+    },
+    {
+      "codigo": "AE4208",
+      "nombre": "Desarrollo de emprendedores",
+      "creditos": 4,
+      "ubicaciones": [
+        {
+          "plan": "TRC",
+          "area": "FPH",
+          "semestre": 5,
+          "fila": 1,
+          "modalidad": "obligatorio",
+          "horasTeoria": 4,
+          "horasPractica": 0,
+          "requisitos": [
+            "CS4402"
+          ],
+          "correquisitos": [],
+          "saberes": [
+            {
+              "codSaber": [
+                "EMP"
+              ]
+            }
+          ]
+        }
+      ],
+      "equivalencias": [
+        {
+          "codigo": "AE4208",
+          "nombre": ""
+        }
+      ]
+    },
+    {
+      "codigo": "PI0502",
+      "nombre": "Estadística aplicada",
+      "creditos": 2,
+      "ubicaciones": [
+        {
+          "plan": "TRC",
+          "area": "ADD",
+          "semestre": 5,
+          "fila": 2,
+          "modalidad": "obligatorio",
+          "horasTeoria": 3,
+          "horasPractica": 0,
+          "requisitos": [
+            "MA2104"
+          ],
+          "correquisitos": [],
+          "saberes": [
+            {
+              "codSaber": [
+                "EYD"
+              ]
+            }
+          ]
+        }
+      ],
+      "equivalencias": [
+        {
+          "codigo": "PI0502",
+          "nombre": ""
+        }
+      ]
+    },
+    {
+      "codigo": "ME2208",
+      "nombre": "Ciencia de los materiales",
+      "creditos": 3,
+      "ubicaciones": [
+        {
+          "plan": "TRC",
+          "area": "IMM",
+          "semestre": 5,
+          "fila": 6,
+          "modalidad": "obligatorio",
+          "horasTeoria": 3,
+          "horasPractica": 0,
+          "requisitos": [
+            "FI1102",
+            "QU1902"
+          ],
+          "correquisitos": [
+            "EE0507"
+          ],
+          "saberes": [
+            {
+              "codSaber": [
+                "CIM"
+              ]
+            }
+          ]
+        }
+      ],
+      "equivalencias": [
+        {
+          "codigo": "ME220X",
+          "nombre": ""
+        }
+      ]
+    },
+    {
+      "codigo": "CI3202",
+      "nombre": "Inglés para mecatrónica",
+      "creditos": 1,
+      "ubicaciones": [
+        {
+          "plan": "TRC",
+          "area": "CYD",
+          "semestre": 6,
+          "fila": 1,
+          "modalidad": "obligatorio",
+          "horasTeoria": 3,
+          "horasPractica": 0,
+          "requisitos": [
+            "CI0205"
+          ],
+          "correquisitos": [],
+          "saberes": [
+            {
+              "codSaber": [
+                "ING"
+              ]
+            }
+          ]
+        }
+      ],
+      "equivalencias": [
+        {
+          "codigo": "CI3202",
+          "nombre": ""
+        }
+      ]
+    },
+    {
+      "codigo": "CM4108",
+      "nombre": "Transferencia de calor",
+      "creditos": 3,
+      "ubicaciones": [
+        {
+          "plan": "TRC",
+          "area": "IMM",
+          "semestre": 6,
+          "fila": 6,
+          "modalidad": "obligatorio",
+          "horasTeoria": 4,
+          "horasPractica": 0,
+          "requisitos": [
+            "EE0407",
+            "ME2208"
+          ],
+          "correquisitos": [],
+          "saberes": [
+            {
+              "codSaber": [
+                "MSF"
+              ]
+            }
+          ]
+        }
+      ],
+      "equivalencias": [
+        {
+          "codigo": "CM4108",
+          "nombre": ""
+        }
+      ]
+    },
+    {
+      "codigo": "SE1400",
+      "nombre": "Actividad cultural - deportiva",
+      "creditos": 0,
+      "ubicaciones": [
+        {
+          "plan": "TRC",
+          "area": "FPH",
+          "semestre": 8,
+          "fila": 9,
+          "modalidad": "obligatorio",
+          "horasTeoria": 0,
+          "horasPractica": 2,
+          "requisitos": [],
+          "correquisitos": [],
+          "saberes": [
+            {
+              "codSaber": [
+                "HIP"
+              ]
+            }
+          ]
+        }
+      ],
+      "equivalencias": [
+        {
+          "codigo": "SE1400",
+          "nombre": ""
+        }
+      ]
+    },
+    {
+      "codigo": "FH1000",
+      "nombre": "Centros de formación humanística",
+      "creditos": 0,
+      "equivalencias": [],
+      "ubicaciones": [
+        {
+          "plan": "TRC",
+          "area": "FPH",
+          "semestre": 3,
+          "fila": 6,
+          "modalidad": "obligatorio",
+          "horasTeoria": null,
+          "horasPractica": null,
+          "requisitos": [],
+          "correquisitos": [],
+          "saberes": []
+        }
+      ]
+    }
+  ]
+}

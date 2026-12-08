@@ -1,0 +1,166 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE4907",
+  "nombre": "Laboratorio de sistemas de fluidos",
+  "creditos": 1,
+  "ubicaciones": [
+    {
+      "plan": "INS",
+      "area": "INS",
+      "semestre": 9,
+      "fila": 7,
+      "modalidad": "obligatorio",
+      "horasTeoria": 0,
+      "horasPractica": 2,
+      "requisitos": [],
+      "correquisitos": [
+        "EE4906"
+      ],
+      "saberes": [
+        {
+          "codSaber": [
+            "IEM",
+            "MET"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 1,
+      "electivo": 0,
+      "asistencia": 1,
+      "suficiencia": 0,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Experimentar con sistemas de fluidos aplicando los principios de la mecánica de fluidos, termodinámica y transferencia de calor analizando la operación de bombas, ventiladores y turbinas hidráulicas"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Evaluar el rendimiento y eficiencia de bombas, ventiladores, compresores y turbinas a través de los laboratorios"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Aplicar metodologías experimentales para la medición y análisis de parámetros en sistemas de fluidos"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Registrar datos experimentales en bitácoras de laboratorio para su interpretación, elaborando informes técnicos fundamentados"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Desarrollar habilidades en el desarme, montaje y mantenimiento de componentes de sistemas de fluidos, asegurando su correcto funcionamiento"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Curvas características típicas de bombas",
+      "subtemas": [
+        "Definición y clasificación de bombas",
+        "Cálculo de potencia de entrada y salida",
+        "Cálculo de eficiencia de una bomba",
+        "Desarme y análisis de funcionamiento de diferentes tipos de bombas"
+      ]
+    },
+    {
+      "tema": "Compresores reciprocantes y rotativos",
+      "subtemas": [
+        "Evaluación del rendimiento de compresores de pistón, tornillo y paletas",
+        "Cálculo de caudal, potencia y eficiencia en compresores",
+        "Desarme y ensamblaje de compresores para análisis de sus componentes"
+      ]
+    },
+    {
+      "tema": "Ventiladores y turbinas",
+      "subtemas": [
+        "Caracterización experimental de ventiladores centrífugos y axiales",
+        "Análisis de eficiencia de turbinas Francis y de acción mediante ensayos",
+        "Cálculo de potencia de entrada y salida en sistemas de generación hidráulica"
+      ]
+    },
+    {
+      "tema": "Válvulas y dispositivos auxiliares",
+      "subtemas": [
+        "Principio de funcionamiento y experimentación con válvulas de control de flujo",
+        "Evaluación de reguladores de presión y dispositivos de filtración",
+        "Análisis de comportamiento de sistemas con diferentes configuraciones de válvulas"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Realizarán experimentos para caracterizar el desempeño de sistemas de fluidos."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Aplicarán procedimientos de medición y análisis de datos experimentales."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Elaborarán informes técnicos fundamentados en resultados experimentales."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Participarán en actividades de desmontaje y montaje de equipos para conocer su funcionamiento y mantenimiento."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "cengel2018mecanica",
+        "white2008mecanica",
+        "munson2004fundamentos",
+        "streeter2000mecanica",
+        "potter1998mecanica",
+        "crowe2002mecanica"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "OMR0",
+        "JGC0",
+        "JAC0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE0607",
+        "EE0707"
+      ],
+      "despues": [
+        "EE5007"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE4907",
+      "nombre": ""
+    }
+  ]
+}

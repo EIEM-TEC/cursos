@@ -1,0 +1,229 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE4903",
+  "nombre": "Sistemas de refrigeración y aire acondicionado",
+  "creditos": 3,
+  "ubicaciones": [
+    {
+      "plan": "INS",
+      "area": "INS",
+      "semestre": 9,
+      "fila": 3,
+      "modalidad": "obligatorio",
+      "horasTeoria": 3,
+      "horasPractica": 0,
+      "requisitos": [
+        "EE0707",
+        "EE0708"
+      ],
+      "correquisitos": [],
+      "saberes": [
+        {
+          "codSaber": [
+            "IEM"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 0,
+      "electivo": 0,
+      "asistencia": 0,
+      "suficiencia": 1,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Desarrollar soluciones integrales para sistemas electromecánicos de refrigeración y aire acondicionado que optimicen la eficiencia energética, minimicen el impacto ambiental y promuevan la preservación de los recursos, garantizando al mismo tiempo la conservación de los equipos y el confort en todas las etapas de su ciclo de vida"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Analizar los componentes principales de los sistemas de refrigeración, aire acondicionado y su funcionamiento"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Analizar los principios fundamentales de la refrigeración y el acondicionamiento del aire para su aplicación en sistemas industriales y comerciales"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Evaluar el desempeño energético de los sistemas de refrigeración y aire acondicionado mediante herramientas de análisis y normativas vigentes"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Diseñar soluciones para la optimización de sistemas de refrigeración y aire acondicionado, considerando eficiencia, impacto ambiental y normativas"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Fundamentos de la refrigeración y aire acondicionado",
+      "subtemas": [
+        "Evolución de los sistemas de refrigeración y climatización",
+        "Principios termodinámicos básicos",
+        "Aplicaciones industriales y comerciales"
+      ]
+    },
+    {
+      "tema": "Fundamentos termodinámicos y ciclos de refrigeración",
+      "subtemas": [
+        "Primer y segundo principio de la termodinámica aplicados a la refrigeración",
+        "Ciclo ideal de refrigeración por compresión de vapor",
+        "Coeficiente de rendimiento (COP) y eficiencia de los sistemas"
+      ]
+    },
+    {
+      "tema": "Refrigerantes y su impacto ambiental",
+      "subtemas": [
+        "Propiedades y clasificación de los refrigerantes",
+        "Impacto ambiental: ODP (ozone depletion potential) y GWP (global warming potential)",
+        "Regulaciones nacionales e internacionales (protocolo de Montreal, normativa ASHRAE, etc)",
+        "Refrigerantes naturales y alternativas sustentables"
+      ]
+    },
+    {
+      "tema": "Componentes de un sistema de refrigeración",
+      "subtemas": [
+        "Compresores: tipos y aplicaciones",
+        "Condensadores: funcionamiento y clasificación",
+        "Evaporadores y dispositivos de expansión",
+        "Intercambiadores de calor en sistemas de refrigeración"
+      ]
+    },
+    {
+      "tema": "Psicrometría y procesos de aire acondicionado",
+      "subtemas": [
+        "Propiedades del aire húmedo y diagrama psicrométrico",
+        "Procesos psicrométricos en acondicionamiento de aire",
+        "Control de temperatura y humedad"
+      ]
+    },
+    {
+      "tema": "Cargas térmicas en sistemas de aire acondicionado",
+      "subtemas": [
+        "Cálculo de carga térmica sensible y latente",
+        "Métodos de estimación de cargas térmicas",
+        "Factores que influyen en la carga térmica (ubicación, materiales, ocupación, etc)",
+        "Cálculo de diversidad"
+      ]
+    },
+    {
+      "tema": "Selección de equipos de aire acondicionado (sistemas de expansión directa)",
+      "subtemas": [
+        "Tipos de sistemas de aire acondicionado (paquetes, split, VRF (volumen variable de refrigerante))",
+        "Selección de equipos según necesidades de climatización",
+        "Parámetros de eficiencia energética en selección de sistemas"
+      ]
+    },
+    {
+      "tema": "Selección de equipos de aire acondicionado (sistemas de agua helada)",
+      "subtemas": [
+        "Chillers enfriados por aire vs chillers enfriados por agua",
+        "Criterios de selección según aplicación y clima"
+      ]
+    },
+    {
+      "tema": "Selección y dimensionamiento de chillers",
+      "subtemas": [
+        "Criterios de selección según demanda térmica",
+        "Análisis del coeficiente de desempeño (COP) y eficiencia energética (EER, IPLV, NPLV)",
+        "Capacidad y redundancia en sistemas de grandes edificios"
+      ]
+    },
+    {
+      "tema": "Diseño del circuito de agua helada",
+      "subtemas": [
+        "Esquemas de distribución (primario constante, primario – secundario, primario – variable)",
+        "Diseño de redes de tuberías y cálculo de pérdidas de carga",
+        "Selección de bombas y su control (velocidad variable, VFD)",
+        "Torres de enfriamiento: funcionamiento, clasificación y selección"
+      ]
+    },
+    {
+      "tema": "Aplicaciones especiales de la refrigeración y climatización",
+      "subtemas": [
+        "Refrigeración industrial (procesos, almacenamiento de alimentos)",
+        "Climatización en hospitales, laboratorios y cuartos limpios"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán clases magistrales con material audiovisual y discusión en grupo sobre conceptos de refrigeración y aire acondicionado."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Analizarán los requisitos de sistemas de refrigeración y aire acondicionado."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Evaluarán distintas configuraciones del sistema y su impacto en la eficiencia energética."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Implementarán soluciones para optimizar el rendimiento y reducir el impacto ambiental de los sistemas."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "ashrae2021fundamentals",
+        "w1981refrigeration",
+        "dossat1996refrigeration",
+        "ashrae2022refrigerants",
+        "cengel2019termo",
+        "trott2002refrigeration",
+        "pita2018air",
+        "kuehn1998thermal",
+        "klein2011thermodynamics",
+        "moran2018fundamentals"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "IVG0",
+        "SMO0",
+        "OMR0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE0407",
+        "CM4108",
+        "EE0607",
+        "EE0707"
+      ],
+      "despues": [
+        "EE1501"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE4903",
+      "nombre": ""
+    }
+  ]
+}

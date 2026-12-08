@@ -1,0 +1,159 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE0405",
+  "nombre": "Instrumentación",
+  "creditos": 2,
+  "ubicaciones": [
+    {
+      "plan": "TRC",
+      "area": "IEE",
+      "semestre": 4,
+      "fila": 5,
+      "modalidad": "obligatorio",
+      "horasTeoria": 1,
+      "horasPractica": 2,
+      "requisitos": [
+        "EE0305"
+      ],
+      "correquisitos": [],
+      "saberes": [
+        {
+          "codSaber": [
+            "IYT",
+            "MET"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 2,
+      "electivo": 0,
+      "asistencia": 1,
+      "suficiencia": 0,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Implementar sistemas de instrumentación precisos y confiables para la medición y manipulación de variables físicas en sistemas electromecánicos"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Integrar transductores, sistemas de adquisición de datos e instrumentos virtuales para la implementación de sistemas de instrumentación"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Automatizar la adquisición, el procesamiento, la visualización y el control de señales usando instrumentos virtuales"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Evaluar el error en la medición y manipulación de variables físicas usando los principios de la metrología"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Sistemas de adquisición de datos",
+      "subtemas": [
+        "Arquitectura básica",
+        "Transductores analógicos y digitales",
+        "Acondicionamiento de señales",
+        "A/D: muestreo, cuantización y codificación",
+        "D/A: decodificación y filtrado",
+        "Interfaz de transductores con DAQs y microcontroladores"
+      ]
+    },
+    {
+      "tema": "Instrumentos virtuales",
+      "subtemas": [
+        "Estructuras de datos",
+        "Estructuras de ejecución",
+        "Máquinas de estados",
+        "Guardado de archivos",
+        "Interfaces gráficas",
+        "Comunicación serial y USB",
+        "Control de instrumentos externos"
+      ]
+    },
+    {
+      "tema": "Simbología y metrología de instrumentación",
+      "subtemas": [
+        "Norma ISA 51",
+        "Calibración y trazabilidad",
+        "Verificación y validación",
+        "Propagación de incertidumbres",
+        "Guía para la Expresión de la Incertidumbre en la Medición (GUM)"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán instrucción sobre la integración de diferentes componentes en un sistema de adquisición de datos y sobre los componentes de un instrumento virtual."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Integrarán instrumentos virtuales, transductores, dispositivos de adquisición de datos y microcontroladores para crear sistemas de instrumentación a la medida según la aplicación vista en los casos de estudio."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Calibrarán sistemas de instrumentación y determinarán su incertidumbre."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "ida2020sensors",
+        "fraden2016sensors",
+        "pallas2012sensors",
+        "karre2023instru",
+        "ansiisa51",
+        "gum2008"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "JRH0",
+        "LMS0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "CA0205",
+        "EE0305"
+      ],
+      "despues": [
+        "EE0504",
+        "EE0704",
+        "EE0804"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE0405",
+      "nombre": ""
+    }
+  ]
+}

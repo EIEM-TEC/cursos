@@ -1,0 +1,158 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE0805",
+  "nombre": "Laboratorio de control",
+  "creditos": 1,
+  "ubicaciones": [
+    {
+      "plan": "TRC",
+      "area": "AUT",
+      "semestre": 8,
+      "fila": 5,
+      "modalidad": "obligatorio",
+      "horasTeoria": 0,
+      "horasPractica": 2,
+      "requisitos": [],
+      "correquisitos": [
+        "EE0804"
+      ],
+      "saberes": [
+        {
+          "codSaber": [
+            "SCA"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 1,
+      "electivo": 0,
+      "asistencia": 1,
+      "suficiencia": 0,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Desarrollar controladores automáticos para sistemas continuos y de eventos discretos"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Crear soluciones de automatización utilizando técnicas y herramientas como lugar geométrico de las raíces, diagramas de Bode, técnicas de sintonización, máquinas de estado, Sequential Function Chart (SFC), y Stateflow"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Implementar controladores proporcionales-integrales y derivativos (PID) para un proceso"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Diseñar sistemas de control utilizando controladores lógicos programables (PLC) según la norma IEC 61131-3"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Implementar sistemas de control utilizando microcontroladores"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Programación de PLC con IEC 61131 con lenguajes escalera",
+      "subtemas": []
+    },
+    {
+      "tema": "Programación de PLC con IEC 61131 con SFC",
+      "subtemas": []
+    },
+    {
+      "tema": "Configuración de PLC, buses de campo, AS-i, Profibus",
+      "subtemas": []
+    },
+    {
+      "tema": "Sintonización de PID en PLCs",
+      "subtemas": []
+    },
+    {
+      "tema": "Implementación de controladores PID en microcontroladores",
+      "subtemas": []
+    },
+    {
+      "tema": "Diseño de controladores con lugar geométrico de las raíces y SISOTOOL",
+      "subtemas": []
+    },
+    {
+      "tema": "Diseño de compensadores por medio análisis de respuesta en frecuencia",
+      "subtemas": []
+    },
+    {
+      "tema": "Diseño de controladores con modelo de control predictivo (MPC)",
+      "subtemas": []
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Realizarán experimentos para comprobar los conceptos de sistemas de control automático y control por eventos discretos."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Redactarán reportes de los experimentos realizados en cada una de las sesiones de laboratorio."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "ogata2010modern",
+        "john2010discretos",
+        "pigan2008automating",
+        "armesto2018sistemas",
+        "martinez2010comunicaciones",
+        "wang2009model"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "LGG0",
+        "LMS0",
+        "JRH0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE0804",
+        "EE0704",
+        "EE0705"
+      ],
+      "despues": [
+        "EE5203",
+        "EE0902"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE0805",
+      "nombre": ""
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE0508",
+  "nombre": "Laboratorio de manufactura",
+  "creditos": 2,
+  "ubicaciones": [
+    {
+      "plan": "TRC",
+      "area": "IMM",
+      "semestre": 5,
+      "fila": 8,
+      "modalidad": "obligatorio",
+      "horasTeoria": 1,
+      "horasPractica": 3,
+      "requisitos": [],
+      "correquisitos": [
+        "EE0507"
+      ],
+      "saberes": [
+        {
+          "codSaber": [
+            "MAN",
+            "CIM",
+            "MET"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 1,
+      "electivo": 0,
+      "asistencia": 1,
+      "suficiencia": 0,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Comprender los principales procesos de manufactura en la industria electromecánica mediante demostraciones, prácticas dirigidas y análisis de datos, resaltando su relación con las características de los materiales y las etapas de diseño e inspección"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Explorar, mediante demostraciones y prácticas dirigidas, el funcionamiento y aplicación de los procesos de manufactura más relevantes en la industria electromecánica, y su relación con las características de los materiales"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Evaluar los datos obtenidos de los procesos de manufactura para comprender su impacto en la calidad, eficiencia y viabilidad del producto final"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Relacionar los procesos de manufactura con las etapas de diseño e inspección, destacando su influencia en la optimización y mejora del desarrollo de productos"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Introducción a la planta de manufactura",
+      "subtemas": [
+        "Conceptos básicos de una planta de manufactura",
+        "Seguridad"
+      ]
+    },
+    {
+      "tema": "Procesos de manufactura",
+      "subtemas": [
+        "Procesos de conformado: fundición e inyección y moldeo",
+        "Procesos de maquinado: torneado, fresado, taladrado, rectificado, electro-erosionado",
+        "Procesos de unión: soldadura por fusión (de partes y tuberías)",
+        "Procesos de corte: por plasma, electro-erosionado y corte laser",
+        "Procesos de manufactura aditiva: Deposición fundida (FDM), sinterizado láser selectivo (SLS), fusión selectiva por láser (SLM), impresión por inyección de aglutinante"
+      ]
+    },
+    {
+      "tema": "Automatización en manufactura",
+      "subtemas": [
+        "CNC y su programación básica (lenguajes de programación)",
+        "Robótica en manufactura",
+        "Celdas de manufactura"
+      ]
+    },
+    {
+      "tema": "Metrología dimensional",
+      "subtemas": [
+        "Metrología de contacto: calibrador Vernier, micrómetro, reloj comparador, máquina de medición por coordenadas (CMM), galgas de espesores y bloques patrón",
+        "Metrología sin contacto: metrología óptica",
+        "Tolerancias geométricas y dimensionales",
+        "Medición de rugosidades y acabados superficiales",
+        "Control estadístico de procesos (CEP)"
+      ]
+    },
+    {
+      "tema": "Diseño para manufactura y ensamblaje (DFMA)",
+      "subtemas": [
+        "Manufacturabilidad y ensamblabilidad"
+      ]
+    },
+    {
+      "tema": "Micromanufactura",
+      "subtemas": [
+        "Deposición de películas",
+        "Litografía",
+        "Placas de circuitos impresos"
+      ]
+    },
+    {
+      "tema": "Manufactura sostenible",
+      "subtemas": [
+        "Manejo de desechos",
+        "Impacto ambiental y estrategias de manufactura verde",
+        "Reciclaje y reutilización de materiales"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Desarrollarán experimentos en condiciones controladas para probar hipótesis derivadas de la teoría de manufactura y validarán los resultados."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Analizarán casos detallados de manufactura para extraer aprendizajes aplicables a contextos similares."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Compararán múltiples soluciones de manufactura para un mismo problema con el fin de realizar una evaluación comparativa para la elección del proceso de manufactura óptimo."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Usarán simuladores computacionales de procesos de manufactura con el fin de validar y optimizar el funcionamiento del equipo antes de su puesta en marcha."
+    },
+    {
+      "consecutivo": 5,
+      "metodologia": "Evaluarán el impacto ambiental y social de un proceso de manufactura desarrollado en el laboratorio."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "kalpakjian2025manufactura",
+        "groover2019manufactura",
+        "kalpakjian2013manufactura",
+        "groover2014manufactura"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "JRG0",
+        "FBG0",
+        "LCR0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE0107",
+        "ME2208"
+      ],
+      "despues": [
+        "EE0609",
+        "EE0706",
+        "EE8906",
+        "EE7203"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE0508",
+      "nombre": ""
+    }
+  ]
+}

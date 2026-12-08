@@ -1,0 +1,190 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE0407",
+  "nombre": "Termodinámica",
+  "creditos": 3,
+  "ubicaciones": [
+    {
+      "plan": "TRC",
+      "area": "IMM",
+      "semestre": 4,
+      "fila": 7,
+      "modalidad": "obligatorio",
+      "horasTeoria": 4,
+      "horasPractica": 0,
+      "requisitos": [
+        "FI2103"
+      ],
+      "correquisitos": [],
+      "saberes": [
+        {
+          "codSaber": [
+            "TTC"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 0,
+      "electivo": 0,
+      "asistencia": 0,
+      "suficiencia": 1,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Evaluar los principios básicos de la termodinámica clásica en el análisis energético del comportamiento de los sistemas electromecánicos, desarrollando un enfoque integral en la comprensión y gestión de estos sistemas"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Aplicar los conceptos fundamentales de la termodinámica en el análisis energético de sistemas térmicos"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Analizar las propiedades termodinámicas de las sustancias puras y su impacto en el diseño y operación de sistemas térmicos"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Evaluar el desempeño de los diferentes ciclos termodinámicos y su aplicación en la conversión de energía en sistemas de potencia, refrigeración y otros procesos industriales"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Comprender el uso de la primera y segunda ley de la termodinámica en la solución de problemas de ingeniería"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Conceptos y definiciones",
+      "subtemas": [
+        "Definición de la termodinámica",
+        "Sistemas y volúmenes de control",
+        "Propiedades y estado de una sustancia",
+        "Procesos y ciclos termodinámicos"
+      ]
+    },
+    {
+      "tema": "Energía y transferencia de energía",
+      "subtemas": [
+        "Formas de energía",
+        "Transferencia de energía por calor, trabajo y masa"
+      ]
+    },
+    {
+      "tema": "Propiedades de una sustancia",
+      "subtemas": [
+        "Estados de agregación",
+        "Tablas de propiedades termodinámicas",
+        "Diagramas de fases",
+        "Sustancias puras y mezclas"
+      ]
+    },
+    {
+      "tema": "Trabajo y calor",
+      "subtemas": [
+        "Definición y formas de trabajo",
+        "Cálculo del trabajo en procesos termodinámicos",
+        "Transferencia de calor y mecanismos"
+      ]
+    },
+    {
+      "tema": "Primera ley de la termodinámica",
+      "subtemas": [
+        "Balance de energía en sistemas cerrados",
+        "Aplicaciones en sistemas abiertos",
+        "Aplicaciones en procesos cíclicos"
+      ]
+    },
+    {
+      "tema": "Segunda ley de la termodinámica",
+      "subtemas": [
+        "Principios de reversibilidad e irreversibilidad",
+        "Concepto de eficiencia térmica",
+        "Principio de Carnot y su implicación"
+      ]
+    },
+    {
+      "tema": "Entropía",
+      "subtemas": [
+        "Definición y propiedades",
+        "Entropía en procesos reversibles e irreversibles",
+        "Segunda ley en términos de entropía"
+      ]
+    },
+    {
+      "tema": "Ciclos de generación",
+      "subtemas": [
+        "Ciclo de Carnot",
+        "Ciclos de potencia de vapor y gas",
+        "Ciclos de refrigeración"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Analizarán y definirán los requisitos del sistema térmico."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Evaluarán distintas configuraciones de sistemas térmicos y su impacto en la eficiencia energética."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Implementarán soluciones de optimización térmica en aplicaciones reales."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "cengel2019termo",
+        "vanwylen2006termo",
+        "wark2000termo"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "IVG0",
+        "REH0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "FI1101",
+        "FI2103"
+      ],
+      "despues": [
+        "CM4108",
+        "EE0707"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE0407",
+      "nombre": ""
+    }
+  ]
+}

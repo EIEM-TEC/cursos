@@ -1,0 +1,178 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE0304",
+  "nombre": "Laboratorio de circuitos I",
+  "creditos": 1,
+  "ubicaciones": [
+    {
+      "plan": "TRC",
+      "area": "IEE",
+      "semestre": 3,
+      "fila": 4,
+      "modalidad": "obligatorio",
+      "horasTeoria": 0,
+      "horasPractica": 2,
+      "requisitos": [],
+      "correquisitos": [
+        "EE0303"
+      ],
+      "saberes": [
+        {
+          "codSaber": [
+            "CEE",
+            "MET"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 1,
+      "electivo": 0,
+      "asistencia": 1,
+      "suficiencia": 0,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Comprobar experimentalmente los métodos de análisis de circuitos eléctricos en corriente directa"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Experimentar en circuitos de corriente directa, ejecutando y aplicando métodos de análisis de las pruebas y ensayos"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Medir parámetros eléctricos fundamentales (tensión, corriente, resistencia y potencia) con la instrumentación adecuada, asegurando precisión y repetibilidad en los resultados"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Interpretar los resultados, desarrollando informes y documentos de los experimentos"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Evaluar el error en la mediciones electricas en corriente directa usando los principios de la metrología"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Empleo y lectura de instrumentos de medición eléctrica para corriente y voltaje",
+      "subtemas": []
+    },
+    {
+      "tema": "Resistencia y resistividad",
+      "subtemas": []
+    },
+    {
+      "tema": "Circuitos en serie y en paralelo",
+      "subtemas": []
+    },
+    {
+      "tema": "Taller de simulación de circuitos",
+      "subtemas": []
+    },
+    {
+      "tema": "Análisis de mallas y teorema de superposición",
+      "subtemas": []
+    },
+    {
+      "tema": "Teoremas de Thévenin y máxima transferencia de potencia",
+      "subtemas": []
+    },
+    {
+      "tema": "Taller del osciloscopio digital y el generador de señales",
+      "subtemas": []
+    },
+    {
+      "tema": "Análisis de elementos reactivos: bobinas y condensadores",
+      "subtemas": []
+    },
+    {
+      "tema": "Análisis de elementos almacenadores de energía: bobinas y condensadores",
+      "subtemas": []
+    },
+    {
+      "tema": "Análisis de la carga y descarga de condensadores en circuitos de corriente directa",
+      "subtemas": []
+    },
+    {
+      "tema": "Configuraciones en serie y paralelo de bobinas y condensadores",
+      "subtemas": []
+    },
+    {
+      "tema": "Respuesta transitoria en circuitos RL y RC",
+      "subtemas": []
+    },
+    {
+      "tema": "Análisis de circuitos RLC de segundo orden",
+      "subtemas": []
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Realizarán experimentos para comprobar los conceptos de circuitos eléctricos en corriente directa"
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Redactarán reportes de los experimentos realizados en cada una de las sesiones de laboratorios."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "hayt2023circuits",
+        "boylestad2022circuits",
+        "alexander2023circuits",
+        "dorf2011circuits"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "LAR0",
+        "NVP0",
+        "LGG0",
+        "SMC0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "MA1102",
+        "FI1102"
+      ],
+      "despues": [
+        "EE0403",
+        "EE0305",
+        "EE0405"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE0304",
+      "nombre": ""
+    }
+  ]
+}

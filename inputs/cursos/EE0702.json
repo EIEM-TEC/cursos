@@ -1,0 +1,253 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE0702",
+  "nombre": "Máquinas eléctricas I",
+  "creditos": 3,
+  "ubicaciones": [
+    {
+      "plan": "TRC",
+      "area": "IEE",
+      "semestre": 7,
+      "fila": 2,
+      "modalidad": "obligatorio",
+      "horasTeoria": 4,
+      "horasPractica": 0,
+      "requisitos": [
+        "EE0403"
+      ],
+      "correquisitos": [],
+      "saberes": [
+        {
+          "codSaber": [
+            "MEE"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 0,
+      "electivo": 0,
+      "asistencia": 0,
+      "suficiencia": 1,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Evaluar el comportamiento de los sistemas trifásicos, circuitos magnéticos, transformadores y máquinas de inducción para la comprensión de su funcionamiento, diseño y aplicaciones en sistemas eléctricos y de accionamiento"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Analizar los principios de operación de los sistemas trifásicos, circuitos magnéticos, transformadores y máquinas de inducción, comprendiendo su funcionamiento y modelado matemático"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Calcular el desempeño de las máquinas eléctricas y sus accionamientos bajo diferentes condiciones de carga y operación, identificando factores que afectan su eficiencia y estabilidad"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Aplicar métodos de análisis para la interpretación de las curvas características, circuitos equivalentes y parámetros clave en transformadores y motores de inducción"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Seleccionar máquinas eléctricas para aplicaciones específicas en la industria y sistemas de generación, transmisión y distribución de energía"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Sistema monofásico",
+      "subtemas": [
+        "Cargas resistivas, inductivas y capacitivas",
+        "Cálculo de la corriente en el neutro"
+      ]
+    },
+    {
+      "tema": "Sistemas trifásicos",
+      "subtemas": [
+        "Principio de generación",
+        "Tensiones trifásicas balanceadas",
+        "Tipos de circuitos trifásicos",
+        "Generador trifásico en estrella",
+        "Tensiones de línea y de fase",
+        "Desfase entre línea y fase",
+        "Secuencia de fase",
+        "Corrientes de línea y fase",
+        "Conexiones en cargas balanceadas y desbalanceadas"
+      ]
+    },
+    {
+      "tema": "Potencia monofásica y trifásica",
+      "subtemas": [
+        "Sistemas balanceados y desbalanceados",
+        "Potencia activa, reactiva y aparente (triángulo de potencias)",
+        "Medición del factor de potencia",
+        "Mejoramiento de factor de potencia"
+      ]
+    },
+    {
+      "tema": "Estructuras ferromagnéticas excitadas en corriente directa",
+      "subtemas": [
+        "Propiedades de los materiales ferromagnéticos",
+        "Teoría de los dominios ferromagnéticos",
+        "Curvas de magnetización",
+        "Lazo de histéresis, flujo residual y fuerza coercitiva",
+        "El concepto del circuito magnético, fuerza magnetomotriz, reluctancia y permeancia magnética",
+        "Métodos de análisis de circuitos ferromagnéticos",
+        "Entrehierros en circuitos ferromagnéticos",
+        "Estructuras ferromagnéticas, con varias bobinas de excitación",
+        "Circuitos magnéticos, con saturación magnética"
+      ]
+    },
+    {
+      "tema": "Estructuras ferromagnéticas excitadas en corriente alterna",
+      "subtemas": [
+        "Ley de inducción electromagnética de Faraday",
+        "Relaciones entre tensión aplicada, tensión inducida y flujo magnético",
+        "Forma de onda de la corriente de excitación",
+        "Energía almacenada en el núcleo ferromagnético",
+        "Pérdida de energía en el núcleo ferromagnético",
+        "Modelo de la corriente de excitación no senoidal, armónicas impares",
+        "Cálculo de los parámetros de un reactor con núcleo ferromagnético"
+      ]
+    },
+    {
+      "tema": "Transformadores monofásicos",
+      "subtemas": [
+        "Tipos de transformadores de distribución aéreos, subterráneos, sumergibles, convencionales y de pedestal",
+        "El transformador ideal",
+        "Polaridad de los transformadores",
+        "Transformadores aditivos y sustractivos",
+        "El transformador real: núcleos laminados, flujos de dispersión, y pérdidas en el núcleo",
+        "Circuito del transformador real y diagramas fasoriales",
+        "Cálculo de parámetros del transformador real",
+        "Regulación de tensión del transformador",
+        "Eficiencia, y eficiencia máxima del transformador",
+        "Sistema en por unidad",
+        "Datos de placa",
+        "Autotransformador",
+        "Conexión en paralelo de transformadores Intercambiador de derivaciones (tomas regulables bajo carga"
+      ]
+    },
+    {
+      "tema": "Transformadores trifásicos",
+      "subtemas": [
+        "Conexiones simétricas: estrella-estrella, delta-delta, delta-estrella, estrella-delta, estrella-zigzag",
+        "Conexión en paralelo Índice horario",
+        "Conexiones asimétricas: estrella renca - delta abierta, conexión en T, conexión de Scott",
+        "Datos de placa",
+        "Autotransformador",
+        "Transformadores de tres devanados"
+      ]
+    },
+    {
+      "tema": "Motor trifásico de inducción",
+      "subtemas": [
+        "Principio de funcionamiento",
+        "Ley de Ampere",
+        "Ley de Faraday-Lenz",
+        "Fuerza de Lorentz",
+        "Construcción de las partes principales de una máquina eléctrica rotativa",
+        "Velocidad del campo magnético rotatorio, velocidad mecánica, deslizamiento y frecuencia en el rotor",
+        "Circuito equivalente",
+        "Par desarrollado en función del deslizamiento",
+        "Curva característica: arranque directo",
+        "Descripción de datos de la placa característica",
+        "Métodos de arranque por resistencias estatóricas, estrella-delta, devanado partido, auto transformador, resistencia rotórica y arranque suave",
+        "Métodos de control de velocidad y variador de frecuencia",
+        "Pérdidas eléctricas, mecánicas, magnéticas y eficiencia"
+      ]
+    },
+    {
+      "tema": "Motor monofásico de inducción",
+      "subtemas": [
+        "Construcción y modelado dinámico de la máquina",
+        "Principio de funcionamiento (doble campo magnético rotatorio):",
+        "Tipos de motores:",
+        "Fase partida",
+        "Capacitor de arranque",
+        "Capacitor permanente",
+        "Doble capacitor",
+        "Polos sombreados"
+      ]
+    },
+    {
+      "tema": "Generador de inducción trifásico, auto-excitado",
+      "subtemas": [
+        "Tipos de generadores de inducción",
+        "Circuito equivalente",
+        "Capacitor de excitación",
+        "Desempeño del generador, conectado a una red de potencia infinita",
+        "Desempeño del generador, conectado en forma aislada"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán clases magistrales con material audiovisual y discusión en grupo sobre conceptos de máquinas eléctricas."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Resolverán problemas; y validarán sus resultados utilizando simulaciones."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "liwschitz1981maquinas",
+        "chapman2012maquinas",
+        "kosow2021maquinas",
+        "wildi2007maquinas",
+        "fraile2016maquinas",
+        "fitzgerald1975maquinas"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "OGC0",
+        "GBG0",
+        "GGR0",
+        "NVP0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE0403",
+        "EE0404"
+      ],
+      "despues": [
+        "EE0802",
+        "EE0803",
+        "EE4806"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE0702",
+      "nombre": ""
+    }
+  ]
+}

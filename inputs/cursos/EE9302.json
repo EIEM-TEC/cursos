@@ -1,0 +1,204 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE9302",
+  "nombre": "Desarrollo de software para aplicaciones críticas",
+  "creditos": 3,
+  "ubicaciones": [
+    {
+      "plan": "SCF",
+      "area": "SCF",
+      "semestre": 12,
+      "fila": 3,
+      "modalidad": "opcion_electiva",
+      "horasTeoria": 2,
+      "horasPractica": 2,
+      "requisitos": [
+        "EE8808"
+      ],
+      "correquisitos": [],
+      "saberes": []
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 2,
+      "electivo": 1,
+      "asistencia": 1,
+      "suficiencia": 0,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Desarrollar software confiable para aplicaciones críticas, incorporando principios de diseño seguro, verificación rigurosa y cumplimiento normativo en entornos embebidos y ciberfísicos"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Diseñar soluciones de software robustas aplicando estrategias de programación defensiva y tolerancia a fallos"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Implementar módulos funcionales utilizando herramientas y plataformas embebidas con soporte en tiempo real"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Verificar el comportamiento del software mediante pruebas automatizadas, análisis estático y simulación"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Evaluar el cumplimiento de normas y estándares internacionales relevantes según el dominio de aplicació"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Introducción a sistemas software críticos",
+      "subtemas": [
+        "Clasificación de aplicaciones críticas",
+        "Ciclo de vida del software en sistemas embebidos"
+      ]
+    },
+    {
+      "tema": "Modelado y especificación de requisitos",
+      "subtemas": [
+        "Requisitos funcionales y no funcionales",
+        "Lenguajes de especificación formal"
+      ]
+    },
+    {
+      "tema": "Arquitecturas y diseño seguro",
+      "subtemas": [
+        "Principios de modularidad, aislamiento y redundancia",
+        "Patrones de diseño seguros"
+      ]
+    },
+    {
+      "tema": "Programación robusta",
+      "subtemas": [
+        "Técnicas de programación defensiva",
+        "Control de errores y fallos"
+      ]
+    },
+    {
+      "tema": "Sistemas operativos en tiempo real (RTOS)",
+      "subtemas": [
+        "Planificación, sincronización y manejo de recursos",
+        "Implementación de tareas periódicas y esporádicas"
+      ]
+    },
+    {
+      "tema": "Verificación, validación y pruebas",
+      "subtemas": [
+        "Pruebas unitarias, de integración y de sistema",
+        "Pruebas en hardware-in-the-loop (HIL)",
+        "Cobertura de código y análisis estático"
+      ]
+    },
+    {
+      "tema": "Normativas y certificación",
+      "subtemas": [
+        "ISO 26262 (automotriz)",
+        "DO-178C (aeroespacial)",
+        "IEC 61508 (industrial)"
+      ]
+    },
+    {
+      "tema": "Ciclo de certificación y documentación",
+      "subtemas": [
+        "Casos de estudio"
+      ]
+    },
+    {
+      "tema": "Sistemas de control de vuelo (autopilotos, gestión de potencia)",
+      "subtemas": []
+    },
+    {
+      "tema": "Sistemas médicos embebidos (bombas de infusión, marcapasos)",
+      "subtemas": []
+    },
+    {
+      "tema": "Sistemas automotrices seguros (ADAS, frenos ABS)",
+      "subtemas": []
+    },
+    {
+      "tema": "Automatización industrial con redundancia y diagnóstico",
+      "subtemas": []
+    },
+    {
+      "tema": "Análisis de fallas y mitigación: estudio de fallos históricos (Therac-25, Ariane 5, Toyota)",
+      "subtemas": []
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán clases magistrales con material audiovisual y discusión en grupo sobre desarrollo de software para aplicaciones críticas"
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Desarrollarán ejercicios prácticos en laboratorio utilizando RTOS y plataformas embebidas."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Aplicarán técnicas de diseño robusto, programación defensiva y control de fallos."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Analizarán casos de estudio reales para identificar riesgos, fallos y estrategias de mitigación."
+    },
+    {
+      "consecutivo": 5,
+      "metodologia": "Evaluarán el cumplimiento de estándares internacionales."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "laplante2011real",
+        "storey1996safety",
+        "wolf2012computers",
+        "iso26262",
+        "do178c",
+        "iec61508"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "JRH0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE0705",
+        "EE8807",
+        "EE8907"
+      ],
+      "despues": []
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE9302",
+      "nombre": ""
+    }
+  ]
+}

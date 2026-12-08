@@ -1,0 +1,176 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE9001",
+  "nombre": "Taller de integración de sistemas",
+  "creditos": 2,
+  "ubicaciones": [
+    {
+      "plan": "SCF",
+      "area": "SCF",
+      "semestre": 10,
+      "fila": 1,
+      "modalidad": "obligatorio",
+      "horasTeoria": 0,
+      "horasPractica": 4,
+      "requisitos": [
+        "EE0902",
+        "EE8901"
+      ],
+      "correquisitos": [],
+      "saberes": [
+        {
+          "codSaber": [
+            "ISC"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 1,
+      "electivo": 0,
+      "asistencia": 1,
+      "suficiencia": 0,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Desarrollar un sistema ciberfísico funcional desde cero mediante la integración práctica de conocimientos en control, electrónica, programación y documentación técnica, fomentando el trabajo en equipo y la gestión ágil de proyectos"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Diseñar e implementar un sistema ciberfísico funcional con base en requerimientos específicos"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Integrar hardware y software en una arquitectura robusta utilizando prácticas de diseño modular"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Validar el funcionamiento del sistema mediante pruebas de integración, simulaciones y mediciones en entorno controlado"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Documentar técnica y funcionalmente el sistema, considerando buenas prácticas de ingeniería"
+    },
+    {
+      "consecutivo": 5,
+      "objetivo": "Desarrollar habilidades de trabajo en equipo, comunicación técnica y gestión ágil de proyectos"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Fase de planificación del proyecto",
+      "subtemas": [
+        "Definición del problema",
+        "Recolección de requerimientos",
+        "Revisión de tecnologías disponibles"
+      ]
+    },
+    {
+      "tema": "Diseño del sistema",
+      "subtemas": [
+        "Arquitectura funcional de un sistema ciberfísico",
+        "Selección de componentes (sensores, actuadores, microcontroladores, integrados)",
+        "Diseño de controladores (PID, lógicos, discretos)",
+        "Diseño de comunicación (bus, protocolos, sincronización)"
+      ]
+    },
+    {
+      "tema": "Implementación",
+      "subtemas": [
+        "Desarrollo de circuitos electrónicos y su integración",
+        "Programación de sistemas embebidos",
+        "Integración con sistemas de supervisión (interfaces HMI, visualización, adquisición)"
+      ]
+    },
+    {
+      "tema": "Pruebas y validación",
+      "subtemas": [
+        "Planificación de pruebas",
+        "Evaluación de desempeño",
+        "Ajustes y mejoras"
+      ]
+    },
+    {
+      "tema": "Documentación del sistema",
+      "subtemas": [
+        "Documento de control de interfases (ICD)",
+        "Documento de ensamblaje",
+        "Documento de validación",
+        "Manual de usuario"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Seleccionarán un problema de ingeniería y definirán los requerimientos técnicos del sistema ciberfísico a desarrollar."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Diseñarán la arquitectura del sistema, integrando hardware, software y métodos de control automático."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Implementarán módulos funcionales utilizando componentes COTS, sistemas embebidos y herramientas de automatización."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Integrarán y validarán el sistema mediante pruebas técnicas y ajustes iterativos."
+    },
+    {
+      "consecutivo": 5,
+      "metodologia": "Gestionarán el proyecto utilizando enfoques ágiles y presentarán el producto final junto con su documentación técnica."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 3
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "incose2023",
+        "nasa2016expanded",
+        "cohen2015prototype"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "JRH0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE8104",
+        "EE0902"
+      ],
+      "despues": []
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE9001",
+      "nombre": ""
+    }
+  ]
+}

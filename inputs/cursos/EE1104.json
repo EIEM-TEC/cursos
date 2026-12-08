@@ -1,0 +1,53 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE1104",
+  "nombre": "Electiva II",
+  "creditos": 3,
+  "ubicaciones": [
+    {
+      "plan": "INS",
+      "area": "INS",
+      "semestre": 10,
+      "fila": 2,
+      "modalidad": "obligatorio",
+      "horasTeoria": 4,
+      "horasPractica": 0,
+      "requisitos": [],
+      "correquisitos": [],
+      "saberes": []
+    },
+    {
+      "plan": "AER",
+      "area": "AER",
+      "semestre": 10,
+      "fila": 8,
+      "modalidad": "obligatorio",
+      "horasTeoria": 4,
+      "horasPractica": 0,
+      "requisitos": [],
+      "correquisitos": [],
+      "saberes": []
+    },
+    {
+      "plan": "SCF",
+      "area": "SCF",
+      "semestre": 10,
+      "fila": 9,
+      "modalidad": "obligatorio",
+      "horasTeoria": 4,
+      "horasPractica": 0,
+      "requisitos": [],
+      "correquisitos": [],
+      "saberes": []
+    }
+  ],
+  "tipoActividad": "espacio_electivo",
+  "estadoPrograma": "no_aplica",
+  "equivalencias": [
+    {
+      "codigo": "EE1104",
+      "nombre": ""
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE8104",
+  "nombre": "Ingeniería de sistemas",
+  "creditos": 3,
+  "ubicaciones": [
+    {
+      "plan": "SCF",
+      "area": "SCF",
+      "semestre": 8,
+      "fila": 1,
+      "modalidad": "obligatorio",
+      "horasTeoria": 2,
+      "horasPractica": 2,
+      "requisitos": [
+        "EE0701"
+      ],
+      "correquisitos": [],
+      "saberes": [
+        {
+          "codSaber": [
+            "ISC"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 2,
+      "electivo": 0,
+      "asistencia": 1,
+      "suficiencia": 0,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Integrar principios, metodologías y herramientas de la ingeniería de sistemas en el análisis, diseño y gestión de sistemas, colaborando con equipos de trabajo multidisciplinarios"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Definir los requisitos y la arquitectura de los sistemas considerando las necesidades y expectativas de los interesados"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Integrar modelos de componentes físicos y cibernéticos en un sistema coherente y funcional"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Verificar el diseño del sistema o sus partes por medio de simulaciones"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Colaborar en equipos de trabajo multidisciplinarios en el análisis, diseño y gestión de sistemas"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Introducción a la Ingeniería de Sistemas",
+      "subtemas": [
+        "Conceptos fundamentales de la ingeniería de sistemas",
+        "Ciclo de vida del desarrollo de sistemas",
+        "Enfoque sistémico y pensamiento complejo en la resolución de problemas"
+      ]
+    },
+    {
+      "tema": "Trabajo colaborativo en equipos multidisciplinarios",
+      "subtemas": [
+        "Definición de roles",
+        "Estrategias de trabajo en equipos multidisciplinarios",
+        "Gestión de la información y la toma de decisiones",
+        "Planificación del trabajo y gestión de tareas",
+        "Control de versiones"
+      ]
+    },
+    {
+      "tema": "Definición y análisis de requisitos",
+      "subtemas": [
+        "Identificación de interesados y sus expectativas",
+        "Técnicas para la recopilación y análisis de requisitos",
+        "Diferentes niveles de requisitos y su relación con la arquitectura del sistema",
+        "Modelado de requisitos y especificaciones funcionales"
+      ]
+    },
+    {
+      "tema": "Diseño de la arquitectura",
+      "subtemas": [
+        "Principios y enfoques para el diseño de la arquitectura del sistema",
+        "Metodologías de evaluación de configuraciones del sistema (trade-off)",
+        "Gestión de interfaces y compatibilidad de sistemas",
+        "Estrategias para la integración de subsistemas en un sistema coherente"
+      ]
+    },
+    {
+      "tema": "Modelado, simulación y verificación del Diseño",
+      "subtemas": [
+        "Métodos de modelado para la representación de sistemas",
+        "Desarrollo de representaciones funcionales del sistema",
+        "Evaluación de desempeño y optimización de sistemas",
+        "Análisis de sensibilidad y pruebas iterativas en entornos virtuales",
+        "Verificación del sistema en escenarios simulados",
+        "Validación de requisitos"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Seleccionarán un sistema de interés, conformarán un grupo de trabajo para su desarrollo y asumirán roles específicos dentro de las disciplinas de la ingeniería electromecánica dentro del grupo."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Definirán y analizarán los requisitos del sistema en diferentes niveles."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Establecerán la arquitectura del sistema y evaluarán distintas configuraciones considerando costos, desempeño y factibilidad técnica."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Aplicarán herramientas de modelado para desarrollar representaciones funcionales del sistema ya integrado y realizar pruebas en entornos simulados que permitan evaluar su desempeño y cumplimiento de requisitos."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "incose2023",
+        "nasa2016expanded"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "JMJ0"
+      ]
+    }
+  ],
+  "atributos": [
+    {
+      "atributo": "Herramientas de ingeniería",
+      "nivel": "inicial"
+    }
+  ],
+  "relaciones": [
+    {
+      "antes": [
+        "EE0701"
+      ],
+      "despues": [
+        "EE9001"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE8104",
+      "nombre": ""
+    }
+  ]
+}

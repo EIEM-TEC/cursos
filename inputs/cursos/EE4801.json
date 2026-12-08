@@ -1,0 +1,264 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE4801",
+  "nombre": "Sistemas eléctricos de transmisión y distribución",
+  "creditos": 3,
+  "ubicaciones": [
+    {
+      "plan": "INS",
+      "area": "INS",
+      "semestre": 8,
+      "fila": 1,
+      "modalidad": "obligatorio",
+      "horasTeoria": 4,
+      "horasPractica": 0,
+      "requisitos": [],
+      "correquisitos": [
+        "EE0802"
+      ],
+      "saberes": [
+        {
+          "codSaber": [
+            "DTE"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 0,
+      "electivo": 0,
+      "asistencia": 0,
+      "suficiencia": 1,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Analizar el funcionamiento, modelado y operación de los sistemas de transmisión y distribución de energía eléctrica, considerando sus elementos fundamentales, métodos de análisis y tecnologías emergentes"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Describir la estructura de los sistemas de transmisión y distribución de energía eléctrica, representando los componentes fundamentales de los sistemas eléctricos de potencia, incluyendo generadores, transformadores, líneas de transmisión y elementos de compensación de potencia reactiva"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Determinar los métodos de análisis de flujos de potencia y estudios de cortocircuito para la evaluación del desempeño de las redes eléctricas"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Examinar el impacto de tecnologías emergentes como generación distribuida, almacenamiento de energía y redes inteligentes en la operación de los sistemas eléctricos"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Identificar las condiciones anormales en la red eléctrica y los mecanismos de protección, garantizando la seguridad y estabilidad operativa del sistema"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Introducción",
+      "subtemas": [
+        "Introducción al análisis de los sistemas eléctricos de potencia",
+        "Perspectivas generales de los sistemas de transmisión y distribución de energía eléctrica",
+        "Desafíos y oportunidades"
+      ]
+    },
+    {
+      "tema": "Elementos de modelado de sistemas eléctricos de potencia",
+      "subtemas": [
+        "Centrales eléctricas",
+        "Generador sincrónico: modelo y parámetros",
+        "Transformador de potencia: modelo y parámetros",
+        "Elementos de compensación de potencia reactiva",
+        "Subestaciones eléctricas",
+        "Cargas estáticas y dinámicas",
+        "Sistema pu"
+      ]
+    },
+    {
+      "tema": "Elementos estáticos de las redes eléctricas",
+      "subtemas": [
+        "Líneas aéreas",
+        "Líneas subterráneas",
+        "Resistencia, inductancia, capacitancia y conductancia de la línea de transmisión",
+        "Modelado de la línea de transmisión"
+      ]
+    },
+    {
+      "tema": "Modelado de las líneas de transmisión",
+      "subtemas": [
+        "Modelo de la línea corta",
+        "Modelo de la línea media",
+        "Modelo de la línea larga"
+      ]
+    },
+    {
+      "tema": "Modelado de componentes de los sistemas de distribución",
+      "subtemas": [
+        "Líneas eléctricas aéreas y subterráneas",
+        "Transformadores",
+        "Demanda",
+        "Generación distribuida e inversores",
+        "Sistemas de almacenamiento",
+        "Vehículos eléctricos"
+      ]
+    },
+    {
+      "tema": "Métodos de análsis de flujos de potencia",
+      "subtemas": [
+        "Planteamiento del problema de flujo de potencia",
+        "Aplicación de Gauss Seidel",
+        "Aplicación de Newton Rapson",
+        "Aplicación de Desacoplado rápido",
+        "Aplicación de Flujo de potencia DC",
+        "Reconocimiento y programación en software de simulación"
+      ]
+    },
+    {
+      "tema": "Análisis de fallas y estudio de cortocircuito",
+      "subtemas": [
+        "Planteamiento del problema de cortocircuito",
+        "Componentes simétricos",
+        "Síntesis de vectores desequilibrados a partir de componentes simétricos",
+        "Operadores, componentes simétricos de vectores asimétricos",
+        "Potencia en función de los componentes simétricos",
+        "Impedancias de secuencia y redes de secuencia",
+        "Fallas no simétricas",
+        "Análisis de fallas monofásicas, bifásicas y trifásicas",
+        "Interpretación de las redes de secuencia interconectadas",
+        "Análisis de fallas asimétricas utilizando la matriz de impedancias de barras"
+      ]
+    },
+    {
+      "tema": "Operación de sistemas de redes inteligentes de distribución",
+      "subtemas": [
+        "Sistemas avanzados para la gestión de la distribución",
+        "Flujos de potencia y el estimador de estados",
+        "Control de tensión y potencia reactiva",
+        "Análisis de cortocircuito simétrico y asimétrico",
+        "Esquemas de protección y gestión de fallas",
+        "Coordinación de recursos energéticos distribuidos",
+        "Coordinación operativa entre transmisión y distribución"
+      ]
+    },
+    {
+      "tema": "Análisis de condiciones anormales en la red",
+      "subtemas": [
+        "Sobretensiones por descargas atmosféricas",
+        "Origen de las descargas atmosféricas",
+        "Variaciones del campo eléctrico y formación de rayos",
+        "Pararrayos y zonas de protección, y modelo electro-geométrico",
+        "Parámetros eléctricos de las descargas y energía descargada",
+        "Blindaje",
+        "Sobretensiones por maniobra",
+        "Sobretensiones temporales y sobretensiones de frente lento",
+        "Sobretensiones de frente rápido y sobretensiones de frente muy rápido",
+        "Mecanismos de protección y perturbaciones de baja frecuencia",
+        "Perturbaciones de alta frecuencia y problemas por baja tensión"
+      ]
+    },
+    {
+      "tema": "Conceptos y aplicaciones de las redes inteligentes",
+      "subtemas": [
+        "Comunicaciones eléctricas y ciberseguridad",
+        "Manejo de demanda dinámica y medidores inteligentes",
+        "Automatización de sistemas de distribución",
+        "Sistemas de almacenamiento y electrónica de potencia"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Analizarán casos de estudio sobre la estructura y operación de los sistemas de transmisión y distribución de energía eléctrica."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Modelarán componentes de los sistemas eléctricos de potencia utilizando software de simulación."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Resolverán problemas numéricos de flujos de potencia y cortocircuito aplicando diferentes métodos de análisis."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Examinarán fallas en la red mediante la interpretación de redes de secuencia y análisis de condiciones anormales."
+    },
+    {
+      "consecutivo": 5,
+      "metodologia": "Interpretarán resultados de estudios eléctricos para proponer estrategias de mejora en la operación del sistema."
+    },
+    {
+      "consecutivo": 6,
+      "metodologia": "Comparararán diferentes modelos de líneas de transmisión y distribución para identificar sus ventajas y limitaciones."
+    },
+    {
+      "consecutivo": 7,
+      "metodologia": "Investigarán tendencias actuales en tecnologías de transmisión, distribución y automatización de redes eléctricas."
+    },
+    {
+      "consecutivo": 8,
+      "metodologia": "Presentarán informes técnicos sobre los resultados obtenidos en las simulaciones y análisis realizados."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "grainger1996gendis",
+        "kothari2008gendis",
+        "wildi2007gendis",
+        "kersting2012gendis",
+        "short2014gendis",
+        "gonen2008gendis",
+        "momoh2012gendis",
+        "ekanayake2012gendis",
+        "pinheiro2018gendis",
+        "migliavacca2020gendis"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "GGR0",
+        "GBG0",
+        "GMJ0",
+        "LMC0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE0702"
+      ],
+      "despues": [
+        "EE4901",
+        "EE5003"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE4801",
+      "nombre": ""
+    }
+  ]
+}

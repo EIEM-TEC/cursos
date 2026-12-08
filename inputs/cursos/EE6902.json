@@ -1,0 +1,227 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE6902",
+  "nombre": "Aerodinámica",
+  "creditos": 3,
+  "ubicaciones": [
+    {
+      "plan": "AER",
+      "area": "AER",
+      "semestre": 9,
+      "fila": 2,
+      "modalidad": "obligatorio",
+      "horasTeoria": 3,
+      "horasPractica": 1,
+      "requisitos": [
+        "EE0707"
+      ],
+      "correquisitos": [],
+      "saberes": [
+        {
+          "codSaber": [
+            "ACP"
+          ]
+        }
+      ]
+    },
+    {
+      "plan": "INS",
+      "area": "INS",
+      "semestre": 13,
+      "fila": 3,
+      "modalidad": "opcion_electiva",
+      "horasTeoria": 3,
+      "horasPractica": 1,
+      "requisitos": [
+        "EE4907"
+      ],
+      "correquisitos": [
+        "EE6801"
+      ],
+      "saberes": []
+    },
+    {
+      "plan": "SCF",
+      "area": "SCF",
+      "semestre": 13,
+      "fila": 3,
+      "modalidad": "opcion_electiva",
+      "horasTeoria": 3,
+      "horasPractica": 1,
+      "requisitos": [
+        "EE0707"
+      ],
+      "correquisitos": [
+        "EE6801"
+      ],
+      "saberes": []
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 2,
+      "electivo": 0,
+      "asistencia": 1,
+      "suficiencia": 0,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Aplicar los fundamentos de la aerodinámica, para el diseño, evaluación y optimización de aeronaves en diversos entornos operacionales"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Analizar los fundamentos de la aerodinámica y su aplicación en el diseño y operación de aeronaves"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Aplicar modelos matemáticos y herramientas computacionales en el análisis aerodinámico"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Integrar conocimientos de aerodinámica en el estudio del desempeño de aeronaves"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Introducción a la aerodinámica",
+      "subtemas": [
+        "Definición y principios fundamentales",
+        "Aplicaciones en la aviación"
+      ]
+    },
+    {
+      "tema": "Dinámica de fluidos aplicada a aeronaves",
+      "subtemas": [
+        "Ecuaciones de movimiento de los fluidos",
+        "Modelos de flujo aerodinámico"
+      ]
+    },
+    {
+      "tema": "Flujo compresible e incompresible",
+      "subtemas": [
+        "Principios de la mecánica de fluidos en aerodinámica",
+        "Aplicaciones en vuelos subsónicos y supersónicos"
+      ]
+    },
+    {
+      "tema": "Principios de sustentación y arrastre",
+      "subtemas": [
+        "Fuerzas aerodinámicas fundamentales",
+        "Coeficientes aerodinámicos y su interpretación"
+      ]
+    },
+    {
+      "tema": "Perfiles aerodinámicos y sus características",
+      "subtemas": [
+        "Diseño y clasificación de perfiles",
+        "Factores que afectan el rendimiento aerodinámico"
+      ]
+    },
+    {
+      "tema": "Propulsión aeronáutica y eficiencia energética",
+      "subtemas": [
+        "Tipos de sistemas de propulsión",
+        "Relación entre aerodinámica y propulsión"
+      ]
+    },
+    {
+      "tema": "Interacción aerodinámica-propulsión",
+      "subtemas": [
+        "Evaluación del rendimiento del sistema",
+        "Optimización del consumo energético"
+      ]
+    },
+    {
+      "tema": "Aplicaciones computacionales en aerodinámica",
+      "subtemas": [
+        "Simulación numérica de flujo aerodinámico",
+        "Software y herramientas de modelado"
+      ]
+    },
+    {
+      "tema": "Optimización aerodinámica",
+      "subtemas": [
+        "Métodos de diseño y optimización",
+        "Factores de mejora en eficiencia aerodinámica"
+      ]
+    },
+    {
+      "tema": "Análisis de casos en aerodinámica aplicada",
+      "subtemas": [
+        "Estudios de casos reales",
+        "Implementación de mejoras aerodinámicas en aeronaves"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán clases magistrales con material audiovisual y discusión en grupo sobre conceptos de aerodinámica."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Evaluarán configuraciones de flujo y eficiencia de sistemas aerodinámicos."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Simularán fenómenos aerodinámicos con herramientas computacionales."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Aplicarán principios aerodinámicos en el diseño de aeronaves."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "Anderson2017",
+        "Bertin2021",
+        "McCormick2009"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "GRN0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE0504",
+        "EE0607"
+      ],
+      "despues": [
+        "EE6903",
+        "EE7002",
+        "EE7003"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE6902",
+      "nombre": ""
+    }
+  ]
+}

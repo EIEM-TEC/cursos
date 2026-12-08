@@ -1,0 +1,126 @@
+{
+  "source_only_numbering_changed": true,
+  "historical_links_unchanged": true,
+  "remaining_curriculum_warnings": [
+    "CIB0105",
+    "SCF1003"
+  ],
+  "programs": {
+    "EE4807": {
+      "pdf": "outputs/programas/EE4807-Ventilación y aire comprimido.pdf",
+      "markdown": "outputs/programas/EE4807-Ventilación y aire comprimido.md",
+      "pages": 5,
+      "issues": [],
+      "bibliography_warnings": [],
+      "pdf_text_same_as_previous": true,
+      "pdf_sha256": "c76aefa74ade1dcb8bd723d81250dd2743be8263e6abfae2703692563d9dc1aa",
+      "md_sha256": "825ebe7f40d8f6488c62145a0400044651ebec39c4a506bbe5430c287b40db5e",
+      "sequence_change": {
+        "section": "metodologia",
+        "before": [
+          1,
+          1,
+          2,
+          3
+        ],
+        "after": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "all_pages_rendered": true,
+      "visual_review": "pass: all pages reviewed in rendered overview sheets"
+    },
+    "EE5003": {
+      "pdf": "outputs/programas/EE5003-Gestión de la energía.pdf",
+      "markdown": "outputs/programas/EE5003-Gestión de la energía.md",
+      "pages": 7,
+      "issues": [],
+      "bibliography_warnings": [
+        "[1025] Biber.pm:132> WARN - ISBN '9780367333434' in entry 'capehart2020guide' is invalid - run biber with '--validate_datamodel' for details.",
+        "[1025] Biber.pm:132> WARN - ISBN '9780367417394' in entry 'thumann2020handbook' is invalid - run biber with '--validate_datamodel' for details.",
+        "[1025] Biber.pm:132> WARN - ISBN '9783030656170' in entry 'hohenthal2021footprint' is invalid - run biber with '--validate_datamodel' for details."
+      ],
+      "pdf_text_same_as_previous": true,
+      "pdf_sha256": "823515eec6bb1b82c29ce31b779fb9bfedb55f8892191c360a93f8924fc008da",
+      "md_sha256": "6286814091a373b6879934264cf06118aadc1ca5dde7fae0db6d4df283359245",
+      "sequence_change": {
+        "section": "metodologia",
+        "before": [
+          1,
+          2,
+          3,
+          3,
+          3
+        ],
+        "after": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "all_pages_rendered": true,
+      "visual_review": "pass: all pages reviewed in rendered overview sheets"
+    },
+    "EE6901": {
+      "pdf": "outputs/programas/EE6901-Aviónica.pdf",
+      "markdown": "outputs/programas/EE6901-Aviónica.md",
+      "pages": 6,
+      "issues": [],
+      "bibliography_warnings": [],
+      "pdf_text_same_as_previous": true,
+      "pdf_sha256": "c6266739831479d39fb06c6e6c669f4dec1fd63ac17a94d3385f76a82dc48d67",
+      "md_sha256": "7c171c367eb37398038ae8ab3896f65eecfcfdb6f6c21dcc210914ad1108c0d3",
+      "sequence_change": {
+        "section": "metodologia",
+        "before": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "after": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "all_pages_rendered": true,
+      "visual_review": "pass: all pages reviewed in rendered overview sheets"
+    },
+    "EE7003": {
+      "pdf": "outputs/programas/EE7003-Control automático de vuelo.pdf",
+      "markdown": "outputs/programas/EE7003-Control automático de vuelo.md",
+      "pages": 6,
+      "issues": [],
+      "bibliography_warnings": [],
+      "pdf_text_same_as_previous": true,
+      "pdf_sha256": "d3de587012e23eb8ce9c991df7b4f2b859659ab187f00a7ef01e732505090e1b",
+      "md_sha256": "5440a081fde42297de29591641474e2dbdba928fe87fce3b7689a99dbc50c3ce",
+      "sequence_change": {
+        "section": "objetivos",
+        "before": [
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "after": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "all_pages_rendered": true,
+      "visual_review": "pass: all pages reviewed in rendered overview sheets"
+    }
+  }
+}

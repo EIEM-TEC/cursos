@@ -1,0 +1,233 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE8903",
+  "nombre": "Aplicaciones de Inteligencia Artificial",
+  "creditos": 3,
+  "ubicaciones": [
+    {
+      "plan": "SCF",
+      "area": "SCF",
+      "semestre": 9,
+      "fila": 3,
+      "modalidad": "obligatorio",
+      "horasTeoria": 2,
+      "horasPractica": 2,
+      "requisitos": [
+        "EE8807"
+      ],
+      "correquisitos": [],
+      "saberes": [
+        {
+          "codSaber": [
+            "AYD"
+          ]
+        }
+      ]
+    },
+    {
+      "plan": "INS",
+      "area": "INS",
+      "semestre": 14,
+      "fila": 3,
+      "modalidad": "opcion_electiva",
+      "horasTeoria": 2,
+      "horasPractica": 2,
+      "requisitos": [],
+      "correquisitos": [
+        "EE8807"
+      ],
+      "saberes": []
+    },
+    {
+      "plan": "AER",
+      "area": "AER",
+      "semestre": 14,
+      "fila": 3,
+      "modalidad": "opcion_electiva",
+      "horasTeoria": 2,
+      "horasPractica": 2,
+      "requisitos": [],
+      "correquisitos": [
+        "EE8807"
+      ],
+      "saberes": []
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 2,
+      "electivo": 0,
+      "asistencia": 1,
+      "suficiencia": 0,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Desarrollar soluciones inteligentes para sistemas ciberfísicos mediante técnicas de inteligencia artificial simbólica y conexionista"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Aplicar técnicas de representación del conocimiento y razonamiento simbólico para la toma de decisiones en sistemas ciberfísicos"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Diseñar modelos inteligentes mediante lógica difusa, algoritmos evolutivos y aprendizaje automático"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Implementar soluciones de inteligencia artificial en plataformas embebidas con restricciones de cómputo"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Evaluar el desempeño, la seguridad y la confiabilidad de modelos inteligentes en contextos industriales"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Fundamentos de Inteligencia Artificial para sistemas ciberfísicos",
+      "subtemas": [
+        "Definición y evolución de la IA",
+        "Diferencias entre IA simbólica y conexionista",
+        "Relación entre IA, automatización, robótica y CPS",
+        "Aplicaciones de IA en la industria y sistemas embebidos"
+      ]
+    },
+    {
+      "tema": "Representación del conocimiento y toma de decisiones",
+      "subtemas": [
+        "Lógica proposicional y de primer orden",
+        "Sistemas expertos basados en reglas",
+        "Razonamiento simbólico y basado en casos",
+        "Planificación automatizada de tareas",
+        "Agentes inteligentes y entornos dinámicos"
+      ]
+    },
+    {
+      "tema": "Control Inteligente y sistemas Difusos",
+      "subtemas": [
+        "Conceptos de lógica difusa",
+        "Diseño de controladores difusos",
+        "Aplicaciones en sistemas de control adaptativo y confort ambiental",
+        "Comparación con control clásico"
+      ]
+    },
+    {
+      "tema": "Algoritmos evolutivos y optimización inteligente",
+      "subtemas": [
+        "Introducción a la computación evolutiva",
+        "Algoritmos genéticos y evolución diferencial",
+        "Aplicaciones en diseño de sistemas y optimización de recursos",
+        "Casos prácticos: asignación de tareas, ajuste de parámetros"
+      ]
+    },
+    {
+      "tema": "Aprendizaje Automático en Sistemas Ciberfísicos",
+      "subtemas": [
+        "Tipos de aprendizaje: supervisado, no supervisado, por refuerzo",
+        "Preprocesamiento y análisis de datos de sensores",
+        "Clasificación, regresión y clustering en señales reales",
+        "Métricas y validación de modelos"
+      ]
+    },
+    {
+      "tema": "Redes neuronales y Aprendizaje Profundo",
+      "subtemas": [
+        "Perceptrones y redes multicapa (MLP)",
+        "Redes convolucionales (CNN) para visión artificial",
+        "Redes recurrentes (RNN/LSTM) para series temporales",
+        "Limitaciones, overfitting y estrategias de regularización"
+      ]
+    },
+    {
+      "tema": "Implementación de IA en Plataformas Embebidas",
+      "subtemas": [
+        "Restricciones de cómputo y consumo energético",
+        "Herramientas: TensorFlow Lite, Edge Impulse, MicroPython",
+        "Inferencia en tiempo real en microcontroladores (ESP32, STM32, etc.)",
+        "Integración en sistemas IoT: monitoreo, actuadores y feedback"
+      ]
+    },
+    {
+      "tema": "Evaluación, Seguridad y Ética de Sistemas Inteligentes",
+      "subtemas": [
+        "Fiabilidad y validación de modelos en producción",
+        "Ciberseguridad en modelos integrados",
+        "Explicabilidad y transparencia en IA embebida",
+        "Riesgos éticos: autonomía, sesgos, fallos en decisiones críticas",
+        "Ética y confiabilidad en sistemas inteligentes"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán instrucción sobre los fundamentos y aplicaciones de técnicas de inteligencia artificial simbólica y conexionista en sistemas ciberfísicos."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Implementarán modelos inteligentes en plataformas de simulación y programación."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Analizarán casos de estudio reales y simulados para aplicar técnicas como lógica difusa, planificación, redes neuronales y algoritmos evolutivos."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Evaluarán el comportamiento y desempeño de soluciones inteligentes mediante pruebas en entornos simulados o dispositivos físicos con restricciones reales."
+    },
+    {
+      "consecutivo": 5,
+      "metodologia": "Integrarán modelos inteligentes en plataformas embebidas o de bajo consumo."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "russell2020artificial",
+        "zhang2021fundamentals"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "FMG0",
+        "JMJ0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE8807"
+      ],
+      "despues": [
+        "EE9201",
+        "EE9202"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE8903",
+      "nombre": ""
+    }
+  ]
+}

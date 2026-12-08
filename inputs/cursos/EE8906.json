@@ -1,0 +1,189 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE8906",
+  "nombre": "Robótica",
+  "creditos": 3,
+  "ubicaciones": [
+    {
+      "plan": "SCF",
+      "area": "SCF",
+      "semestre": 9,
+      "fila": 6,
+      "modalidad": "obligatorio",
+      "horasTeoria": 2,
+      "horasPractica": 2,
+      "requisitos": [
+        "EE0806"
+      ],
+      "correquisitos": [
+        "EE8907"
+      ],
+      "saberes": [
+        {
+          "codSaber": [
+            "RBT"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 2,
+      "electivo": 0,
+      "asistencia": 1,
+      "suficiencia": 0,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Desarrollar los principios teóricos y prácticos de la robótica, integrando conocimientos de mecánica, electrónica, programación y control"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Comprender los principios teórico y prácticos de la robótica industrial"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Programar robots industriales utilizando lenguajes de programación específicos"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Analizar cadenas cinemáticas e inversas"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Aplicar técnicas de control automático en sistemas robóticos"
+    },
+    {
+      "consecutivo": 5,
+      "objetivo": "Desarrollar habilidades prácticas en la configuración y operación de robots"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Introducción a la Robótica Industrial",
+      "subtemas": [
+        "Historia y evolución",
+        "Tipos de robots industriales",
+        "Preliminares matemáticos"
+      ]
+    },
+    {
+      "tema": "Cinemática directa",
+      "subtemas": [
+        "Modelado de robots",
+        "Matrices de transformación homogénea"
+      ]
+    },
+    {
+      "tema": "Cinemática inversa",
+      "subtemas": [
+        "Solución de ecuaciones cinemáticas",
+        "Métodos numéricos y analíticos"
+      ]
+    },
+    {
+      "tema": "Dinámica de robots",
+      "subtemas": [
+        "Ecuaciones de movimiento",
+        "Control de trayectoria",
+        "Planeación de rutas"
+      ]
+    },
+    {
+      "tema": "Programación de robots",
+      "subtemas": [
+        "Lenguajes de programación",
+        "Simulación y pruebas"
+      ]
+    },
+    {
+      "tema": "Sensores y Actuadores",
+      "subtemas": [
+        "Tipos y aplicaciones",
+        "Integración en sistemas robóticos"
+      ]
+    },
+    {
+      "tema": "Control Automático en Robótica",
+      "subtemas": [
+        "Control de posición",
+        "Control de movimiento",
+        "Control de Secuencia y rutas"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán clases magistrales con material audiovisual y discusión en grupo sobre conceptos de robótica"
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Aprenderán a programar y operar robots industriales utilizando lenguajes de programación específicos, lo que les permitirá configurar y controlar robots en entornos reales."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Desarrollarán la capacidad de analizar y diseñar cadenas cinemáticas e inversas, comprendiendo cómo se mueven y funcionan los robots, lo cual es esencial para la resolución de problemas y la optimización de movimientos."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Aplicarán técnicas de control automático, como el control PID, en sistemas robóticos, integrando conocimientos previos y mejorando la precisión y eficiencia de los robots."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "craig2005",
+        "spong2006",
+        "ghosal2006",
+        "lynch2017",
+        "corke2023robotics",
+        "lynch2017modern"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "JGF0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE0704",
+        "EE0804",
+        "EE0806"
+      ],
+      "despues": [
+        "EE9201"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE8906",
+      "nombre": ""
+    }
+  ]
+}

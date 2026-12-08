@@ -1,0 +1,184 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE0803",
+  "nombre": "Laboratorio de máquinas eléctricas II",
+  "creditos": 1,
+  "ubicaciones": [
+    {
+      "plan": "TRC",
+      "area": "IEE",
+      "semestre": 8,
+      "fila": 3,
+      "modalidad": "obligatorio",
+      "horasTeoria": 0,
+      "horasPractica": 2,
+      "requisitos": [],
+      "correquisitos": [
+        "EE0802"
+      ],
+      "saberes": [
+        {
+          "codSaber": [
+            "MEE",
+            "MET"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 1,
+      "electivo": 0,
+      "asistencia": 1,
+      "suficiencia": 0,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Realizar experimentos de máquinas eléctricas sincrónicas y máquinas de corriente directa para la comprensión de su funcionamiento, diseño y aplicaciones en sistemas eléctricos y de accionamiento"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Aplicar métodos de medición y metrología para la determinación de variables eléctricas y mecánicas en máquinas eléctricas sincrónicas y máquinas de corriente directa"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Evaluar el desempeño de máquinas eléctricas sincrónicas y máquinas de corriente directa bajo diferentes condiciones de carga y operación, identificando factores que afectan su eficiencia"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Analizar los resultados experimentales obtenidos en pruebas de máquinas eléctricas sincrónicas y máquinas de corriente directa"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Interpretar los resultados, desarrollando informes y documentos de los experimentos a máquinas eléctricas sincrónicas y máquinas de corriente directa"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Alternadores sincrónicos aislados",
+      "subtemas": []
+    },
+    {
+      "tema": "Pruebas de la máquina sincrónica (reactancia y resistencia armadura)",
+      "subtemas": []
+    },
+    {
+      "tema": "Curva de capacidad del alternador",
+      "subtemas": []
+    },
+    {
+      "tema": "Alternador sincrónico en RED",
+      "subtemas": []
+    },
+    {
+      "tema": "Motores sincrónicos curvas en V",
+      "subtemas": []
+    },
+    {
+      "tema": "Motor sincrónico condensador sincrónico",
+      "subtemas": []
+    },
+    {
+      "tema": "Generador corriente directa: conexión shunt e independiente",
+      "subtemas": []
+    },
+    {
+      "tema": "Generador corriente directa: conexión compuesta",
+      "subtemas": []
+    },
+    {
+      "tema": "Motor corriente directa: conexión shunt",
+      "subtemas": []
+    },
+    {
+      "tema": "Motor corriente directa: conexión compuesta",
+      "subtemas": []
+    },
+    {
+      "tema": "Motor corriente directa: métodos de control de velocidad",
+      "subtemas": []
+    },
+    {
+      "tema": "Motor a pasos",
+      "subtemas": []
+    },
+    {
+      "tema": "Servomotor",
+      "subtemas": []
+    },
+    {
+      "tema": "Motor universal",
+      "subtemas": []
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Realizarán experimentos para comprobar los conceptos de máquinas eléctricas sincrónicas y máquinas de corriente directa."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Redactarán reportes de los experimentos realizados en cada una de las sesiones de laboratorios."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "liwschitz1981maquinas",
+        "chapman2012maquinas",
+        "kosow2021maquinas",
+        "wildi2007maquinas",
+        "fraile2016maquinas",
+        "fitzgerald1975maquinas"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "OGC0",
+        "GBG0",
+        "GGR0",
+        "NVP0",
+        "SMO0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE0702",
+        "EE0703"
+      ],
+      "despues": [
+        "EE4801",
+        "EE4901"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE0803",
+      "nombre": ""
+    }
+  ]
+}

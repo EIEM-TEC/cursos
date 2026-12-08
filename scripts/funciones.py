@@ -162,10 +162,14 @@ def colocar_titulo(titulo,color):
 def colocar_curso(codigo,nombre,fila,semestre,sesgo,horasteoria,horaspractica,creditos,color):
     dump = NoEscape(r"\draw ")
     dump += NoEscape(f"({round(6.87*(semestre-sesgo)+0.5,2)},{round(-4.2*fila-0.5,2)})")
-    dump += NoEscape(f"pic{{curso={{{codigo},{nombre},{round(horasteoria)},{round(horaspractica)},{round(creditos)},{color}}}}};")
+    theory = "?" if np.isnan(horasteoria) else str(round(horasteoria))
+    practice = "?" if np.isnan(horaspractica) else str(round(horaspractica))
+    dump += NoEscape(f"pic{{curso={{{codigo},{nombre},{theory},{practice},{round(creditos)},{color}}}}};")
     return dump
 
 def colocar_semestre(semestre,sesgo,color,horasteoriasemestre,horaspracticasemestre,creditossemestre):
+    horasteoriasemestre = "?" if np.isnan(horasteoriasemestre) else str(round(horasteoriasemestre))
+    horaspracticasemestre = "?" if np.isnan(horaspracticasemestre) else str(round(horaspracticasemestre))
     dump = NoEscape(r"\draw ")
     dump += NoEscape(f"({round(6.87*(semestre-sesgo)+0.5,2)},{round(0)})")
     if semestre == 0:
@@ -308,8 +312,9 @@ def malla_enf(malla,cursos,sesgo,lista,nombrearea,area_colors,titulo,rango,enf):
             #malla.append(colocar_notasTC("Debe realizarse una Práctica Profesional para poder escoger la salida lateral de bachillerato. Esta equivale a 7 créditos y 315 horas laboradas en un semestre",2))
         cursos_enf = cursos[cursos["area"].isin(lista)]
         for semestre in rango:
-            horasteoriasemestre = cursos_enf[cursos_enf.semestre == semestre].horasTeoria.sum()
-            horaspracticasemestre = cursos_enf[cursos_enf.semestre == semestre].horasPractica.sum()
+            semester_rows = cursos_enf[cursos_enf.semestre == semestre]
+            horasteoriasemestre = semester_rows.horasTeoria.sum(min_count=len(semester_rows))
+            horaspracticasemestre = semester_rows.horasPractica.sum(min_count=len(semester_rows))
             creditossemestre = cursos_enf[cursos_enf.semestre == semestre].creditos.sum()
             malla.append(colocar_semestre(semestre,sesgo,"lightgray",horasteoriasemestre,horaspracticasemestre,creditossemestre))            
         for id in cursos_enf.id:

@@ -1,0 +1,555 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Curso EE: una definición y sus ubicaciones",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "const": "../../schemas/curso.schema.json"
+    },
+    "version": {
+      "const": 2
+    },
+    "codigo": {
+      "type": "string",
+      "pattern": "^EE[0-9]{4}$"
+    },
+    "nombre": {
+      "type": "string",
+      "minLength": 1
+    },
+    "creditos": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "ubicaciones": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "plan": {
+            "enum": [
+              "TRC",
+              "INS",
+              "AER",
+              "SCF"
+            ]
+          },
+          "area": {
+            "type": "string",
+            "pattern": "^[A-Z]{3}$"
+          },
+          "semestre": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 14
+          },
+          "fila": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "modalidad": {
+            "enum": [
+              "obligatorio",
+              "opcion_electiva"
+            ]
+          },
+          "horasTeoria": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "horasPractica": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "requisitos": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[A-Z]{2}[0-9]{4}$"
+            },
+            "uniqueItems": true
+          },
+          "correquisitos": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[A-Z]{2}[0-9]{4}$"
+            },
+            "uniqueItems": true
+          },
+          "saberes": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "codSaber": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                }
+              },
+              "required": [
+                "codSaber"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "plan",
+          "area",
+          "semestre",
+          "fila",
+          "modalidad",
+          "horasTeoria",
+          "horasPractica",
+          "requisitos",
+          "correquisitos",
+          "saberes"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    },
+    "equivalencias": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "codigo": {
+            "type": "string"
+          },
+          "nombre": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "codigo",
+          "nombre"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "tipoActividad": {
+      "enum": [
+        "curso",
+        "espacio_electivo",
+        "trabajo_final_graduacion"
+      ]
+    },
+    "estadoPrograma": {
+      "enum": [
+        "disponible",
+        "no_aplica",
+        "pendiente"
+      ]
+    },
+    "detalles": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "tipo": {
+            "type": "integer",
+            "minimum": 0,
+            "enum": [
+              0,
+              1,
+              2
+            ]
+          },
+          "electivo": {
+            "type": "integer",
+            "minimum": 0,
+            "enum": [
+              0,
+              1
+            ]
+          },
+          "asistencia": {
+            "type": "integer",
+            "minimum": 0,
+            "enum": [
+              0,
+              1
+            ]
+          },
+          "suficiencia": {
+            "type": "integer",
+            "minimum": 0,
+            "enum": [
+              0,
+              1
+            ]
+          },
+          "reconocimiento": {
+            "type": "integer",
+            "minimum": 0,
+            "enum": [
+              0,
+              1
+            ]
+          },
+          "aprobacion": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 4,
+            "maxItems": 4
+          }
+        },
+        "required": [
+          "tipo",
+          "electivo",
+          "asistencia",
+          "suficiencia",
+          "reconocimiento",
+          "aprobacion"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1,
+      "maxItems": 1
+    },
+    "objetivos": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "consecutivo": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "objetivo": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "consecutivo",
+          "objetivo"
+        ],
+        "additionalProperties": false
+      },
+      "description": "En orden por consecutivo: el primero es general; los demás son específicos. Se conserva la numeración original.",
+      "minItems": 2
+    },
+    "contenidos": {
+      "type": "array",
+      "items": {
+        "oneOf": [
+          {
+            "$ref": "#/$defs/tema"
+          },
+          {
+            "type": "object",
+            "properties": {
+              "texto": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "texto"
+            ],
+            "additionalProperties": false
+          }
+        ]
+      },
+      "description": "Unidades y subtemas. texto conserva líneas originales sin marcador de jerarquía.",
+      "minItems": 1
+    },
+    "metodologia": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "consecutivo": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "metodologia": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "consecutivo",
+          "metodologia"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    },
+    "evaluacion": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "tipoEval": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "required": [
+          "tipoEval"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1,
+      "maxItems": 1
+    },
+    "bibliografia": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "bibtex": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "required": [
+          "bibtex"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1,
+      "maxItems": 1
+    },
+    "docentes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "profesores": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "required": [
+          "profesores"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1,
+      "maxItems": 1
+    },
+    "relaciones": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "antes": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[A-Z]{2}[0-9]{4}$"
+            }
+          },
+          "despues": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[A-Z]{2}[0-9]{4}$"
+            }
+          }
+        },
+        "required": [
+          "antes",
+          "despues"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1,
+      "maxItems": 1
+    },
+    "atributos": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "atributo": {
+            "type": "string"
+          },
+          "nivel": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "atributo",
+          "nivel"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "$schema",
+    "version",
+    "codigo",
+    "nombre",
+    "creditos",
+    "ubicaciones",
+    "equivalencias",
+    "tipoActividad",
+    "estadoPrograma"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "tema": {
+      "type": "object",
+      "required": [
+        "tema",
+        "subtemas"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "tema": {
+          "type": "string",
+          "minLength": 1
+        },
+        "subtemas": {
+          "type": "array",
+          "items": {
+            "oneOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "$ref": "#/$defs/tema"
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "tipoActividad": {
+            "const": "curso"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "detalles",
+          "objetivos",
+          "contenidos",
+          "metodologia",
+          "evaluacion",
+          "bibliografia",
+          "docentes",
+          "relaciones",
+          "atributos"
+        ],
+        "properties": {
+          "estadoPrograma": {
+            "const": "disponible"
+          }
+        }
+      },
+      "else": {
+        "not": {
+          "anyOf": [
+            {
+              "required": [
+                "detalles"
+              ]
+            },
+            {
+              "required": [
+                "objetivos"
+              ]
+            },
+            {
+              "required": [
+                "contenidos"
+              ]
+            },
+            {
+              "required": [
+                "metodologia"
+              ]
+            },
+            {
+              "required": [
+                "evaluacion"
+              ]
+            },
+            {
+              "required": [
+                "bibliografia"
+              ]
+            },
+            {
+              "required": [
+                "docentes"
+              ]
+            },
+            {
+              "required": [
+                "relaciones"
+              ]
+            },
+            {
+              "required": [
+                "atributos"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "tipoActividad": {
+            "const": "espacio_electivo"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "estadoPrograma": {
+            "const": "no_aplica"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "tipoActividad": {
+            "const": "trabajo_final_graduacion"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "estadoPrograma": {
+            "const": "pendiente"
+          }
+        }
+      }
+    }
+  ]
+}

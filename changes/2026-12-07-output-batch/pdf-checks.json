@@ -1,0 +1,1240 @@
+{
+  "EE0107": {
+    "codigo": "EE0107",
+    "filename": "EE0107-Dibujo técnico.pdf",
+    "pages": 9,
+    "sha256": "eaffd8d5bb6fd377d08ecb498e074f4516a9788dc122f50d311f6fb2d4d2eb4c",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 9
+  },
+  "EE0108": {
+    "codigo": "EE0108",
+    "filename": "EE0108-Introducción a la ingeniería electromecánica.pdf",
+    "pages": 9,
+    "sha256": "0ff2f9988477c3f29bbb804ffd4d500f4372fbb1e763c9ea8423ea29dd219426",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 9
+  },
+  "EE0207": {
+    "codigo": "EE0207",
+    "filename": "EE0207-Estática.pdf",
+    "pages": 8,
+    "sha256": "324e20ab415bb6459dfc935b5c1c2377630ea396262dacff8390a5d6e0b65b64",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 8
+  },
+  "EE0303": {
+    "codigo": "EE0303",
+    "filename": "EE0303-Análisis de circuitos I.pdf",
+    "pages": 7,
+    "sha256": "437b084582de23304c3a81f9c768227036a08d1497fd66789542bac50a3c6f50",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998,
+      12.83167
+    ],
+    "rendered_pages": 7
+  },
+  "EE0304": {
+    "codigo": "EE0304",
+    "filename": "EE0304-Laboratorio de circuitos I.pdf",
+    "pages": 6,
+    "sha256": "72a5c5dbf662c68db49fd79f7c2cfd3427cc7fac11a9fddd20fe76277a9f5e1f",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998,
+      12.83167
+    ],
+    "rendered_pages": 6
+  },
+  "EE0305": {
+    "codigo": "EE0305",
+    "filename": "EE0305-Transductores.pdf",
+    "pages": 7,
+    "sha256": "eda80014381706418ecfef199f34f843e5d1caa29c89cbfb752c37ba91da157a",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 7
+  },
+  "EE0307": {
+    "codigo": "EE0307",
+    "filename": "EE0307-Dinámica.pdf",
+    "pages": 7,
+    "sha256": "e304ea561a1f1aeda9703a2452be3ef23e4c5e26e6d8cd019ec3f3d58e61ddaf",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 7
+  },
+  "EE0403": {
+    "codigo": "EE0403",
+    "filename": "EE0403-Análisis de circuitos II.pdf",
+    "pages": 7,
+    "sha256": "6d8c7bfbf866b36ff75bb800041a6fb992da64f8c96aee8483747ee36d619b6e",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998,
+      12.83167
+    ],
+    "rendered_pages": 7
+  },
+  "EE0404": {
+    "codigo": "EE0404",
+    "filename": "EE0404-Laboratorio de circuitos II.pdf",
+    "pages": 6,
+    "sha256": "eb80f4f5a747f115e3998a46aa4b55014c5aebb86d878c28553306c7e541a95b",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998,
+      12.83167
+    ],
+    "rendered_pages": 6
+  },
+  "EE0405": {
+    "codigo": "EE0405",
+    "filename": "EE0405-Instrumentación.pdf",
+    "pages": 6,
+    "sha256": "d4e67317b81bc24c1fab9171df61f600e68e8d75703de38a0291e96b438d6678",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 6
+  },
+  "EE0407": {
+    "codigo": "EE0407",
+    "filename": "EE0407-Termodinámica.pdf",
+    "pages": 6,
+    "sha256": "fe75181f83a9a74f4eac4f058af190913a26589d82403ac22575bd087b086a26",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 6
+  },
+  "EE0503": {
+    "codigo": "EE0503",
+    "filename": "EE0503-Sistemas analógicos.pdf",
+    "pages": 6,
+    "sha256": "150d1bb8b0e909f043adc07f64d044e5f9016f7901e6b306190d5350cae24a7c",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 6
+  },
+  "EE0504": {
+    "codigo": "EE0504",
+    "filename": "EE0504-Modelado y simulación de sistemas.pdf",
+    "pages": 6,
+    "sha256": "72773d26595b2c36764cbaa822875950bbcedcdb4d1ef4942b1005b88864ce49",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 6
+  },
+  "EE0507": {
+    "codigo": "EE0507",
+    "filename": "EE0507-Manufactura.pdf",
+    "pages": 7,
+    "sha256": "4b00f3cb1fb6c0fd6289772a382bc84aec7cfea5149b5c5864d99288abf3ce47",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 7
+  },
+  "EE0508": {
+    "codigo": "EE0508",
+    "filename": "EE0508-Laboratorio de manufactura.pdf",
+    "pages": 6,
+    "sha256": "76a24c4f284e0c45b9eec99f6c000bd4a5decc660480c629752500db1067bbcd",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998,
+      16.66176
+    ],
+    "rendered_pages": 6
+  },
+  "EE0602": {
+    "codigo": "EE0602",
+    "filename": "EE0602-Fiabilidad y disponibilidad de sistemas electromecánicos.pdf",
+    "pages": 7,
+    "sha256": "2205c1f1d4cfa93aaa8ae84f32b2798b5f5702739456a486a16b6441b40e4824",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 7
+  },
+  "EE0608": {
+    "codigo": "EE0608",
+    "filename": "EE0608-Laboratorio de mecánica de fluidos.pdf",
+    "pages": 6,
+    "sha256": "d37ee16632b972a93176a5a206cedd3ebb424e7c4056c253e78fe271539e8511",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 6
+  },
+  "EE0604": {
+    "codigo": "EE0604",
+    "filename": "EE0604-Sistemas digitales.pdf",
+    "pages": 7,
+    "sha256": "5b07d75dbc9952e8a43b6e880199aebf6d528e9979cb0189143805d8fb5f28ed",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998,
+      5.12936,
+      14.76526
+    ],
+    "rendered_pages": 7
+  },
+  "EE0605": {
+    "codigo": "EE0605",
+    "filename": "EE0605-Resistencia de materiales.pdf",
+    "pages": 9,
+    "sha256": "30f9f97da125ce4b6ffdb37a9a6e589c6bd4bb62c9361c87e2148e9197910580",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 9
+  },
+  "EE0607": {
+    "codigo": "EE0607",
+    "filename": "EE0607-Mecánica de fluidos.pdf",
+    "pages": 7,
+    "sha256": "885b96c63f7db4347169235f3a8fbfe6bef8444c39547d4170d7453e51642f51",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 7
+  },
+  "EE0609": {
+    "codigo": "EE0609",
+    "filename": "EE0609-Dibujo industrial.pdf",
+    "pages": 8,
+    "sha256": "529fffec1a961b7f52a96e64d8ce53e1bcc3a47bfb536f92f26793c8a3910d7c",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 8
+  },
+  "EE0701": {
+    "codigo": "EE0701",
+    "filename": "EE0701-Administración de proyectos.pdf",
+    "pages": 7,
+    "sha256": "750d4eba0ba0c954f52f455e5f71ed53311e6b2c173c1cca2de317741073a959",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998,
+      1.21646
+    ],
+    "rendered_pages": 7
+  },
+  "EE0703": {
+    "codigo": "EE0703",
+    "filename": "EE0703-Laboratorio de máquinas eléctricas I.pdf",
+    "pages": 6,
+    "sha256": "d0d6e795d18cbea1d54f9bf3d1d114329b6f4c7ff346dc95003fe6b0cbdbb955",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 6
+  },
+  "EE0702": {
+    "codigo": "EE0702",
+    "filename": "EE0702-Máquinas eléctricas I.pdf",
+    "pages": 9,
+    "sha256": "5e81c55156d82712a8393cfe1d7c8886b6e865097b279cd02c5d95f32baef2b9",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 9
+  },
+  "EE0704": {
+    "codigo": "EE0704",
+    "filename": "EE0704-Control automático.pdf",
+    "pages": 6,
+    "sha256": "815b8a13f5d578daa8380bfdeef59ae303978b8c75d7e4a57ce6dd06ad2b9d72",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 6
+  },
+  "EE0705": {
+    "codigo": "EE0705",
+    "filename": "EE0705-Microcontroladores.pdf",
+    "pages": 6,
+    "sha256": "e5c3c98f6d251b19a4309e8f00c3c7212827cd920de5ad802313722891fdd02c",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 6
+  },
+  "EE0707": {
+    "codigo": "EE0707",
+    "filename": "EE0707-Sistemas térmicos.pdf",
+    "pages": 6,
+    "sha256": "f8fe674ec44bc4313dc8b850b036c7c35e6f6fae41b06d66727485ac0f889302",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 6
+  },
+  "EE0706": {
+    "codigo": "EE0706",
+    "filename": "EE0706-Elementos de máquinas.pdf",
+    "pages": 10,
+    "sha256": "0936fe1360e1bcdbb1aa86e6ec197c3834edada7d894114d0dbf76e154256458",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 10
+  },
+  "EE0708": {
+    "codigo": "EE0708",
+    "filename": "EE0708-Laboratorio de sistemas térmicos.pdf",
+    "pages": 5,
+    "sha256": "63f1e72dbfa6bc15735e09b6c73aa67d689ad76181b6858df010564127176cfe",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 5
+  },
+  "EE0802": {
+    "codigo": "EE0802",
+    "filename": "EE0802-Máquinas eléctricas II.pdf",
+    "pages": 9,
+    "sha256": "017ab61df01dfed7e288605a96d81b30cc371eacb68d7250f9b855d95493504f",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 9
+  },
+  "EE0804": {
+    "codigo": "EE0804",
+    "filename": "EE0804-Control por eventos discretos.pdf",
+    "pages": 7,
+    "sha256": "e1094c856789cf911756643e1bbbea75afad1d4edad9a8deb0ac6dedb3028cd7",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 7
+  },
+  "EE0803": {
+    "codigo": "EE0803",
+    "filename": "EE0803-Laboratorio de máquinas eléctricas II.pdf",
+    "pages": 6,
+    "sha256": "d655200e275d08bd6c37d1910cba89b467512ca069301fa7e10152e350e6f0e9",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 6
+  },
+  "EE0805": {
+    "codigo": "EE0805",
+    "filename": "EE0805-Laboratorio de control.pdf",
+    "pages": 6,
+    "sha256": "6efcc28a473b980397b5b4b7b9cf89a489c0cd96f32d475dff205f35e32bddc2",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 6
+  },
+  "EE0806": {
+    "codigo": "EE0806",
+    "filename": "EE0806-Máquinas y mecanismos.pdf",
+    "pages": 8,
+    "sha256": "777c66d2e5dc542f547d546425ecfd7e8ad819b29690272b4a35b7aec1297eec",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 8
+  },
+  "EE1101": {
+    "codigo": "EE1101",
+    "filename": "EE1101-Seminario de graduación I.pdf",
+    "pages": 7,
+    "sha256": "5345bb4f269a1f89d3c9daae2811bf3e834cebb9d2f2bd5c79e0135d8a555639",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 7
+  },
+  "EE0902": {
+    "codigo": "EE0902",
+    "filename": "EE0902-Aplicaciones de circuitos integrados.pdf",
+    "pages": 6,
+    "sha256": "d932eb8a0bf59043757415514e1c5b51169d3ed76445fc1a0128f6886e7270b2",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 6
+  },
+  "EE1102": {
+    "codigo": "EE1102",
+    "filename": "EE1102-Seminario de graduación II.pdf",
+    "pages": 6,
+    "sha256": "00bceef517e361db7947ff98ecab7a37e8c743a6b778e921aecad295a91b29b5",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 6
+  },
+  "EE4807": {
+    "codigo": "EE4807",
+    "filename": "EE4807-Ventilación y aire comprimido.pdf",
+    "pages": 6,
+    "sha256": "318a839283bca25dc247d7d295a9aa10e14536fbc955f441aa726fb5714bb0d6",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 6
+  },
+  "EE4801": {
+    "codigo": "EE4801",
+    "filename": "EE4801-Sistemas eléctricos de transmisión y distribución.pdf",
+    "pages": 9,
+    "sha256": "be4fb1beb1e0f43751720c7ad8fdf69b26a5f91ab888879cdaf45c6f9f46151a",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 9
+  },
+  "EE4806": {
+    "codigo": "EE4806",
+    "filename": "EE4806-Instalaciones eléctricas.pdf",
+    "pages": 8,
+    "sha256": "7407d0b1c02337042f709a62120d1042e2bb1726aafbae0dec26665364944cc8",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 8
+  },
+  "EE4808": {
+    "codigo": "EE4808",
+    "filename": "EE4808-Mantenimiento electromecánico.pdf",
+    "pages": 7,
+    "sha256": "cd08360adacb5b748403498b46a0b380a30ed61a822d0ae6d4b10b8dc583bab2",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 7
+  },
+  "EE4904": {
+    "codigo": "EE4904",
+    "filename": "EE4904-Laboratorio de refrigeración y aire acondicionado.pdf",
+    "pages": 6,
+    "sha256": "320e59028e34e13cbe4c2612e8eb56e0fbf7f4ce95cfa3a582b3d04a2405739d",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 6
+  },
+  "EE4901": {
+    "codigo": "EE4901",
+    "filename": "EE4901-Sistemas de generación y almacenamiento de energía.pdf",
+    "pages": 7,
+    "sha256": "6a384426e3867fcc9d900a17cda3fa9a6fc4c7133e129145b3e1babe5c665cd2",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 7
+  },
+  "EE4903": {
+    "codigo": "EE4903",
+    "filename": "EE4903-Sistemas de refrigeración y aire acondicionado.pdf",
+    "pages": 7,
+    "sha256": "e767c7b47c6bc0920caebabf93db06ab4a48ae45b629e46cce649b776b1e99f5",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998,
+      5.1546
+    ],
+    "rendered_pages": 7
+  },
+  "EE4906": {
+    "codigo": "EE4906",
+    "filename": "EE4906-Instalaciones mecánico-sanitarias.pdf",
+    "pages": 7,
+    "sha256": "f15f3c2fcc78f9d8de848f10589f7c025d4b72809faede61a994013c9293d12d",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 7
+  },
+  "EE4909": {
+    "codigo": "EE4909",
+    "filename": "EE4909-Laboratorio de sistemas de vapor.pdf",
+    "pages": 6,
+    "sha256": "92d8b2ceea2f93337ac0297fe832b48ebabf69803e68cb573237615c374bc369",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 6
+  },
+  "EE4907": {
+    "codigo": "EE4907",
+    "filename": "EE4907-Laboratorio de sistemas de fluidos.pdf",
+    "pages": 6,
+    "sha256": "8a7164d3c2ab1f8f9a6b5350e2118d58ebc377de50a01f7f956604c1b2abbe8c",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 6
+  },
+  "EE4908": {
+    "codigo": "EE4908",
+    "filename": "EE4908-Sistemas de vapor.pdf",
+    "pages": 6,
+    "sha256": "659617821436b50d77644107da3e33c406052c4ceaa36e5c2458f5c4175a5639",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 6
+  },
+  "EE5003": {
+    "codigo": "EE5003",
+    "filename": "EE5003-Gestión de la energía.pdf",
+    "pages": 8,
+    "sha256": "1f90d5ff21275e3ce3f6488b7d6213da29b049005b30235710c8d546e957152d",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 8
+  },
+  "EE5006": {
+    "codigo": "EE5006",
+    "filename": "EE5006-Gestión del ciclo de vida de instalaciones electromecánicas.pdf",
+    "pages": 9,
+    "sha256": "d759e77eb5e32e4ac33394f1b010d65fe0dbbd123ac99afc5f83e2bf8bbb600a",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998,
+      23.2105
+    ],
+    "rendered_pages": 9
+  },
+  "EE5007": {
+    "codigo": "EE5007",
+    "filename": "EE5007-Neumática y oleohidráulica.pdf",
+    "pages": 8,
+    "sha256": "9650592708f49c233d4c16efa4386f6c5672b74a34084f44188fdfef1fa12ae2",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998,
+      23.54225
+    ],
+    "rendered_pages": 8
+  },
+  "EE5201": {
+    "codigo": "EE5201",
+    "filename": "EE5201-Sistemas de puesta a tierra.pdf",
+    "pages": 7,
+    "sha256": "0b52862e55d08b3e8cec9e9965d5797358bed2041ef382c47272b7db3fba848b",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 7
+  },
+  "EE5202": {
+    "codigo": "EE5202",
+    "filename": "EE5202-Sistemas contra incendios.pdf",
+    "pages": 6,
+    "sha256": "d7822d84aa44c795dde8c35bc0e01763db5eaf6aca97c3862c141e1a9cc41238",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 6
+  },
+  "EE5203": {
+    "codigo": "EE5203",
+    "filename": "EE5203-Edificios inteligentes.pdf",
+    "pages": 6,
+    "sha256": "1be51651559596fc2ab00d908ab521018a3de0596edf7c07dff3e736adad312f",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998,
+      27.20366
+    ],
+    "rendered_pages": 6
+  },
+  "EE6801": {
+    "codigo": "EE6801",
+    "filename": "EE6801-Sistemas de la aeronave.pdf",
+    "pages": 7,
+    "sha256": "360e5a1753dc5c379b3a859545e3018237e9bec2697a90fc7f690ea189ef31b1",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 7
+  },
+  "EE6807": {
+    "codigo": "EE6807",
+    "filename": "EE6807-Materiales en aeronáutica.pdf",
+    "pages": 6,
+    "sha256": "22f73652c3aa950bfe04557d33512d64cf28f9f7244bb17397b2ae98f2285361",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 6
+  },
+  "EE6808": {
+    "codigo": "EE6808",
+    "filename": "EE6808-Metrología aeronáutica.pdf",
+    "pages": 6,
+    "sha256": "89fafad6f9b296e41c4b2ca46372c802952b88b2d03bbacfa675b8b2757fc958",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998,
+      0.53525,
+      5.93442
+    ],
+    "rendered_pages": 6
+  },
+  "EE6901": {
+    "codigo": "EE6901",
+    "filename": "EE6901-Aviónica.pdf",
+    "pages": 6,
+    "sha256": "bac34846c85742c418a36e12b596d8b88315f76d486545f56eae3f49418ae3b3",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 6
+  },
+  "EE6902": {
+    "codigo": "EE6902",
+    "filename": "EE6902-Aerodinámica.pdf",
+    "pages": 6,
+    "sha256": "76c9868d9dcb2763bf657c92095aa1bbc1928a091a0120cf7022ff45db7ff832",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 6
+  },
+  "EE6903": {
+    "codigo": "EE6903",
+    "filename": "EE6903-Dinámica de vuelo.pdf",
+    "pages": 6,
+    "sha256": "65d8a7f65b96abf8d0eacc1e9b3b4282c80aee74730594e118bf76effe3eba6c",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 6
+  },
+  "EE6906": {
+    "codigo": "EE6906",
+    "filename": "EE6906-Análisis mecánico de estructuras de la aeronave.pdf",
+    "pages": 6,
+    "sha256": "c47c29a33d19d89cf8b653406ecc328b93663f70f0270ea63414abebdaa636e8",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 6
+  },
+  "EE6908": {
+    "codigo": "EE6908",
+    "filename": "EE6908-Seguridad aeronáutica y aeronavegabilidad.pdf",
+    "pages": 7,
+    "sha256": "4ae0bf6f319c37e732c5ea32741c8678077a8079b4fd5cdee41b17fa3e5607dd",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 7
+  },
+  "EE7001": {
+    "codigo": "EE7001",
+    "filename": "EE7001-Gestión del ciclo de vida de la aeronave.pdf",
+    "pages": 6,
+    "sha256": "fdba0895340e1bc36e525f932bc9cb5c4348e9c2cbdb497c1e27a05b0e264676",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 6
+  },
+  "EE7002": {
+    "codigo": "EE7002",
+    "filename": "EE7002-Sistemas de propulsión.pdf",
+    "pages": 6,
+    "sha256": "a57ae2ccce77ea5e6ca3e2bb18d0d87a0f17a59140b16b5d7233fedcfca99c8b",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 6
+  },
+  "EE7003": {
+    "codigo": "EE7003",
+    "filename": "EE7003-Control automático de vuelo.pdf",
+    "pages": 6,
+    "sha256": "3a954b1f0ffb765f129970e3eda8b41d63a9f75263268369bd2d9f92b8fb993a",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 6
+  },
+  "EE7201": {
+    "codigo": "EE7201",
+    "filename": "EE7201-Infraestructura y servicios aeroportuarios.pdf",
+    "pages": 6,
+    "sha256": "472434c727bb8f7dae58fc9ee77d375414bf0eb6da2fec9598d87e9a5d555de4",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 6
+  },
+  "EE7202": {
+    "codigo": "EE7202",
+    "filename": "EE7202-Telemetría y comunicaciones para aeronáutica.pdf",
+    "pages": 6,
+    "sha256": "91e3c1297ddd23de218bdbaa5be0b3e4c5a488d22ed8e245e2c53a5f3e2e0902",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 6
+  },
+  "EE7203": {
+    "codigo": "EE7203",
+    "filename": "EE7203-Manufactura en la cadena de valor aeroespacial.pdf",
+    "pages": 6,
+    "sha256": "eed641564762a7b847b21837ecb30bd498ae0610022a13feea1363548d5cf34c",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 6
+  },
+  "EE8104": {
+    "codigo": "EE8104",
+    "filename": "EE8104-Ingeniería de sistemas.pdf",
+    "pages": 6,
+    "sha256": "7b8b63f3c892e503b151b52328317301b104c443e27ec261c684e4a7f1b72007",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 6
+  },
+  "EE8807": {
+    "codigo": "EE8807",
+    "filename": "EE8807-Aplicaciones de sistemas embebidos.pdf",
+    "pages": 6,
+    "sha256": "d40231170dbe20ce4c8e4d2b32caf9b052d996f4f0328c6c28b0625dc25795ba",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 6
+  },
+  "EE8808": {
+    "codigo": "EE8808",
+    "filename": "EE8808-Fundamentos de ciberseguridad.pdf",
+    "pages": 6,
+    "sha256": "7f636d7e79049adf7c1f009ee766639fc42f18730a941d150379bc563e9db46e",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998,
+      0.20837
+    ],
+    "rendered_pages": 6
+  },
+  "EE8901": {
+    "codigo": "EE8901",
+    "filename": "EE8901-Modelado numérico y simulación computacional.pdf",
+    "pages": 6,
+    "sha256": "2666ff6140dfa5d4350d2bfad7d0dbc6083a66e79a6ffa57b0c4c34422b4ac6f",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998,
+      2.9171,
+      29.49321
+    ],
+    "rendered_pages": 6
+  },
+  "EE8903": {
+    "codigo": "EE8903",
+    "filename": "EE8903-Aplicaciones de Inteligencia Artificial.pdf",
+    "pages": 6,
+    "sha256": "6a43374fcec84f4bfc0808d0c2a58eaf9bab42756e05e2477cab205e94fa4811",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 6
+  },
+  "EE8906": {
+    "codigo": "EE8906",
+    "filename": "EE8906-Robótica.pdf",
+    "pages": 6,
+    "sha256": "87601ed9eca7a6af6f7241cd300d77d8042f780c0a721a4e1c1704590d3bd770",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 6
+  },
+  "EE9001": {
+    "codigo": "EE9001",
+    "filename": "EE9001-Taller de integración de sistemas.pdf",
+    "pages": 6,
+    "sha256": "3b58039c57542bef8c86ea23e7c8a965571f2d533b7e4821bb67b0aa58e89062",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 6
+  },
+  "EE8907": {
+    "codigo": "EE8907",
+    "filename": "EE8907-Automatización y digitalización industrial.pdf",
+    "pages": 7,
+    "sha256": "3bb009a492c025da1379dcb77b5373cd5a9449254bf6f1752a9fbc671c965781",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998,
+      2.05531,
+      5.49313,
+      15.33636
+    ],
+    "rendered_pages": 7
+  },
+  "EE9002": {
+    "codigo": "EE9002",
+    "filename": "EE9002-Diseño de interfaces humano-máquina.pdf",
+    "pages": 6,
+    "sha256": "0c779311e3d45b3d610e8c911ffaf88646ca8680f7b1387e7e2eafd49162e073",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 6
+  },
+  "EE9202": {
+    "codigo": "EE9202",
+    "filename": "EE9202-Análisis predictivo de series temporales.pdf",
+    "pages": 6,
+    "sha256": "53efbbc5289b04903abecb539841056fa7a8adb60103c865ef54703c327e4287",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 6
+  },
+  "EE9007": {
+    "codigo": "EE9007",
+    "filename": "EE9007-Visión de máquina.pdf",
+    "pages": 6,
+    "sha256": "9e928748ef1a44e45fc74dff525ad4af4bd8a1e9f1377949f039d9190471c86f",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998
+    ],
+    "rendered_pages": 6
+  },
+  "EE9201": {
+    "codigo": "EE9201",
+    "filename": "EE9201-Sistemas autónomos y multiagente.pdf",
+    "pages": 6,
+    "sha256": "b52c30dc66935d2998bb6118c8c4266a6313c6f4e2823ee37ca0d470b2fa9cc5",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998,
+      28.58942
+    ],
+    "rendered_pages": 6
+  },
+  "EE9302": {
+    "codigo": "EE9302",
+    "filename": "EE9302-Desarrollo de software para aplicaciones críticas.pdf",
+    "pages": 6,
+    "sha256": "6c68dfb3e172bf8710af6fdec5d033f25448f0461c1de3bf3ae56c38a2840a6e",
+    "content_issues": [],
+    "out_of_page_text": [],
+    "blank_pages": [],
+    "undefined_citations": [],
+    "missing_characters": [],
+    "overfull_hbox_pt": [
+      23.99998,
+      26.58607,
+      12.44893
+    ],
+    "rendered_pages": 6
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE7202",
+  "nombre": "Telemetría y comunicaciones para aeronáutica",
+  "creditos": 3,
+  "ubicaciones": [
+    {
+      "plan": "AER",
+      "area": "AER",
+      "semestre": 12,
+      "fila": 2,
+      "modalidad": "opcion_electiva",
+      "horasTeoria": 4,
+      "horasPractica": 0,
+      "requisitos": [
+        "EE6908"
+      ],
+      "correquisitos": [],
+      "saberes": []
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 0,
+      "electivo": 0,
+      "asistencia": 0,
+      "suficiencia": 1,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Analizar de forma global el papel de las comunicaciones y la telemetría en los sistemas aeronáuticos, considerando sus fundamentos, funciones, arquitectura y normativa, como parte esencial en la operación segura y eficiente de aeronaves"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Analizar la evolución histórica, el contexto estratégico y los tipos de comunicación utilizados en la aviación moderna"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Comprender los principios fundamentales de transmisión y estructuración de datos, incluyendo el concepto de tramas, codificación y flujo de información"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Examinar los principales protocolos, normativas y organismos que regulan las comunicaciones aeronáuticas a nivel internacional"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Evaluar el papel de la comunicación en la integración de sistemas aviónicos contemporáneos y su proyección ante desafíos tecnológicos futuros como UAVs y redes colaborativas"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Panorama general de las comunicaciones aeronáuticas",
+      "subtemas": [
+        "Rol estratégico de las comunicaciones en la aviación.",
+        "Historia de la radio y telecomunicaciones en aeronáutica.",
+        "Tipos de comunicación: aire-aire, aire-tierra, tierra-tierra.",
+        "Ejemplos ilustrativos: control de tráfico aéreo, transmisiones satelitales, UAVs."
+      ]
+    },
+    {
+      "tema": "Fundamentos físicos y conceptuales de la comunicación",
+      "subtemas": [
+        "Conceptos esenciales: señal, frecuencia, modulación (visión cualitativa).",
+        "El espectro electromagnético en aviación.",
+        "Ruido, interferencia y confiabilidad de la señal.",
+        "Nociones de multiplexación, ancho de banda y latencia."
+      ]
+    },
+    {
+      "tema": "Estructura general de un sistema de telemetría",
+      "subtemas": [
+        "Concepto de telemetría en aviación: monitoreo remoto de parámetros.",
+        "Flujo de información: adquisición – transmisión – recepción – almacenamiento.",
+        "Esquema conceptual de una trama (frame): cabecera, datos, control de errores.",
+        "Topologías comunes: centralizada, distribuida."
+      ]
+    },
+    {
+      "tema": "Protocolos y normas en aviación",
+      "subtemas": [
+        "Introducción general a ARINC 429, MIL-STD-1553, CAN-Aerospace.",
+        "Importancia del diseño determinista y la redundancia.",
+        "Regulaciones y entidades: ICAO, RTCA, EASA, FAA.",
+        "DO-178C, DO-160G, DO-254 (enfoque conceptual)."
+      ]
+    },
+    {
+      "tema": "Comunicación y aviónica moderna",
+      "subtemas": [
+        "Arquitectura conceptual de un sistema aviónico.",
+        "Tendencias: aviónica modular integrada (IMA), sistemas abiertos.",
+        "Interoperabilidad, ciberseguridad, mantenimiento basado en datos.",
+        "Enlaces satelitales, ADS-B, integración con GNSS."
+      ]
+    },
+    {
+      "tema": "Nuevas tecnologías y desafíos",
+      "subtemas": [
+        "Comunicaciones en UAVs y sistemas autónomos.",
+        "Gestión de datos en tiempo real.",
+        "Convergencia entre comunicaciones aeronáuticas y comerciales.",
+        "Impacto de la inteligencia artificial en la gestión de comunicaciones."
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán clases magistrales con material audiovisual y discusión en grupo sobre conceptos de telemetría y comunicaciones aeronáuticas."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Participarán en discusiones orientadas al análisis de normativas internacionales, protocolos de comunicación y su papel en la operación segura de aeronaves."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Analizarán grupalmente casos documentados sobre incidentes aeronáuticos asociados a fallas en comunicación, enfocados en la comprensión sistémica del problema."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Desarrollarán síntesis argumentadas de artículos técnicos y extractos normativos, con énfasis en el análisis estructurado y la integración de múltiples perspectivas regulatorias y tecnológicas."
+    },
+    {
+      "consecutivo": 5,
+      "metodologia": "Explorarán tendencias tecnológicas mediante el estudio de documentos especializados y presentaciones temáticas, discutiendo su impacto estratégico en el futuro de los sistemas aeronáuticos."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "sklar2001digital",
+        "kayton1997avionics",
+        "icao_annex10",
+        "rtca_do178c",
+        "grover2007telecom",
+        "moumtzoglou2021humanfactors",
+        "zaludova2023satellite",
+        "wooldridge2009multiagent"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "NVP0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE0405",
+        "EE0604",
+        "EE6901"
+      ],
+      "despues": []
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE7202",
+      "nombre": ""
+    }
+  ]
+}

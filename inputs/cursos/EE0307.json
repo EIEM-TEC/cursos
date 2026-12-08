@@ -1,0 +1,177 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE0307",
+  "nombre": "Dinámica",
+  "creditos": 3,
+  "ubicaciones": [
+    {
+      "plan": "TRC",
+      "area": "IMM",
+      "semestre": 3,
+      "fila": 7,
+      "modalidad": "obligatorio",
+      "horasTeoria": 4,
+      "horasPractica": 0,
+      "requisitos": [
+        "EE0207"
+      ],
+      "correquisitos": [
+        "MA2105"
+      ],
+      "saberes": [
+        {
+          "codSaber": [
+            "MSF"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 0,
+      "electivo": 0,
+      "asistencia": 0,
+      "suficiencia": 1,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Aplicar los principios fundamentales de la mecánica clásica de manera clara y lógica para analizar y resolver problemas de sistemas físicos en movimiento"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Estudiar los principios fundamentales de la mecánica clásica necesarios para analizar y resolver problemas de cinemática y cinética de partículas y cuerpos rígidos"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Estudiar los efectos de las fuerzas y vibraciones en partículas y cuerpos rígidos en movimiento"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Determinar los parámetros de movimiento de cuerpos rígidos y partículas, incluyendo posición, velocidad y aceleración, a partir de las leyes de Newton, los principios de trabajo-energía y conservación de la cantidad de movimiento"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Cinemática de Partículas",
+      "subtemas": [
+        "Cinemática del movimiento rectilíneo",
+        "Cinemática del movimiento curvilíneo",
+        "Movimiento dependiente absoluto y relativo de dos o más partículas"
+      ]
+    },
+    {
+      "tema": "Cinética de partículas y sistemas de partículas",
+      "subtemas": [
+        "Segunda Ley de Newton",
+        "Métodos de trabajo y energía",
+        "Principio del Impulso y cantidad de movimiento"
+      ]
+    },
+    {
+      "tema": "Cinemática del movimiento plano de cuerpos rígidos",
+      "subtemas": [
+        "Traslación pura",
+        "Rotación en torno a un eje fijo",
+        "Movimiento plano general",
+        "Análisis del movimiento relativo",
+        "Sistemas de referencia en rotación"
+      ]
+    },
+    {
+      "tema": "Cinética del movimiento plano de cuerpos rígidos",
+      "subtemas": [
+        "Segunda Ley de Newton",
+        "Métodos de trabajo y energía",
+        "Principio del Impulso y cantidad de movimiento"
+      ]
+    },
+    {
+      "tema": "Vibraciones mecánicas",
+      "subtemas": [
+        "Vibración libre no amortiguada",
+        "Vibración forzada no amortiguada",
+        "Vibración libre amortiguada",
+        "Vibración forzada amortiguada",
+        "Métodos de Energía"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán instrucción sobre los fundamentos de la mecánica clásica para el análisis de sistemas físicos en movimiento."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Analizarán situaciones reales o hipotéticas de sistemas mecánicos, en los cuales se puede asumir la condición de cuerpo rígido, para extraer aprendizajes aplicables a contextos similares."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Trabajarán en proyectos prácticos para desarrollar habilidades técnicas, de investigación, prototipado, trabajo en equipo y resolución de problemas en un contexto aplicado a la mecánica de cuerpos rígidos."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Usarán herramientas computacionales para modelar sistemas mecánicos y estimar fuerzas, pares, velocidades y aceleraciones en los mismos."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "hibbeler2016dinamica",
+        "beer2017dinamica",
+        "bedford2008dinamica"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "JMJ0",
+        "COZ0",
+        "FMG0",
+        "GRN0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "FI1101",
+        "EE0207",
+        "MA2105",
+        "EE0107"
+      ],
+      "despues": [
+        "EE0504",
+        "EE0706",
+        "EE0806",
+        "EE8906"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE0307",
+      "nombre": ""
+    }
+  ]
+}

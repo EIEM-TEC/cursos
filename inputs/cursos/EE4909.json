@@ -1,0 +1,210 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE4909",
+  "nombre": "Laboratorio de sistemas de vapor",
+  "creditos": 1,
+  "ubicaciones": [
+    {
+      "plan": "INS",
+      "area": "INS",
+      "semestre": 9,
+      "fila": 9,
+      "modalidad": "obligatorio",
+      "horasTeoria": 0,
+      "horasPractica": 2,
+      "requisitos": [],
+      "correquisitos": [
+        "EE4908"
+      ],
+      "saberes": [
+        {
+          "codSaber": [
+            "IEM",
+            "MET"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 1,
+      "electivo": 0,
+      "asistencia": 1,
+      "suficiencia": 0,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Experimentar con sistemas de vapor aplicando los principios de la mecánica de fluidos, termodinámica y transferencia de calor, promoviendo la eficiencia energética y la sostenibilidad"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Analizar los componentes principales de los sistemas de vapor y su funcionamiento"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Aplicar métodos experimentales para la medición de temperatura, presión y eficiencia en sistemas de combustión y generación de vapor"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Evaluar el desempeño de las trampas de vapor y su impacto en la eficiencia del sistema"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Implementar técnicas de inspección y diagnóstico de calderas y turbinas de vapor en condiciones operativas"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Métodos de medición de temperatura en sistemas de vapor",
+      "subtemas": [
+        "Termómetros de vidrio y mercurio",
+        "Termómetro de bulbo y capilar",
+        "Termómetro de resistencia",
+        "Termistores y termopares"
+      ]
+    },
+    {
+      "tema": "Medición de eficiencia en sistemas de combustión y generación de vapor",
+      "subtemas": [
+        "Parámetros de combustión",
+        "Medición del exceso de aire",
+        "Evaluación visual de la llama",
+        "Instrumentación para análisis de gases de combustión"
+      ]
+    },
+    {
+      "tema": "Reconocimiento y funcionamiento de calderas",
+      "subtemas": [
+        "Partes y funcionamiento de una caldera pirotubular",
+        "Partes y funcionamiento de una caldera acuotubular",
+        "Controles eléctricos y de seguridad en calderas"
+      ]
+    },
+    {
+      "tema": "Quemadores y control de combustión",
+      "subtemas": [
+        "Tipos de quemadores: vapor atomizante, aire atomizante, mecánicos",
+        "Métodos de regulación de la combustión",
+        "Análisis del desempeño térmico de un quemador"
+      ]
+    },
+    {
+      "tema": "Trampas de vapor: identificación y evaluación de eficiencia",
+      "subtemas": [
+        "Clasificación de trampas de vapor (termostáticas, mecánicas y termodinámicas)",
+        "Métodos de detección de fallas en trampas de vapor",
+        "Evaluación de eficiencia en trampas mediante medición de temperatura y flujo"
+      ]
+    },
+    {
+      "tema": "Análisis de calidad del agua en calderas",
+      "subtemas": [
+        "Medición de dureza del agua",
+        "Evaluación del pH del agua en sistemas de vapor",
+        "Métodos de tratamiento y acondicionamiento del agua para calderas"
+      ]
+    },
+    {
+      "tema": "Inspección y pruebas de seguridad en calderas",
+      "subtemas": [
+        "Revisión del Reglamento Nacional de Calderas",
+        "Prueba en frío y prueba hidrostática",
+        "Inspección operativa y análisis de eficiencia térmica"
+      ]
+    },
+    {
+      "tema": "Diagnóstico de sistemas de vapor en aplicaciones industriales",
+      "subtemas": [
+        "Diagnóstico de fallas en sistemas de vapor",
+        "Análisis de pérdida de energía en líneas de distribución",
+        "Técnicas para la optimización del consumo de vapor en procesos"
+      ]
+    },
+    {
+      "tema": "Turbinas de vapor: reconocimiento y evaluación de eficiencia",
+      "subtemas": [
+        "Identificación de partes de una turbina de vapor",
+        "Procedimientos de encendido y apagado de turbinas",
+        "Evaluación del flujo de condensado y desempeño energético"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Realizarán mediciones experimentales en sistemas de vapor."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Evaluarán la eficiencia de calderas y trampas de vapor."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Analizarán los resultados obtenidos."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Elaborarán informes técnicos sobre el desempeño y diagnóstico de equipos en sistemas de vapor."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "reglamento_calderas",
+        "sarco_uso_vapor",
+        "cleaver_brooks",
+        "stultz2015steam",
+        "vivier1975turbinas",
+        "chattopadhyay2001boiler",
+        "golden1989termofluidos",
+        "kreith2017principles"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "OMR0",
+        "JAC0",
+        "JGC0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "CM4108",
+        "EE0707",
+        "EE4807"
+      ],
+      "despues": [
+        "EE5003"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE4909",
+      "nombre": ""
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE0503",
+  "nombre": "Sistemas analógicos",
+  "creditos": 2,
+  "ubicaciones": [
+    {
+      "plan": "TRC",
+      "area": "IEE",
+      "semestre": 5,
+      "fila": 3,
+      "modalidad": "obligatorio",
+      "horasTeoria": 3,
+      "horasPractica": 1,
+      "requisitos": [
+        "EE0303"
+      ],
+      "correquisitos": [],
+      "saberes": [
+        {
+          "codSaber": [
+            "CEE"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 2,
+      "electivo": 0,
+      "asistencia": 0,
+      "suficiencia": 0,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Desarrollar competencias en el análisis, selección y aplicación de dispositivos y circuitos electrónicos analógicos, con el fin de diseñar soluciones electrónicas funcionales en diversas aplicaciones prácticas"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Comprender las características de operación y principios fundamentales de dispositivos y circuitos electrónicos analógicos, tales como amplificadores operacionales, comparadores, reguladores, convertidores y dispositivos de electrónica de potencia"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Analizar el comportamiento y las configuraciones típicas de circuitos integrados para identificar su funcionalidad y condiciones óptimas de operación en diferentes contextos"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Seleccionar adecuadamente los componentes electrónicos según sus especificaciones técnicas, criterios de eficiencia, confiabilidad y aplicación en sistemas analógicos y de potencia"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Diseñar soluciones electrónicas funcionales mediante la integración de circuitos integrados y dispositivos electrónicos, aplicando criterios de desempeño, seguridad y viabilidad técnica"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Introducción a los sistemas analógicos",
+      "subtemas": [
+        "Introducción a la física del estado sólido en dispositivos electrónicos",
+        "Conceptos básicos de sistemas analógicos",
+        "Diferencias entre sistemas analógicos y digitales"
+      ]
+    },
+    {
+      "tema": "Dispositivos electrónicos",
+      "subtemas": [
+        "Características y operación de diodos, BJT, MOSFET, IGBT, SCR, TRIAC",
+        "Selección de dispositivos para aplicaciones específicas",
+        "Ejemplos de circuitos con estos dispositivos"
+      ]
+    },
+    {
+      "tema": "Reguladores de voltaje",
+      "subtemas": [
+        "Reguladores de voltaje lineales",
+        "PWM: modulación por ancho de pulso",
+        "Diseño de circuitos con reguladores y comparadores"
+      ]
+    },
+    {
+      "tema": "Aplicaciones de los sistemas analógicos",
+      "subtemas": [
+        "Características y funcionamiento de los amplificadores operacionales",
+        "Limitaciones estáticas y dinámica de los amplificadores operacionales",
+        "Analisis de amplificadores operacionales",
+        "Ruido y filtrado",
+        "Osciladores y generadores de señales",
+        "Procesamiento de señales"
+      ]
+    },
+    {
+      "tema": "Convertidores",
+      "subtemas": [
+        "Convertidores analógico-digital (ADC) y digital-analógico (DAC)",
+        "Convertidores V/F y V/I",
+        "Integración de sensores en sistemas analógicos"
+      ]
+    },
+    {
+      "tema": "Circuitos integrados especiales",
+      "subtemas": [
+        "Uso del 555 en aplicaciones de temporización y oscilación",
+        "Diseño de circuitos con DAC, ADC y otros CI especiales",
+        "Ejemplos prácticos y simulaciones"
+      ]
+    },
+    {
+      "tema": "Electrónica de potencia",
+      "subtemas": [
+        "Introducción a la electrónica de potencia",
+        "Aplicaciones de dispositivos de potencia en sistemas analógicos",
+        "Diseño de circuitos de potencia"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán clases magistrales con material audiovisual y discusión en grupo sobre conceptos fundamentales de circuitos electrónicos analógicos."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Analizarán y definirán los requisitos del sistema, estableciendo el mejor circuito que solucione el problema planteado."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Evaluarán distintos circuitos y los compararán con el fin de determinar cuál es la mejor alternativa que negocie entre complejidad y error deseado."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Aplicarán herramientas de simulación para verificar el funcionamiento de la solución planteada."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "sedra2020microelectronic",
+        "boylestad2019electronic",
+        "horowitz2015art",
+        "floyd2012fundamentals",
+        "franco2014design"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "NVP0",
+        "LAR0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE0303",
+        "EE0403",
+        "EE0405"
+      ],
+      "despues": [
+        "EE0604"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE0503",
+      "nombre": ""
+    }
+  ]
+}

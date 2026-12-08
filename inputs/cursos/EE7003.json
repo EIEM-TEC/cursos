@@ -1,0 +1,207 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE7003",
+  "nombre": "Control automático de vuelo",
+  "creditos": 3,
+  "ubicaciones": [
+    {
+      "plan": "AER",
+      "area": "AER",
+      "semestre": 10,
+      "fila": 3,
+      "modalidad": "obligatorio",
+      "horasTeoria": 3,
+      "horasPractica": 1,
+      "requisitos": [
+        "EE6902",
+        "EE6903"
+      ],
+      "correquisitos": [],
+      "saberes": [
+        {
+          "codSaber": [
+            "ADC"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 2,
+      "electivo": 0,
+      "asistencia": 1,
+      "suficiencia": 0,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Desarrollar sistemas de control de vuelo para vehículos aéreos no tripulados, aplicando conocimientos teóricos y prácticos, con un enfoque especial en la planificación de rutas, navegación y control autónomo"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Diseñar sistemas de control para diferentes tipos de UAVs (ummaned aerial vehicles) utilizando software especializado"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Implementar y probar sistemas de control en plataformas de hardware reales"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Aplicar conceptos de aeronavegabilidad y normativas en el diseño de sistemas de control"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Integrar sistemas GPS y de comunicación en UAVs para mejorar la navegación y coordinación"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Introducción al control automático de vuelo",
+      "subtemas": [
+        "Historia y evolución del control automático de vuelo",
+        "Conceptos básicos y terminología",
+        "Familiarización con el entorno de simulación (MATLAB/Simulink)"
+      ]
+    },
+    {
+      "tema": "Modelado dinámico de aeronaves",
+      "subtemas": [
+        "Ecuaciones de movimiento",
+        "Modelado de sistemas lineales y no lineales",
+        "Implementación de modelos dinámicos básicos en simulación"
+      ]
+    },
+    {
+      "tema": "Análisis de estabilidad y control",
+      "subtemas": [
+        "Estabilidad estática y dinámica",
+        "Análisis de modos de movimiento (longitudinal y lateral-direccional)",
+        "Simulación de respuestas a perturbaciones"
+      ]
+    },
+    {
+      "tema": "Diseño de controladores automáticos",
+      "subtemas": [
+        "Controladores PID",
+        "Control con LQR (Regulador Cuadrático Lineal)",
+        "Conceptos de control robusto",
+        "Introducción al control no lineal",
+        "Principios del control adaptativo"
+      ]
+    },
+    {
+      "tema": "Control de trayectoria",
+      "subtemas": [
+        "Principios del control de trayectoria",
+        "Algoritmos de seguimiento de trayectorias",
+        "Simulación de trayectorias de vuelo"
+      ]
+    },
+    {
+      "tema": "Planificación de Trayectorias",
+      "subtemas": [
+        "Métodos de planificación de trayectorias",
+        "Optimización de rutas y evitación de obstáculos",
+        "Implementación de algoritmos de planificación de trayectorias"
+      ]
+    },
+    {
+      "tema": "Aeronavegabilidad y normativas",
+      "subtemas": [
+        "Conceptos de aeronavegabilidad",
+        "Normativas y regulaciones para UAVs",
+        "Análisis de casos de estudio y cumplimiento normativo"
+      ]
+    },
+    {
+      "tema": "Sistemas GPS y Navegación",
+      "subtemas": [
+        "Teoría de sistemas GPS y navegación",
+        "Principios de funcionamiento del GPS",
+        "Integración de sistemas GPS en UAVs",
+        "Implementación de navegación basada en GPS"
+      ]
+    },
+    {
+      "tema": "Comunicación entre UAVs y aviones",
+      "subtemas": [
+        "Protocolos de comunicación y enlace de datos",
+        "Coordinación y control de múltiples UAVs",
+        "Simulación de comunicación y coordinación entre UAVs"
+      ]
+    },
+    {
+      "tema": "Pruebas y Validación",
+      "subtemas": [
+        "Métodos de prueba y validación de sistemas de control",
+        "Análisis de datos y evaluación de desempeño",
+        "Realización de pruebas experimentales"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán clases magistrales con material audiovisual y discusión en grupo sobre conceptos de control automático de vuelo"
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Diseñaran y simularán sistemas de control automático de vuelo."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "stevens2003aircraft",
+        "nelson1998flight",
+        "beard2012small",
+        "sidi1997spacecraft",
+        "stengel2004flight",
+        "cook2012flight"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "JGC0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE6902",
+        "EE6903",
+        "EE0704",
+        "EE6801",
+        "EE6901"
+      ],
+      "despues": []
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE7003",
+      "nombre": ""
+    }
+  ]
+}

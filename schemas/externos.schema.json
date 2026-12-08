@@ -1,0 +1,166 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Referencias externas: solo datos básicos, sin programas",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "const": "../schemas/externos.schema.json"
+    },
+    "version": {
+      "const": 2
+    },
+    "cursos": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "codigo": {
+            "type": "string",
+            "pattern": "^(?!EE)[A-Z]{2}[0-9]{4}$"
+          },
+          "nombre": {
+            "type": "string",
+            "minLength": 1
+          },
+          "creditos": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "ubicaciones": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "plan": {
+                  "enum": [
+                    "TRC",
+                    "INS",
+                    "AER",
+                    "SCF"
+                  ]
+                },
+                "area": {
+                  "type": "string",
+                  "pattern": "^[A-Z]{3}$"
+                },
+                "semestre": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 14
+                },
+                "fila": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "modalidad": {
+                  "enum": [
+                    "obligatorio",
+                    "opcion_electiva"
+                  ]
+                },
+                "horasTeoria": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 0
+                },
+                "horasPractica": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 0
+                },
+                "requisitos": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^[A-Z]{2}[0-9]{4}$"
+                  },
+                  "uniqueItems": true
+                },
+                "correquisitos": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^[A-Z]{2}[0-9]{4}$"
+                  },
+                  "uniqueItems": true
+                },
+                "saberes": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "codSaber": {
+                        "type": "array",
+                        "items": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      }
+                    },
+                    "required": [
+                      "codSaber"
+                    ],
+                    "additionalProperties": false
+                  }
+                }
+              },
+              "required": [
+                "plan",
+                "area",
+                "semestre",
+                "fila",
+                "modalidad",
+                "horasTeoria",
+                "horasPractica",
+                "requisitos",
+                "correquisitos",
+                "saberes"
+              ],
+              "additionalProperties": false
+            },
+            "minItems": 1
+          },
+          "equivalencias": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "codigo": {
+                  "type": "string"
+                },
+                "nombre": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "codigo",
+                "nombre"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "codigo",
+          "nombre",
+          "creditos",
+          "ubicaciones",
+          "equivalencias"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "$schema",
+    "version",
+    "cursos"
+  ],
+  "additionalProperties": false,
+  "description": "Referencia fija de otras escuelas, no editable por el mantenimiento de programas EE. Solo una actualización explícita de la referencia institucional puede reemplazarla.",
+  "readOnly": true
+}

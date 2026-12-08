@@ -1,0 +1,194 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE7201",
+  "nombre": "Infraestructura y servicios aeroportuarios",
+  "creditos": 3,
+  "ubicaciones": [
+    {
+      "plan": "AER",
+      "area": "AER",
+      "semestre": 12,
+      "fila": 1,
+      "modalidad": "opcion_electiva",
+      "horasTeoria": 4,
+      "horasPractica": 0,
+      "requisitos": [],
+      "correquisitos": [
+        "EE7001"
+      ],
+      "saberes": []
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 0,
+      "electivo": 0,
+      "asistencia": 0,
+      "suficiencia": 1,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Comprender los principios fundamentales de la infraestructura y los servicios aeroportuarios, analizando la gestión y operación de aeropuertos, que garantice la eficiencia y seguridad en el transporte aéreo"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Identificar los principales componentes de la infraestructura aeroportuaria y su impacto en la operación aérea"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Evaluar la eficiencia de los servicios aeroportuarios en función de la normativa y estándares internacionales"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Analizar los factores de seguridad y sostenibilidad en la planificación y operación de aeropuertos"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Aplicar metodologías para la optimización del diseño y gestión de aeropuertos"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Introducción a la infraestructura y servicios aeroportuarios",
+      "subtemas": [
+        "Definición y alcance del curso",
+        "Importancia de la infraestructura en la aviación"
+      ]
+    },
+    {
+      "tema": "Componentes de la infraestructura aeroportuaria",
+      "subtemas": [
+        "Pistas, calles de rodaje y plataformas",
+        "Terminales de pasajeros y carga"
+      ]
+    },
+    {
+      "tema": "Normativas y regulaciones aeroportuarias",
+      "subtemas": [
+        "Normativa nacional e internacional",
+        "Certificación y cumplimiento normativo"
+      ]
+    },
+    {
+      "tema": "Seguridad y sostenibilidad en la operación aeroportuaria",
+      "subtemas": [
+        "Gestión de riesgos y seguridad operacional",
+        "Estrategias para aeropuertos sostenibles"
+      ]
+    },
+    {
+      "tema": "Planificación y gestión de aeropuertos",
+      "subtemas": [
+        "Modelos de planificación aeroportuaria",
+        "Estrategias de gestión de capacidad"
+      ]
+    },
+    {
+      "tema": "Sistemas de navegación y control del tráfico aéreo",
+      "subtemas": [
+        "Equipos y tecnología de navegación aérea",
+        "Procedimientos de control de tráfico"
+      ]
+    },
+    {
+      "tema": "Evaluación de la eficiencia en la operación aeroportuaria",
+      "subtemas": [
+        "Indicadores clave de desempeño aeroportuario",
+        "Análisis de congestión y tiempos de espera"
+      ]
+    },
+    {
+      "tema": "Optimización del diseño de aeropuertos",
+      "subtemas": [
+        "Modelos de diseño de terminales",
+        "Factores de confort y accesibilidad"
+      ]
+    },
+    {
+      "tema": "Tecnologías emergentes en la infraestructura aeroportuaria",
+      "subtemas": [
+        "Innovaciones en gestión de aeropuertos",
+        "Automatización y digitalización de procesos"
+      ]
+    },
+    {
+      "tema": "Análisis de casos en planificación y gestión aeroportuaria",
+      "subtemas": [
+        "Estudio de aeropuertos internacionales",
+        "Implementación de mejores prácticas"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán instrucción sobre los fundamentos que rigen la propulsión en aeronaves y los componentes mecánicos relacionados."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Analizarán los requisitos de infraestructura aeroportuaria."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Evaluarán distintas configuraciones de diseño y gestión aeroportuaria."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Aplicarán normativas internacionales en la planificación aeroportuaria."
+    },
+    {
+      "consecutivo": 5,
+      "metodologia": "Diseñarán estrategias para la optimización de los servicios aeroportuarios."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "Wells2018",
+        "Ashford2013",
+        "Kazda2015",
+        "Horonjeff2010",
+        "Ashford1992"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "VJH0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE7001"
+      ],
+      "despues": []
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE7201",
+      "nombre": ""
+    }
+  ]
+}

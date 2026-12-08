@@ -1,0 +1,243 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE8907",
+  "nombre": "Automatización y digitalización industrial",
+  "creditos": 3,
+  "ubicaciones": [
+    {
+      "plan": "SCF",
+      "area": "SCF",
+      "semestre": 9,
+      "fila": 7,
+      "modalidad": "obligatorio",
+      "horasTeoria": 2,
+      "horasPractica": 2,
+      "requisitos": [
+        "EE8807"
+      ],
+      "correquisitos": [],
+      "saberes": [
+        {
+          "codSaber": [
+            "AYD"
+          ]
+        }
+      ]
+    },
+    {
+      "plan": "INS",
+      "area": "INS",
+      "semestre": 14,
+      "fila": 1,
+      "modalidad": "opcion_electiva",
+      "horasTeoria": 2,
+      "horasPractica": 2,
+      "requisitos": [],
+      "correquisitos": [
+        "EE8807"
+      ],
+      "saberes": []
+    },
+    {
+      "plan": "AER",
+      "area": "AER",
+      "semestre": 14,
+      "fila": 1,
+      "modalidad": "opcion_electiva",
+      "horasTeoria": 2,
+      "horasPractica": 2,
+      "requisitos": [],
+      "correquisitos": [
+        "EE8807"
+      ],
+      "saberes": []
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 2,
+      "electivo": 0,
+      "asistencia": 1,
+      "suficiencia": 0,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Analizar sistemas complejos de automatización y digitalización industrial, con un enfoque en redes industriales y sistemas SCADA, integrando componentes físicos y digitales para optimización y mejora de la eficiencia en entornos industriales"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Desarrollar soluciones de automatización bajo metodologías estandarizadas tales como:  IEC60848, IEC 61499, IEC 62061"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Configurar redes industriales para su implementación en sistemas reales"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Diseñar sistemas SCADA para la supervisión y control de procesos industriales con sistemas de alarmas según la normativa IEC 62682"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Integrar tecnologías IoT con sistemas SCADA y otros dispositivos industriales bajo OPC UA, IEC 62541"
+    },
+    {
+      "consecutivo": 5,
+      "objetivo": "Implementar estrategias de ciberseguridad en redes y sistemas SCADA para proteger los sistemas industriales bajo la norma IEC 62443"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Introducción a la Digitalización Industrial",
+      "subtemas": [
+        "Conceptos y beneficios de la digitalización",
+        "Industria 4.0 y sus componentes",
+        "Casos de estudio en digitalización industrial",
+        "Norma IEC 62541 (OPC UA): Comunicación de datos y interoperabilidad en sistemas industriales1"
+      ]
+    },
+    {
+      "tema": "Redes Industriales",
+      "subtemas": [
+        "Tipos de redes industriales (Ethernet/IP, Modbus, Profibus, Profinet, AS-i,  etc.)",
+        "Diseño e implementación de redes industriales",
+        "Seguridad en redes industriales",
+        "Norma IEC 61784: Redes de comunicación industrial",
+        "Norma IEC 62443: Ciberseguridad en sistemas de automatización y control industrial2"
+      ]
+    },
+    {
+      "tema": "Supervisión, Control y Adquisición de Datos (SCADA)",
+      "subtemas": [
+        "Introducción a los sistemas SCADA",
+        "Componentes y arquitectura de SCADA",
+        "Configuración y programación básica de SCADA",
+        "Norma IEC 61131: Controladores lógicos programables (PLCs)"
+      ]
+    },
+    {
+      "tema": "Integración de Sistemas SCADA",
+      "subtemas": [
+        "Integración de SCADA con PLCs y otros dispositivos",
+        "Protocolos de comunicación en SCADA",
+        "Monitoreo y control remoto",
+        "Norma IEC 62541 (OPC UA): Integración y comunicación en sistemas SCADA1"
+      ]
+    },
+    {
+      "tema": "Análisis de Datos en Sistemas Industriales",
+      "subtemas": [
+        "Recolección y almacenamiento de datos",
+        "Técnicas de análisis de datos",
+        "Aplicaciones de Big Data en la industria",
+        "Norma IEC 62264: Integración de sistemas de control y gestión de la producción2"
+      ]
+    },
+    {
+      "tema": "Internet de las Cosas (IoT) Industrial",
+      "subtemas": [
+        "Conceptos y aplicaciones del IoT en la industria",
+        "Arquitectura de IoT industrial",
+        "Integración de IoT con SCADA y otros sistemas",
+        "Norma IEC 62541 (OPC UA): Interoperabilidad y comunicación en IoT industrial1"
+      ]
+    },
+    {
+      "tema": "Ciberseguridad en Sistemas Industriales",
+      "subtemas": [
+        "Amenazas y vulnerabilidades en sistemas industriales",
+        "Estrategias de ciberseguridad para redes y SCADA",
+        "Implementación de medidas de seguridad",
+        "Norma IEC 62443: Ciberseguridad en sistemas de automatización y control industrial2"
+      ]
+    },
+    {
+      "tema": "Aplicaciones Avanzadas",
+      "subtemas": [
+        "Tendencias futuras en digitalización y automatización industrial",
+        "Norma IEC 61499: Arquitectura de sistemas distribuidos y programación de aplicaciones de automatización"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán clases magistrales con material audiovisual y discusión en grupo sobre conceptos de automatización y digitalización industrial"
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Analizarán sistemas de automatización industrial utilizando normas internacionales como IEC 60848, IEC 61499 y IEC 62061."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Configurarán redes industriales aplicando criterios de diseño, interoperabilidad y ciberseguridad conforme a las normas IEC 61784 y IEC 62443."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Diseñarán e integrarán sistemas SCADA con tecnologías IoT y dispositivos industriales mediante protocolos como OPC UA (IEC 62541)."
+    },
+    {
+      "consecutivo": 5,
+      "metodologia": "Implementarán estrategias de supervisión, control y protección en entornos industriales conforme a las normativas IEC 62682 e IEC 62443."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "upv2018",
+        "edutin2021",
+        "bolton2015",
+        "groover2019",
+        "boyes2020",
+        "iec61131",
+        "iec61499",
+        "iec62443",
+        "iec62541",
+        "iec62682"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "LGG0",
+        "LMS0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE0604",
+        "EE0705",
+        "EE0804"
+      ],
+      "despues": [
+        "EE9007"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE8907",
+      "nombre": ""
+    }
+  ]
+}

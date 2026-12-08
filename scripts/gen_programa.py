@@ -1,4 +1,8 @@
-"""Genera en PDF los programas de curso a partir de los CSV curriculares y datos docentes externos."""
+"""Genera en PDF los programas de curso a partir de los JSON curriculares y datos docentes externos."""
+
+from curriculum import read_table, Curriculum
+from export_program_md import write_program_md
+from faculty import FacultyDirectory, display_name, team_description
 
 import subprocess
 import argparse
@@ -19,30 +23,29 @@ INPUTS = ROOT / "inputs"
 COURSE_INPUTS = INPUTS / "cursos"
 PROGRAM_OUTPUTS = ROOT / "outputs" / "programas"
 PROGRAM_OUTPUTS.mkdir(parents=True, exist_ok=True)
+FACULTY = FacultyDirectory(ROOT)
 
-cursos = pd.read_csv(COURSE_INPUTS / "cursos_malla.csv")
-detall = pd.read_csv(COURSE_INPUTS / "cursos_detalles.csv")
-progra = pd.read_csv(COURSE_INPUTS / "cursos_programas.csv")
-objeti = pd.read_csv(COURSE_INPUTS / "cursos_obj.csv")
-conten = pd.read_csv(COURSE_INPUTS / "cursos_conten.csv")
-metodo = pd.read_csv(COURSE_INPUTS / "cursos_metodo.csv")
-metdes = pd.read_csv(COURSE_INPUTS / "descri_metodo.csv")
-evalua = pd.read_csv(COURSE_INPUTS / "cursos_evalua.csv")
-evades = pd.read_csv(COURSE_INPUTS / "descri_evalua.csv")
-evatip = pd.read_csv(COURSE_INPUTS / "tipos_evalua.csv")
-bibtex = pd.read_csv(COURSE_INPUTS / "cursos_bibtex.csv")
-rasgos = pd.read_csv(INPUTS / "saberes" / "rasgos.csv")
-profes = pd.read_csv(COURSE_INPUTS / "cursos_profes.csv")
-datpro = pd.read_csv("https://raw.githubusercontent.com/EIEM-TEC/profes/refs/heads/main/00_datos.csv")
-grapro = pd.read_csv("https://raw.githubusercontent.com/EIEM-TEC/profes/refs/heads/main/01_grados.csv")
+cursos = read_table('cursos_malla')
+detall = read_table('cursos_detalles')
+progra = read_table('cursos_programas')
+objeti = read_table('cursos_obj')
+conten = read_table('cursos_conten')
+metodo = read_table('cursos_metodo')
+metdes = read_table('descri_metodo')
+evalua = read_table('cursos_evalua')
+evades = read_table('descri_evalua')
+evatip = read_table('tipos_evalua')
+bibtex = read_table('cursos_bibtex')
+rasgos = read_table('rasgos')
+profes = read_table('cursos_profes')
 TRClist = ["ADD","AUT","CIB","CYD","FPH","IEE","IMM"]
 
 
 rasgos["codSaber"] = rasgos["codSaber"].str.split(';', expand=False) #convertir los valores separados por ; en una lista por fila
 rasgos = rasgos.explode("codSaber") #expadir la lista
-curras = pd.read_csv(COURSE_INPUTS / "cursos_rasgos.csv")
+curras = read_table('cursos_rasgos')
 curras["codSaber"] = curras["codSaber"].str.split(';', expand=False) #convertir los valores separados por ; en una lista por fila
-curcur = pd.read_csv(COURSE_INPUTS / "cursos_cursos.csv")
+curcur = read_table('cursos_cursos')
 curAntes = pd.DataFrame()
 curAntes = curcur[["id","antes"]].copy()
 curAntes["antes"] = curAntes["antes"].str.split(';', expand=False) #convertir los valores separados por ; en una lista por fila
@@ -106,18 +109,18 @@ def validate_program_data(course_ids):
         return [reference for reference in references if reference not in valid_course_ids]
 
     single_row_sources = {
-        "cursos_malla.csv": cursos,
-        "cursos_detalles.csv": detall,
-        "cursos_programas.csv": progra,
-        "cursos_conten.csv": conten,
-        "cursos_evalua.csv": evalua,
-        "cursos_bibtex.csv": bibtex,
-        "cursos_profes.csv": profes,
-        "cursos_cursos.csv": curcur,
+        "cursos_malla (vista JSON)": cursos,
+        "cursos_detalles (vista JSON)": detall,
+        "cursos_conten (vista JSON)": conten,
+        "cursos_evalua (vista JSON)": evalua,
+        "cursos_bibtex (vista JSON)": bibtex,
+        "cursos_profes (vista JSON)": profes,
+        "cursos_cursos (vista JSON)": curcur,
     }
     multiple_row_sources = {
-        "cursos_obj.csv": objeti,
-        "cursos_metodo.csv": metodo,
+        "cursos_programas (vista JSON)": progra,
+        "cursos_obj (vista JSON)": objeti,
+        "cursos_metodo (vista JSON)": metodo,
     }
     issues = []
     for course_id in course_ids:
@@ -134,7 +137,7 @@ def validate_program_data(course_ids):
         if len(course_rows) == 1:
             course_row = course_rows.iloc[0]
             if int(course_row["propio"]) != 1:
-                issues.append(f"{course_id}: no está marcado como curso propio en cursos_malla.csv")
+                issues.append(f"{course_id}: no está marcado como curso propio en cursos_malla (vista JSON)")
             for column_name in ("requisitos", "correquisitos", "esrequisito"):
                 missing = missing_references(course_row[column_name])
                 if missing:
@@ -146,7 +149,7 @@ def validate_program_data(course_ids):
                 trait_count = int((curras["id"] == course_id).sum())
                 if trait_count != 1:
                     issues.append(
-                        f"{course_id}: cursos_rasgos.csv tiene {trait_count} filas; se esperaba 1"
+                        f"{course_id}: cursos_rasgos (vista JSON) tiene {trait_count} filas; se esperaba 1"
                     )
 
         relation_rows = curcur[curcur["id"] == course_id]
@@ -156,7 +159,7 @@ def validate_program_data(course_ids):
                 missing = missing_references(relation_row[column_name])
                 if missing:
                     issues.append(
-                        f"{course_id}: cursos_cursos.csv/{column_name} contiene "
+                        f"{course_id}: cursos_cursos (vista JSON)/{column_name} contiene "
                         f"identificadores inexistentes: {', '.join(missing)}"
                     )
     return issues
@@ -188,7 +191,7 @@ def generar_programa(id):
     tipCurso = tipCursoDic.get(detall[detall.id == id].tipo.item())
     eleCurso = eleCursoDic.get(detall[detall.id == id].electivo.item())
     numCredi = cursos[cursos.id == id].creditos.item()
-    horClass = cursos[cursos.id == id].horasTeoria.item() + cursos[cursos.id == id].horasPractica.item()
+    horClass = int(cursos[cursos.id == id].horasTeoria.item() + cursos[cursos.id == id].horasPractica.item())
     horExtra = (numCredi * 3) - horClass
     semCurso = cursos[cursos.id == id].semestre.item()
     ubiPlane = ""
@@ -351,7 +354,7 @@ def generar_programa(id):
                     desGener += NoEscape(f", ")
             desGener += NoEscape(cursoAntes)
         desGener += NoEscape(r".")
-    if int(id[3:5]) < 10:
+    if int(semCurso) < 10:
         curDespuess = curDespues[curDespues["id"]==id]["despues"]
         desGener += NoEscape(r" \newline\newline Una vez aprobado este curso, los estudiantes podrán emplear algunos de los aprendizajes adquiridos en ")
         if len(curDespuess) > 1:
@@ -447,34 +450,16 @@ def generar_programa(id):
         evaRepo += NoEscape(r".")
     bibCurso = NoEscape(r'\nocite{' + ('} '+r'\nocite{').join(bibtex[bibtex.id == id].bibtex.item().split(';')) + '} ')
     bibPrint = NoEscape(r'\vspace*{-8mm}\printbibliography[heading=none]')
-    dataProf = datpro[datpro.codigo.isin(listProf)]
-    proImpar = NoEscape(r"El curso será impartido por:")
+    team = FACULTY.team(codCurso, listProf)
+    proImpar = NoEscape(team_description(team))
     proCurso = NoEscape(r'\vspace*{-4mm}\begin{textoMargen}')
-    for consecutivo, profe in dataProf.iterrows():
-        print(f'Profesor: {profe.nombre}')
-        match profe.titulo:
-            case "M.Sc." | "Lic." | "Máster" | "Dr.-Ing." | "Mag.":
-                proCurso += NoEscape(Command("textbf", f"{profe.titulo} {profe.nombre}").dumps())
-            case "Ph.D.":
-                proCurso += NoEscape(Command("textbf", f"{profe.nombre}, {profe.titulo}").dumps())
-        proCurso += NoEscape(r" \newline ")
-        gradProf = grapro[grapro.codigo == profe.codigo]
-        for consecutivo, grado in gradProf.iterrows():
-            proCurso += NoEscape(Command("textbf", f"{grado.grado} en {grado.campo}, {grado.institucion}, {grado.pais}").dumps())
-            proCurso += NoEscape(r" \newline \newline ") 
-        proCurso += NoEscape(Command("emph", "Correo:").dumps())               
-        proCurso += NoEscape(f" {profe.correo}")
-        proCurso += NoEscape(Command("emph", "  Teléfono:").dumps())     
-        proCurso += NoEscape(f" {int(profe.telefono)}")
-        proCurso += NoEscape(r" \vspace*{1mm} \newline ")
-        proCurso += NoEscape(Command("emph", "  Oficina:").dumps())    
-        proCurso += NoEscape(f" {int(profe.oficina)}")
-        proCurso += NoEscape(Command("emph", "  Escuela:").dumps())  
-        proCurso += NoEscape(f" {profe.escuela}")
-        proCurso += NoEscape(Command("emph", "  Sede:").dumps())  
-        proCurso += NoEscape(f" {profe.sede}")
-        proCurso += NoEscape(r" \vspace*{4mm} \newline ")             
-    proCurso += NoEscape(r"\end{textoMargen}")
+    for position, person in enumerate(team['personas']):
+        proCurso += NoEscape(Command('textbf', display_name(person)).dumps())
+        if position + 1 < len(team['personas']):
+            proCurso += NoEscape(r'\par\vspace{2mm}')
+    if not team['personas']:
+        proCurso += NoEscape('Por definir.')
+    proCurso += NoEscape(r'\end{textoMargen}')
     #Config
     config.active = config.Version1(row_heigth=1.5)
     #Geometry
@@ -703,7 +688,7 @@ def generar_programa(id):
             )
             ,objCurso])
     doc.append(VerticalSpace("4mm", star=True)) 
-    if id in ["CYD0609"]:
+    if codCurso == "EE0609":
         doc.append(NewPage())
     else:
         doc.append(NewLine())
@@ -814,8 +799,10 @@ def generar_programa(id):
     else:
         prefix = areCurso
     generated_pdf = PROGRAM_OUTPUTS / f"{codCurso}.pdf"
-    final_pdf = PROGRAM_OUTPUTS / f"{prefix}-{id[3:7]}-{codCurso}-{nomCurso}.pdf"
+    final_pdf = PROGRAM_OUTPUTS / f"{codCurso}-{nomCurso}.pdf"
     generated_pdf.replace(final_pdf)
+    markdown_path = write_program_md(codCurso, root=ROOT, output_dir=PROGRAM_OUTPUTS, faculty_directory=FACULTY)
+    return final_pdf, markdown_path
 
 def clean_auxiliary_files():
     for pattern in (
@@ -827,16 +814,19 @@ def clean_auxiliary_files():
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Genera programas de curso en outputs/programas.")
-    parser.add_argument("course_ids", nargs="*", help="IDs internos, por ejemplo SCF1002.")
+    parser.add_argument("course_ids", nargs="*", help="Códigos oficiales EE, por ejemplo EE9002.")
     parser.add_argument(
         "--all",
         action="store_true",
         help="Genera todos los cursos que tienen un programa curricular definido.",
     )
     parser.add_argument("--keep-aux", action="store_true", help="Conserva archivos auxiliares de LaTeX.")
+    parser.add_argument("--profes-dir", type=Path, help="Checkout de profes; por defecto usa el vecino local o los datos publicados.")
     args = parser.parse_args()
+    if args.profes_dir:
+        FACULTY = FacultyDirectory(ROOT, args.profes_dir)
 
-    selected_ids = cursos.loc[cursos["propio"] == 1, "id"].dropna().to_list() if args.all else args.course_ids
+    selected_ids = cursos.loc[cursos["propio"] == 1, "id"].dropna().to_list() if args.all else list(dict.fromkeys(Curriculum().resolve(code) for code in args.course_ids))
     if not selected_ids:
         parser.error("indique al menos un ID de curso o use --all")
 
@@ -851,7 +841,8 @@ if __name__ == "__main__":
     print(f"Se generarán {len(selected_ids)} programa(s).")
     try:
         for course_id in selected_ids:
-            generar_programa(course_id)
+            pdf_path, md_path = generar_programa(course_id)
+            print(f"{course_id}: {pdf_path.name} + {md_path.name}")
     finally:
         if not args.keep_aux:
             clean_auxiliary_files()

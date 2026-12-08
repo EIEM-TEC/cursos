@@ -1,0 +1,271 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE4806",
+  "nombre": "Instalaciones eléctricas",
+  "creditos": 3,
+  "ubicaciones": [
+    {
+      "plan": "INS",
+      "area": "INS",
+      "semestre": 8,
+      "fila": 6,
+      "modalidad": "obligatorio",
+      "horasTeoria": 4,
+      "horasPractica": 0,
+      "requisitos": [
+        "EE0702"
+      ],
+      "correquisitos": [
+        "EE4807"
+      ],
+      "saberes": [
+        {
+          "codSaber": [
+            "IEM"
+          ]
+        }
+      ]
+    },
+    {
+      "plan": "AER",
+      "area": "AER",
+      "semestre": 13,
+      "fila": 2,
+      "modalidad": "opcion_electiva",
+      "horasTeoria": 4,
+      "horasPractica": 0,
+      "requisitos": [
+        "EE0702"
+      ],
+      "correquisitos": [],
+      "saberes": []
+    },
+    {
+      "plan": "SCF",
+      "area": "SCF",
+      "semestre": 14,
+      "fila": 2,
+      "modalidad": "opcion_electiva",
+      "horasTeoria": 4,
+      "horasPractica": 0,
+      "requisitos": [
+        "EE0702"
+      ],
+      "correquisitos": [],
+      "saberes": []
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 0,
+      "electivo": 0,
+      "asistencia": 0,
+      "suficiencia": 1,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Aplicar los principios del diseño, operación y mantenimiento en sistemas eléctricos en baja tensión, bajo consulta del Código Eléctrico Nacional (CEN) vigente, en redes monofásicas de tipo residencial y trifásicas de tipo comercial e industrial"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Aplicar la norma CEN para el diseño y especificación de acometidas, conductores, conductos, protecciones, transformadores, barra de tierra, centros de carga, etc., en instalaciones residenciales, comerciales e industriales"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Realizar estudios de corto circuito, factor de potencia y su corrección, iluminación, coordinación de protecciones y selectividad, calidad de energía en instalaciones eléctricas"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Especificar instalaciones mediante planos eléctricos con sus presupuestos"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Utilizar software especializados de simulación de sistemas eléctricos e iluminación"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Tipos de instalaciones eléctricas en baja tensión",
+      "subtemas": [
+        "Circuito monofásico trifilar",
+        "Circuitos trifásicos"
+      ]
+    },
+    {
+      "tema": "Selección de conductores",
+      "subtemas": [
+        "Según su aplicación",
+        "Según su ampacidad",
+        "Según la caída de voltaje",
+        "Según la temperatura de operación y temperatura ambiente",
+        "Según el número de conductores",
+        "Según se encuentre al aire libre o en canalizaciones",
+        "Otros criterios"
+      ]
+    },
+    {
+      "tema": "Cálculo de circuitos ramales para diferentes tipos de cargas eléctricas",
+      "subtemas": [
+        "Selección de conductores vivos, neutros y conductores de puesta a tierra",
+        "Factores de demanda",
+        "Selección de protecciones térmicas y termomagnéticas"
+      ]
+    },
+    {
+      "tema": "Seguridad en instalaciones eléctricas y puesta a tierra",
+      "subtemas": [
+        "Tolerancia del ser humano a la electricidad, tiempo y niveles máximos de exposición, el tiempo máximo permitido para el funcionamiento de las protecciones",
+        "Puesta a tierra y operación de las protecciones",
+        "Puesta a tierra y neutro, conexión según CEN",
+        "Cálculo del conductor de puesta a tierra y del conductor del electrodo de puesta a tierra",
+        "Diferentes sistemas de puesta a tierra"
+      ]
+    },
+    {
+      "tema": "Dimensionamiento de alimentadores y acometidas para diferentes tipos de cargas eléctricas",
+      "subtemas": [
+        "Conceptos de carga instalada, carga demandada, factor de carga y manejo de carga",
+        "Factores de simultaneidad y diversidad",
+        "Dimensionamiento de acometidas (áreas y subterráneas) y transformadores",
+        "Selección de conductores vivos, neutros y conductores de puesta a tierra",
+        "Selección de protecciones térmicas y termomagnéticas",
+        "Dimensionamiento del transformador y su cargabilidad según normas",
+        "Protección de Transformadores"
+      ]
+    },
+    {
+      "tema": "Corrección del factor de potencia",
+      "subtemas": [
+        "Importancia",
+        "Opciones de corrección (instalación de un banco capacitores o capacitor)"
+      ]
+    },
+    {
+      "tema": "Estudio de corto circuito (cálculo manual)",
+      "subtemas": [
+        "Teoría de la corriente simétrica y asimétrica al corto circuito",
+        "Corto circuito en baja tensión: Método de la impedancia equivalente",
+        "Corto circuito en baja tensión: Método de los KVA´s equivalentes"
+      ]
+    },
+    {
+      "tema": "Coordinación de protecciones",
+      "subtemas": [
+        "Teoría y conceptos de la respuesta selectiva de las protecciones",
+        "Curvas características de las protecciones eléctricas"
+      ]
+    },
+    {
+      "tema": "Principios de luminotecnia y diseño de sistemas de iluminación",
+      "subtemas": [
+        "Teoría y conceptos de luminotecnia",
+        "Tipos de luminarias y sus datos técnicos",
+        "Métodos de diseño de iluminación:",
+        "Lúmenes",
+        "Cavidades zonales",
+        "Punto por punto"
+      ]
+    },
+    {
+      "tema": "Calidad de la energía eléctrica",
+      "subtemas": [
+        "Niveles de calidad normados por la Autoridad Reguladora de los Servicios Públicos (ARESEP) en voltaje, corriente, frecuencia, distorsión armónica, etc",
+        "Distorsión armónica, transitorios y métodos de mitigación de sus efectos"
+      ]
+    },
+    {
+      "tema": "Planos y especificaciones",
+      "subtemas": [
+        "Simbología",
+        "Normativa",
+        "Conformación de los planos"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Desarrollarán cálculos de acometidas, circuitos ramales, centros de carga, conductores, etc., para distintas cargas eléctricas."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Abordarán la seguridad en instalaciones eléctricas y puesta a tierra mediante clases teóricas y análisis de normativas, complementado con simulaciones de sistemas de puesta a tierra y protecciones."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Realizarán estudios de corto circuito aplicando métodos de cálculo manual y resolución de problemas para la determinación de corrientes de falla y evaluación de protecciones."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Estudiarán los aspectos de calidad de energía mediante el análisis de normativas, evaluación de distorsión armónica, transitorios y métodos de mitigación de efectos adversos."
+    },
+    {
+      "consecutivo": 5,
+      "metodologia": "Elaborarán e interpretarán planos eléctricos aplicando simbología y normativas vigentes, con ejercicios prácticos de diseño de instalaciones."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "nfpa70_2020",
+        "nfpa70_handbook",
+        "beeman1955industrial",
+        "stallcup2004stallcup",
+        "ieee_red_book",
+        "ieee_green_book",
+        "ieee_gray_book",
+        "ieee_buff_book",
+        "ieee_brown_book",
+        "ieee_orange_book",
+        "ieee_gold_book",
+        "ieee_white_book",
+        "ieee_bronze_book",
+        "ieee_yellow_book",
+        "ieee_blue_book"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "GGR0",
+        "GBG0",
+        "JPS0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE0702"
+      ],
+      "despues": [
+        "EE5201"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE4806",
+      "nombre": ""
+    }
+  ]
+}

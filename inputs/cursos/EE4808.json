@@ -1,0 +1,202 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE4808",
+  "nombre": "Mantenimiento electromecánico",
+  "creditos": 1,
+  "ubicaciones": [
+    {
+      "plan": "INS",
+      "area": "INS",
+      "semestre": 8,
+      "fila": 8,
+      "modalidad": "obligatorio",
+      "horasTeoria": 2,
+      "horasPractica": 0,
+      "requisitos": [
+        "EE0701"
+      ],
+      "correquisitos": [],
+      "saberes": [
+        {
+          "codSaber": [
+            "GCV"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 0,
+      "electivo": 0,
+      "asistencia": 0,
+      "suficiencia": 1,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Gestionar el mantenimiento electromecánico aplicando técnicas modernas, integrando herramientas digitales y estrategias de transformación digital que optimicen la disponibilidad, confiabilidad y eficiencia operativa de los activos industriales"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Comprender el ciclo de vida de los activos industriales y su relación con la gestión del mantenimiento, identificando estrategias para que optimicen su desempeño y prolonguen su vida útil"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Aplicar técnicas de mantenimiento basado en condición mediante el análisis de vibraciones, termografía y otras metodologías predictivas para la detección temprana de fallos en equipos industriales"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Implementar herramientas digitales y estrategias de transformación digital en la gestión del mantenimiento, evaluando su impacto en la confiabilidad y eficiencia de los activos industriales"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Desarrollar habilidades para el diagnóstico y pronóstico del mantenimiento, utilizando metodologías basadas en datos y normativas internacionales para la toma de decisiones fundamentadas alineadas con la estrategia del negocio"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Introducción al mantenimiento industrial",
+      "subtemas": [
+        "Evolución del mantenimiento: correctivo, preventivo, predictivo y proactivo",
+        "Importancia de la gestión del mantenimiento en la industria",
+        "Relación con la productividad y seguridad"
+      ]
+    },
+    {
+      "tema": "Normativas y estándares internacionales en mantenimiento",
+      "subtemas": [
+        "ISO 17359: Mantenimiento basado en condición",
+        "Otras normativas relevantes (ISO 55000, IEC 60034, ISO 20816)",
+        "Cumplimiento regulatorio y mejores prácticas"
+      ]
+    },
+    {
+      "tema": "Conceptos y principios del mantenimiento basado en condición (CBM)",
+      "subtemas": [
+        "Beneficios del CBM frente a estrategias tradicionales",
+        "Proceso de implementación en entornos industriales",
+        "Integración con mantenimiento predictivo y prescriptivo"
+      ]
+    },
+    {
+      "tema": "Análisis de vibraciones en equipos rotativos",
+      "subtemas": [
+        "Fundamentos del análisis de vibraciones",
+        "Tipos de fallos detectables mediante vibraciones",
+        "Uso de sensores y software de análisis",
+        "Gráficos de tendencia, determinación de alarmas con base en la norma ISO 20816",
+        "Forma de onda y espectros, diferencia, FFT, parámetros de configuración",
+        "Patrones de vibración: desbalance, desalineamiento, engranajes, motores eléctricos y otros"
+      ]
+    },
+    {
+      "tema": "Termografía aplicada al mantenimiento predictivo",
+      "subtemas": [
+        "Principios de la termografía infrarroja",
+        "Identificación de fallos en componentes eléctricos y mecánicos",
+        "Interpretación de imágenes térmicas y toma de decisiones"
+      ]
+    },
+    {
+      "tema": "Ultrasonido y otras técnicas de monitoreo predictivo",
+      "subtemas": [
+        "Aplicaciones del ultrasonido en mantenimiento",
+        "Detección de fugas, lubricación y fallos en rodamientos"
+      ]
+    },
+    {
+      "tema": "Tribología y análisis de aceites",
+      "subtemas": [
+        "Pruebas físicas, químicas y dieléctricas",
+        "Cromatografía de gases"
+      ]
+    },
+    {
+      "tema": "Pruebas de diagnóstico eléctrico",
+      "subtemas": [
+        "Pruebas de alta tensión",
+        "Pruebas de baja tensión"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán clases magistrales con material audiovisual y discusión en grupo sobre conceptos de mantenimiento electromecánico."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Evaluarán casos reales de aplicación de mantenimiento predictivo en la industria."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Interpretarán señales y datos para detectar fallos en maquinaria rotativa a través del análisis de vibraciones."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Aplicarán termografía infrarroja para evaluar el estado de componentes eléctricos y mecánicos."
+    },
+    {
+      "consecutivo": 5,
+      "metodologia": "Evaluarán la condición de equipos, lubricantes y máquinas con base en análisis de aceites y pruebas de diagnóstico eléctrico."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "Crespo2023",
+        "ISO17359_2018",
+        "ISO20816_2016",
+        "Palomino2014",
+        "Ambre2007"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "SMO0",
+        "CPS0",
+        "JMJ0",
+        "JAC0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE0602",
+        "EE0701"
+      ],
+      "despues": [
+        "EE4906",
+        "EE5006",
+        "EE1101"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE4808",
+      "nombre": ""
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE0608",
+  "nombre": "Laboratorio de mecánica de fluidos",
+  "creditos": 1,
+  "ubicaciones": [
+    {
+      "plan": "TRC",
+      "area": "IMM",
+      "semestre": 6,
+      "fila": 8,
+      "modalidad": "obligatorio",
+      "horasTeoria": 0,
+      "horasPractica": 2,
+      "requisitos": [],
+      "correquisitos": [
+        "EE0607"
+      ],
+      "saberes": [
+        {
+          "codSaber": [
+            "MSF",
+            "MET"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 1,
+      "electivo": 0,
+      "asistencia": 1,
+      "suficiencia": 0,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Aplicar los principios de la mecánica de fluidos para el análisis del comportamiento de los sistemas con fluidos a través de la experimentación en laboratorio, fortaleciendo la comprensión de los conceptos teóricos mediante la recolección y análisis de datos experimentales"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Identificar las propiedades de los fluidos mediante técnicas experimentales"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Aplicar métodos de medición para la caracterización del flujo de fluidos en diversas condiciones"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Evaluar experimentalmente la influencia de la viscosidad, presión y pérdidas de carga en sistemas hidráulicos"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Interpretar resultados experimentales a través de cálculos, gráficas y análisis de tendencias para validar principios fundamentales de la mecánica de fluidos"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Laboratorio de propiedades de los fluidos",
+      "subtemas": []
+    },
+    {
+      "tema": "Laboratorio de ley de Stokes y cálculo de viscosidad",
+      "subtemas": []
+    },
+    {
+      "tema": "Laboratorio de medición de presión mediante manómetros",
+      "subtemas": []
+    },
+    {
+      "tema": "Laboratorio de métodos para medir caudal y flujo másico en aire y agua",
+      "subtemas": []
+    },
+    {
+      "tema": "Laboratorio de estudio experimental del principio de Bernoulli",
+      "subtemas": []
+    },
+    {
+      "tema": "Laboratorio de análisis de tanques hidroneumáticos",
+      "subtemas": []
+    },
+    {
+      "tema": "Laboratorio de regímenes de flujo: laminar y turbulento",
+      "subtemas": []
+    },
+    {
+      "tema": "Laboratorio de pérdidas de carga en tuberías, accesorios y válvulas",
+      "subtemas": []
+    },
+    {
+      "tema": "Laboratorio de flujo externo",
+      "subtemas": []
+    },
+    {
+      "tema": "Laboratorio de redes hidráulicas",
+      "subtemas": []
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Realizarán mediciones experimentales en sistemas de fluidos."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Evaluarán distintas configuraciones de sistemas hidráulicos."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Analizarán y representarán gráficamente los resultados obtenidos."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Elaborarán informes técnicos de los resultados."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "cengel2018mecanica",
+        "mott2015mecanica",
+        "chanson2002hidraulica",
+        "crowe2002mecanica",
+        "king1996handbook",
+        "mataix1970mecanica",
+        "munson2004fundamentos",
+        "potter1998mecanica",
+        "sotelo1974hidraulica",
+        "streeter2000mecanica",
+        "white2008mecanica"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "OMR0",
+        "JGC0",
+        "JAC0",
+        "IVG0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "MA2105",
+        "EE0504",
+        "EE0407"
+      ],
+      "despues": [
+        "EE0707",
+        "EE4807",
+        "EE4903"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE0608",
+      "nombre": ""
+    }
+  ]
+}

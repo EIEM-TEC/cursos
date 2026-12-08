@@ -1,0 +1,180 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE5203",
+  "nombre": "Edificios inteligentes",
+  "creditos": 3,
+  "ubicaciones": [
+    {
+      "plan": "INS",
+      "area": "INS",
+      "semestre": 12,
+      "fila": 3,
+      "modalidad": "opcion_electiva",
+      "horasTeoria": 4,
+      "horasPractica": 0,
+      "requisitos": [
+        "EE0805"
+      ],
+      "correquisitos": [],
+      "saberes": []
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 0,
+      "electivo": 1,
+      "asistencia": 0,
+      "suficiencia": 1,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Desarrollar sistemas inteligentes integrados para edificios, optimizando la eficiencia energética, la gestión, la seguridad, el confort y la funcionalidad, mediante la aplicación de tecnologías de vanguardia y el cumplimiento de normativas vigentes"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Diseñar sistemas de control de acceso, seguridad electrónica, cableado estructurado y redes"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Integrar sistemas de climatización, iluminación, transporte, seguridad y energía que se integren con plataformas de gestión de edificios (BMS)"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Gestionar la infraestructura para el monitoreo y control de edificios inteligentes"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Fundamentos de los edificios inteligentes y normativa",
+      "subtemas": [
+        "Conceptos clave y evolución de los edificios inteligentes",
+        "Normativas y estándares (ISO, ANSI, ASHRAE, IEC)",
+        "Sostenibilidad, eficiencia energética y certificaciones (Leadership in Energy and Environmental Design LEED, Building Research Establishment Environmental Assessment Method BREEAM)",
+        "Introducción a la integración de sistemas y plataformas BMS"
+      ]
+    },
+    {
+      "tema": "Sistemas de control de acceso y flujo de personas",
+      "subtemas": [
+        "Tecnologías de control de acceso: biometría, tarjetas, reconocimiento facial",
+        "Gestión de ascensores y escaleras mecánicas: integración y optimización",
+        "Sistemas de guiado y señalización inteligente",
+        "Análisis de flujos de personas y simulación de rutas de evacuación"
+      ]
+    },
+    {
+      "tema": "Seguridad electrónica y ciberseguridad",
+      "subtemas": [
+        "Sistemas de detección de intrusiones y alarmas",
+        "Video vigilancia inteligente: analítica de video y reconocimiento de objetos",
+        "Sistemas de detección y extinción de incendios",
+        "Ciberseguridad en edificios inteligentes: protocolos y protección de datos"
+      ]
+    },
+    {
+      "tema": "Infraestructura de cableado y redes de comunicación",
+      "subtemas": [
+        "Diseño e implementación de cableado estructurado: fibra óptica y Ethernet",
+        "Redes LAN y WAN: configuración y administración",
+        "Protocolos de comunicación: TCP/IP, BACnet, Modbus, MQTT, Matter",
+        "Redes inalámbricas: Wi-Fi, Zigbee, Bluetooth, KNX y LoRaWAN"
+      ]
+    },
+    {
+      "tema": "Control de ambiente y eficiencia energética",
+      "subtemas": [
+        "Sistemas HVAC inteligentes: optimización y control predictivo",
+        "Iluminación inteligente: sensores de ocupación y control de luz natural",
+        "Gestión de agua y energía: monitoreo y reducción del consumo",
+        "Automatización de persianas y toldos: integración con sistemas de control"
+      ]
+    },
+    {
+      "tema": "Plataformas BMS y monitoreo integrado",
+      "subtemas": [
+        "Configuración y uso de plataformas BMS",
+        "Integración de sensores y actuadores inteligentes",
+        "Visualización y análisis de datos: dashboards y reportes",
+        "Mantenimiento predictivo: detección de fallas y optimización del rendimiento"
+      ]
+    },
+    {
+      "tema": "Integración de sistemas y tecnologías emergentes",
+      "subtemas": [
+        "Integración de sistemas de terceros: IoT, cloud computing y APIs",
+        "Inteligencia artificial y aprendizaje automático: aplicaciones en edificios inteligentes",
+        "Edificios como plataformas de servicios: aplicaciones y modelos de negocio",
+        "Tendencias futuras: gemelos digitales en edificios y realidad aumentada"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán clases magistrales con material audiovisual y discusión en grupo sobre conceptos de edificios inteligentes."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Usará herramientas de software para la correcta gestión y desarrollo de un proyecto final que integre todos los conocimientos adquiridos durante el curso."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Realizará presentaciones y defensa del proyecto ante el grupo, con retroalimentación de los compañeros y el instructor."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Aplicará una evaluación continua a través de pruebas, tareas y exámenes parciales."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "ashrae2019handbook",
+        "sinopoli2009smart",
+        "jadhav2016green",
+        "Gnana2022"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "RMC0",
+        "GBG0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE0805",
+        "EE4806"
+      ],
+      "despues": []
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE5203",
+      "nombre": ""
+    }
+  ]
+}

@@ -1,5 +1,7 @@
 """Calcula los porcentajes de cada área curricular por plan y los guarda como salida de la malla."""
 
+from curriculum import read_table
+
 import pandas as pd
 from pathlib import Path
 
@@ -9,7 +11,7 @@ MALLA_OUTPUTS = ROOT / "outputs" / "mallas"
 
 def generar_areas():
     """Calcula, guarda y devuelve la tabla de porcentajes por área curricular."""
-    saberes = pd.read_csv(ROOT / "inputs" / "saberes" / "saberes.csv")
+    saberes = read_table('saberes')
     MALLA_OUTPUTS.mkdir(parents=True, exist_ok=True)
 
     areas = saberes[

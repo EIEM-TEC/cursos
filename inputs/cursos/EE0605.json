@@ -1,0 +1,285 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE0605",
+  "nombre": "Resistencia de materiales",
+  "creditos": 3,
+  "ubicaciones": [
+    {
+      "plan": "TRC",
+      "area": "IMM",
+      "semestre": 6,
+      "fila": 5,
+      "modalidad": "obligatorio",
+      "horasTeoria": 4,
+      "horasPractica": 0,
+      "requisitos": [
+        "ME2208"
+      ],
+      "correquisitos": [],
+      "saberes": [
+        {
+          "codSaber": [
+            "TTC"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 0,
+      "electivo": 0,
+      "asistencia": 0,
+      "suficiencia": 1,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Resolver problemas de sólidos sometidos a esfuerzos y deformaciones, con énfasis en el diseño y evaluación de estructuras y componentes mecánicos sencillos, aplicando los principios fundamentales y normas de la mecánica de materiales"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Analizar los diferentes tipos de esfuerzos y deformaciones en materiales sólidos, bajo diversas condiciones de carga, aplicando principios de mecánica de materiales"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Determinar las deformaciones y esfuerzos resultantes en un cuerpo sólido, ocasionadas por una condición de carga dada o viceversa"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Seleccionar materiales adecuados, según sus propiedades mecánicas para aplicaciones de carga específicas"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Obtener de las dimensiones óptimas y/o factor de seguridad de un componente dúctil o frágil, dentro de sus límites de esfuerzo y deformación, aplicando las teorías de falla estática"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Introducción a la mecánica de materiales",
+      "subtemas": [
+        "Materiales en ingeniería",
+        "Concepto de esfuerzo normal, tangencial y de aplastamiento",
+        "Concepto de deformación",
+        "Consideraciones de diseño: resistencia de los materiales, factor de seguridad y criterios de selección"
+      ]
+    },
+    {
+      "tema": "Deformación",
+      "subtemas": [
+        "Concepto de deformación",
+        "Deformación unitaria"
+      ]
+    },
+    {
+      "tema": "Propiedades mecánicas de los materiales",
+      "subtemas": [
+        "Ensayos de tensión y compresión",
+        "Diagrama de esfuerzo–deformación",
+        "Comportamiento del esfuerzo y deformación de los materiales dúctiles y frágiles",
+        "Energía de deformación",
+        "Relación de Poisson",
+        "Diagrama de esfuerzo-deformación cortante",
+        "Falla de materiales por flujo plástico y fatiga"
+      ]
+    },
+    {
+      "tema": "Carga axial",
+      "subtemas": [
+        "Principio de Saint-Venant",
+        "Deformación elástica de un cuerpo cargado axialmente",
+        "Principio de superposición",
+        "Elementos cargados axialmente y estáticamente indeterminados",
+        "Métodos de las fuerzas para el análisis de elementos cargados axialmente",
+        "Esfuerzo térmico",
+        "Concentraciones de esfuerzo"
+      ]
+    },
+    {
+      "tema": "Torsión",
+      "subtemas": [
+        "Deformación por torsión de un eje circular",
+        "Fórmula de la torsión",
+        "Transmisión de potencia",
+        "Ángulo de giro",
+        "Elementos cargados con pares de torsión estáticamente indeterminados",
+        "Ejes sólidos no circulares",
+        "Tubos de pared delgada con secciones transversales cerradas",
+        "Concentración del esfuerzo"
+      ]
+    },
+    {
+      "tema": "Flexión",
+      "subtemas": [
+        "Diagramas de cortante y momento",
+        "Método gráfico para la construcción de diagramas de fuerza cortante y momento",
+        "Deformación flexionante de un elemento recto",
+        "La fórmula de la flexión",
+        "Flexión asimétrica",
+        "Vigas compuestas",
+        "Vigas curvas",
+        "Concentraciones de esfuerzo"
+      ]
+    },
+    {
+      "tema": "Fuerza cortante transversal",
+      "subtemas": [
+        "Fuerza cortante en elementos rectos",
+        "Fórmula de esfuerzo cortante",
+        "Flujo cortante en elementos compuestos",
+        "Flujo cortante en elementos de pared delgada",
+        "Centro cortante para elementos abiertos de pared delgada"
+      ]
+    },
+    {
+      "tema": "Cargas combinadas",
+      "subtemas": [
+        "Recipientes de pared delgada sometidos a presión",
+        "Estado de esfuerzo causado por cargas combinadas"
+      ]
+    },
+    {
+      "tema": "Transformación de esfuerzos",
+      "subtemas": [
+        "Transformación del esfuerzo plano",
+        "Ecuaciones generales de la transformación del esfuerzo plano",
+        "Esfuerzos principales y esfuerzo cortante máximo en el plano",
+        "Círculo de Mohr – el esfuerzo plano",
+        "Esfuerzo cortante máximo absoluto"
+      ]
+    },
+    {
+      "tema": "Transformación de deformaciones",
+      "subtemas": [
+        "Teorías de falla de materiales dúctiles",
+        "Teorías de falla de materiales frágiles"
+      ]
+    },
+    {
+      "tema": "Diseño de vigas y ejes",
+      "subtemas": [
+        "Fundamentos para el diseño de vigas",
+        "Diseño de una viga prismática",
+        "Vigas completamente esforzadas",
+        "Diseño de ejes"
+      ]
+    },
+    {
+      "tema": "Deflexión de vigas y ejes",
+      "subtemas": [
+        "La curva elástica",
+        "Pendiente y desplazamiento por integración",
+        "Funciones de discontinuidad",
+        "Pendiente de desplazamiento por el método del área de momento",
+        "Método de superposición",
+        "Métodos de análisis de vigas y ejes estáticamente indeterminados"
+      ]
+    },
+    {
+      "tema": "Pandeo de columnas",
+      "subtemas": [
+        "Carga crítica",
+        "Columna ideal con soportes de pasador",
+        "Columnas que tienen varios tipos de soporte",
+        "La fórmula de la secante",
+        "Pandeo inelástico",
+        "Diseño de columnas para cargas concéntricas",
+        "Diseño de columnas para cargas excéntricas"
+      ]
+    },
+    {
+      "tema": "Métodos de Energía",
+      "subtemas": [
+        "Trabajo externo y energía de deformación",
+        "Energía de deformación elástica para distintos tipos de carga",
+        "Conservación de la energía",
+        "Carga de impacto",
+        "Principio del trabajo virtual",
+        "Método de las fuerzas virtuales aplicadas a las cerchas",
+        "Método de las fuerzas virtuales a vigas",
+        "Teorema de Castigliano aplicado a armadura y vigas"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán instrucción sobre los fundamentos de la mecánica de materiales para el análisis de problemas de ingeniería mecánica."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Analizarán situaciones reales o hipotéticas de sistemas mecánicos para extraer aprendizajes aplicables a contextos similares."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Evaluarán el comportamiento mecánico de múltiples materiales bajo un mismo escenario de carga para evaluar, de forma comparativa, la mejor opción para un diseño específico."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Trabajarán en proyectos prácticos para desarrollar habilidades técnicas, de investigación, prototipado, trabajo en equipo y resolución de problemas en un contexto aplicado a la mecánica de cuerpos rígidos."
+    },
+    {
+      "consecutivo": 5,
+      "metodologia": "Usarán herramientas computacionales básicas para modelar materiales y estimar esfuerzos y deformaciones en los mismos."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "hibbeler2017resi",
+        "beer2021resi",
+        "hanson2025resi",
+        "gere2016resi"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "NUS0",
+        "MMC0",
+        "JMH0",
+        "LCG0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE0207",
+        "ME2208",
+        "MA2105",
+        "EE0107"
+      ],
+      "despues": [
+        "EE0706",
+        "EE0806",
+        "EE6807",
+        "EE8906"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE0605",
+      "nombre": ""
+    }
+  ]
+}

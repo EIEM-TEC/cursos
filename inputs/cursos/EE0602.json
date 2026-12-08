@@ -1,0 +1,204 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE0602",
+  "nombre": "Fiabilidad y disponibilidad de sistemas electromecánicos",
+  "creditos": 2,
+  "ubicaciones": [
+    {
+      "plan": "TRC",
+      "area": "ADD",
+      "semestre": 6,
+      "fila": 2,
+      "modalidad": "obligatorio",
+      "horasTeoria": 3,
+      "horasPractica": 0,
+      "requisitos": [
+        "PI0502"
+      ],
+      "correquisitos": [],
+      "saberes": [
+        {
+          "codSaber": [
+            "CDM"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 0,
+      "electivo": 0,
+      "asistencia": 0,
+      "suficiencia": 1,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Aplicar las herramientas estadísticas, metodologías de análisis de fallos y estrategias de mantenimiento, para el análisis y mejora de la confiabilidad, disponibilidad, mantenibilidad y seguridad (RAMS), de sistemas electromecánicos que garanticen el funcionamiento seguro y eficiente"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Comprender los fundamentos de confiabilidad, disponibilidad, mantenibilidad y seguridad (RAMS) en sistemas electromecánicos, así como su importancia en la industria"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Modelar modos de falla, utilizando metodologías como FMEA (Análisis de Modos y Efectos de Falla) y FTA (Análisis de Árbol de Fallas)"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Diseñar estrategias de mantenimiento óptimo, incluyendo mantenimiento predictivo, preventivo y correctivo, basadas en criterios de disponibilidad y costos"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Elaborar planes de mitigación de riesgos que garanticen la seguridad operacional en sistemas electromecánicos, integrando normativas y mejores prácticas de la industria"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Introducción a la fiabilidad, disponibilidad, mantenibilidad y seguridad (RAMS) en sistemas electromecánicos",
+      "subtemas": [
+        "Conceptos clave de fiabilidad, disponibilidad, mantenibilidad y seguridad (RAMS)",
+        "Importancia del análisis RAMS en la ingeniería electromecánica",
+        "Indicadores y métricas de desempeño de sistemas"
+      ]
+    },
+    {
+      "tema": "Métodos estadísticos aplicados a la confiabilidad",
+      "subtemas": [
+        "Distribuciones de probabilidad utilizadas en confiabilidad: exponencial, normal, Weibull",
+        "Estimación de parámetros estadísticos y análisis de datos de fallos",
+        "Introducción a la prueba de hipótesis y análisis de tendencia en confiabilidad"
+      ]
+    },
+    {
+      "tema": "Análisis de Modos y Efectos de Fallo (FMEA) y Análisis de Árbol de Fallos (FTA)",
+      "subtemas": [
+        "Metodología FMECA: identificación y priorización de fallos",
+        "Análisis de criticidad y cálculo del RPN (Risk Priority Number)",
+        "Construcción y aplicación del Análisis de Árbol de Fallos (FTA)",
+        "Factores que afectan la confiabilidad y vida útil de los componentes"
+      ]
+    },
+    {
+      "tema": "Análisis Weibull y estimación de vida útil de componentes",
+      "subtemas": [
+        "Principios del análisis Weibull y su aplicación en confiabilidad",
+        "Estimación de parámetros $\\beta$ y $\\eta$ para predecir vida útil",
+        "Análisis de datos de fallos en el contexto industrial"
+      ]
+    },
+    {
+      "tema": "Modelos de confiabilidad para sistemas en serie, paralelo y redundancia",
+      "subtemas": [
+        "Modelos de confiabilidad en sistemas simples y complejos",
+        "Cálculo de confiabilidad en configuraciones en serie y en paralelo",
+        "Estrategias de redundancia para mejorar la disponibilidad de sistemas"
+      ]
+    },
+    {
+      "tema": "Estrategias de mantenimiento: correctivo, preventivo, predictivo y basado en condición",
+      "subtemas": [
+        "Diferencias y aplicaciones de mantenimiento correctivo, preventivo y predictivo",
+        "Criterios de selección de estrategias de mantenimiento",
+        "Análisis de costos y beneficios de cada enfoque"
+      ]
+    },
+    {
+      "tema": "Optimización de planes de mantenimiento y análisis costo-beneficio",
+      "subtemas": [
+        "Estrategias para optimizar programas de mantenimiento",
+        "Métodos de análisis costo-beneficio en confiabilidad y disponibilidad"
+      ]
+    },
+    {
+      "tema": "Planificación de contingencias y resiliencia en sistemas electromecánicos",
+      "subtemas": [
+        "Estrategias de continuidad operativa y gestión de crisis",
+        "Diseño de planes de contingencia y recuperación ante fallos"
+      ]
+    },
+    {
+      "tema": "Métodos de análisis de seguridad y normativas internacionales",
+      "subtemas": [
+        "Principales normativas en seguridad industrial y confiabilidad",
+        "Métodos de análisis de seguridad: HAZOP, LOPA, Bow-Tie",
+        "Implementación de planes de seguridad en la industria"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Aplicarán herramientas estadísticas para evaluar la confiabilidad de un sistema."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Aplicarán herramientas como el FMEA para priorizar fallos y proponer acciones preventivas."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Diseñarán estrategias de mantenimiento alineadas con la optimización de disponibilidad y costos."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Modelarán el impacto de fallos en la disponibilidad de un sistema en serie y en paralelo."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "ebeling2019introduction",
+        "birolini2017reliability",
+        "smith2019fiabilidad",
+        "moubray2004mantenimiento"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "SMO0",
+        "CPS0",
+        "JMJ0",
+        "JAC0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "PI0502"
+      ],
+      "despues": [
+        "EE0701",
+        "EE0706",
+        "EE4808",
+        "EE5006"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE0602",
+      "nombre": ""
+    }
+  ]
+}

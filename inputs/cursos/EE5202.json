@@ -1,0 +1,209 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE5202",
+  "nombre": "Sistemas contra incendios",
+  "creditos": 3,
+  "ubicaciones": [
+    {
+      "plan": "INS",
+      "area": "INS",
+      "semestre": 12,
+      "fila": 2,
+      "modalidad": "opcion_electiva",
+      "horasTeoria": 4,
+      "horasPractica": 0,
+      "requisitos": [
+        "EE4906"
+      ],
+      "correquisitos": [],
+      "saberes": []
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 0,
+      "electivo": 1,
+      "asistencia": 0,
+      "suficiencia": 1,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Desarrollar sistemas de protección contra incendios en edificaciones, con un enfoque en la eficiencia energética, de acuerdo con la normativa vigente"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Analizar los fundamentos de los sistemas contra incendios y su marco normativo"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Diseñar sistemas de protección contra incendios con base en la normativa NFPA y regulaciones nacionales"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Aplicar métodos de inspección, prueba y mantenimiento en sistemas de protección contra incendios"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Desarrollar proyectos de diseño de sistemas contra incendios integrando normativa, eficiencia y seguridad"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Introducción a los sistemas contra incendios",
+      "subtemas": [
+        "Generalidades y clasificación de sistemas (activos, pasivos, detección, supresión)",
+        "Normativa general y marco regulatorio (NFPA, códigos locales)"
+      ]
+    },
+    {
+      "tema": "Fundamentos del fuego y su comportamiento",
+      "subtemas": [
+        "Teoría del fuego y triángulo del fuego",
+        "Métodos de extinción y tipos de agentes"
+      ]
+    },
+    {
+      "tema": "Sistemas de detección y alarma contra incendios",
+      "subtemas": [
+        "Tipos de detectores (humo, calor, llama)",
+        "Diseño e instalación según NFPA 72"
+      ]
+    },
+    {
+      "tema": "Sistemas de bombeo para protección contra incendios",
+      "subtemas": [
+        "Tipos de bombas y sus aplicaciones",
+        "Diseño, selección y pruebas (NFPA 20)",
+        "Tanques de almacenamiento de agua",
+        "Tipos de almacenamiento y diseño",
+        "Normativa NFPA 22"
+      ]
+    },
+    {
+      "tema": "Redes de tuberías y distribución de agua",
+      "subtemas": [
+        "Tipos de tuberías y accesorios",
+        "Cálculo hidráulico y diseño"
+      ]
+    },
+    {
+      "tema": "Sistemas de tuberías verticales y mangueras",
+      "subtemas": [
+        "Sistemas montantes y gabinetes",
+        "Diseño y mantenimiento"
+      ]
+    },
+    {
+      "tema": "Hidrantes y protección exterior",
+      "subtemas": [
+        "Tipos de hidrantes",
+        "Inspección, pruebas y mantenimiento"
+      ]
+    },
+    {
+      "tema": "Sistemas de rociadores automáticos",
+      "subtemas": [
+        "Tipos, diseño y cálculo (NFPA 13)",
+        "Aplicaciones y limitaciones"
+      ]
+    },
+    {
+      "tema": "Sistemas de pulverización de agua",
+      "subtemas": [
+        "Tipos de boquillas y aplicaciones",
+        "Normativa NFPA 15"
+      ]
+    },
+    {
+      "tema": "Sistemas de espumas contra incendios",
+      "subtemas": [
+        "Tipos de espuma y agentes",
+        "Diseño, instalación y pruebas"
+      ]
+    },
+    {
+      "tema": "Inspección, pruebas y mantenimiento",
+      "subtemas": [
+        "Normativa NFPA 25",
+        "Planes de mantenimiento y documentación"
+      ]
+    },
+    {
+      "tema": "Integración con sistemas electromecánicos",
+      "subtemas": [
+        "Automatización, control y monitoreo",
+        "Interacción con sistemas HVAC, eléctricos y de seguridad"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán clases magistrales con material audiovisual y discusión en grupo sobre conceptos de sistemas contra incendios."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Analizarán los requisitos de los sistemas contra incendios."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Evaluarán distintas configuraciones y su impacto en la seguridad y eficiencia."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Implementarán soluciones conforme a normativa nacional e internacional."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "nfpa2012manual_proteccion",
+        "nfpa2006inspeccion_seguridad",
+        "nfpa2013nfpa20",
+        "nfpa2011nfpa25",
+        "nfpa2018nfpa101"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "JAC0",
+        "AGZ0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE4906",
+        "EE4806"
+      ],
+      "despues": []
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE5202",
+      "nombre": ""
+    }
+  ]
+}

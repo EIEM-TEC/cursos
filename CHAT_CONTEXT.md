@@ -1,14 +1,14 @@
 # Cursos: decisiones recuperadas y criterios de diseño
 
 Fecha: 2026-12-06. Leer primero [AGENTS.md](AGENTS.md) y [CONTEXT.md](CONTEXT.md).
-Esta nota conserva intención de diseño; los CSV actuales son la fuente para
+Esta nota conserva intención de diseño; los JSON actuales son la fuente para
 modificaciones. Los borradores históricos no deben importarse automáticamente.
 
 ## Decisiones operativas
 
 - Conservar `inputs`, `scripts`, `outputs`; bibliografías en
-  `inputs/bibliografias`, figuras en `inputs/figuras`, rasgos y ejes bajo
-  `inputs/saberes` (antes `rasgos_ejes`).
+  `inputs/bibliografias`, figuras en `inputs/figuras`, rasgos y saberes compartidos en
+  `inputs/catalogos.json` (migrados desde `inputs/saberes`).
 - `propio=1` identifica cursos con programa generado localmente; `propio=0`
   conserva cursos de servicio en la malla. No eliminar cursos de servicio de la
   malla por carecer de programa local.
@@ -28,7 +28,8 @@ modificaciones. Los borradores históricos no deben importarse automáticamente.
 - Un objetivo general y normalmente tres o cuatro específicos; un verbo rector
   en infinitivo por objetivo. Poner primero la acción y contenido principales.
   El taller EE9001 tuvo una excepción explícita de cinco específicos.
-- Contenidos en solo dos niveles: `&` para unidad, `&&` para subtema. Respetar
+- Para nuevos contenidos, usar unidades y subtemas en JSON (antes `&` y `&&`).
+  La migración preserva los niveles adicionales ya existentes. Respetar
   mayúsculas normales y nombres propios; no añadir semanas salvo solicitud.
 - Metodología como actividades de estudiantes en tercera persona plural y
   futuro: «Recibirán», «Analizarán», «Realizarán», «Seleccionarán». Habitualmente
@@ -70,3 +71,11 @@ Fuentes: «Cursos!» (`019fbb6f-0cb2-7da2-8df5-a711901859ce`), «Cursos»
 (`019fbec6-51f0-7ee1-b378-af8bd774f024`) y los chats de diseño de los cursos
 enumerados arriba. Las decisiones útiles están recogidas en esta nota; no se
 conservan transcripciones. [Contexto de coordinación](../CHAT_CONTEXT.md).
+
+## Identidad actual por código EE
+
+Por instrucción posterior del usuario, los identificadores de área/posición que
+aparecen en esta nota son históricos: los archivos actuales usan el código EE.
+Cada curso tiene una sola definición y una lista de ubicaciones. Los aliases
+antiguos se resuelven en el catálogo. Las referencias no EE son básicas y fijas;
+la malla se importa como producto ligero, sin mantener programas externos.

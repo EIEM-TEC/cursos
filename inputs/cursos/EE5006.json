@@ -1,0 +1,268 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE5006",
+  "nombre": "Gestión del ciclo de vida de instalaciones electromecánicas",
+  "creditos": 3,
+  "ubicaciones": [
+    {
+      "plan": "INS",
+      "area": "INS",
+      "semestre": 10,
+      "fila": 6,
+      "modalidad": "obligatorio",
+      "horasTeoria": 2,
+      "horasPractica": 2,
+      "requisitos": [
+        "EE4906"
+      ],
+      "correquisitos": [],
+      "saberes": [
+        {
+          "codSaber": [
+            "GCV"
+          ]
+        }
+      ]
+    },
+    {
+      "plan": "AER",
+      "area": "AER",
+      "semestre": 13,
+      "fila": 1,
+      "modalidad": "opcion_electiva",
+      "horasTeoria": 4,
+      "horasPractica": 0,
+      "requisitos": [],
+      "correquisitos": [
+        "EE4806"
+      ],
+      "saberes": []
+    },
+    {
+      "plan": "SCF",
+      "area": "SCF",
+      "semestre": 14,
+      "fila": 1,
+      "modalidad": "opcion_electiva",
+      "horasTeoria": 4,
+      "horasPractica": 0,
+      "requisitos": [],
+      "correquisitos": [
+        "EE4806"
+      ],
+      "saberes": []
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 0,
+      "electivo": 0,
+      "asistencia": 0,
+      "suficiencia": 1,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Gestionar de manera integral el ciclo de vida de instalaciones electromecánicas mediante la aplicación de principios de análisis de costo del ciclo de vida (LCCA), mantenimiento basado en condición, diagnóstico y pronóstico de fallos, estándares internacionales como los propuestos por INCOSE, modelos de mantenimiento, auditorías técnicas, análisis causa raíz y gestión del riesgo, para la optimización de la confiabilidad, disponibilidad y eficiencia operativa de los activos enfocado al impacto al negocio"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Analizar el costo del ciclo de vida útil de las instalaciones electromecánicas mediante el uso de herramientas financieras y técnicas homologadas para la toma de decisiones informadas sobre adquisición, operación, mantenimiento y retiro de activos"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Desarrollar las interrelaciones entre las distintas fases del ciclo de vida de un sistema electromecánico y su impacto en el desempeño global de la instalación a través de la aplicación de los principios del enfoque sistémico propuesto por INCOSE"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Evaluar los diferentes modelos de gestión de la ingeniería electromecánica, así como los procedimientos de auditoría técnica, para la determinación de su eficacia en la optimización de la disponibilidad, mantenibilidad y confiabilidad de activos"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Implementar metodologías estructuradas de análisis causa raíz y gestión del riesgo para la identificación de fallos recurrentes, establecimiento de acciones correctivas y prevención de incidentes que afecten la seguridad o la eficiencia operativa de los activos"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Introducción y fundamentos",
+      "subtemas": [
+        "Concepto de ciclo de vida de instalaciones electromecánicas",
+        "Etapas del ciclo de vida de un activo",
+        "Importancia de la gestión del ciclo de vida en ingeniería"
+      ]
+    },
+    {
+      "tema": "Auditorías de mantenimiento",
+      "subtemas": [
+        "Tipos de auditoría de mantenimiento",
+        "Planificación, ejecución y seguimiento",
+        "Herramientas de diagnóstico y mejora continua"
+      ]
+    },
+    {
+      "tema": "Modelos de gestión de mantenimiento",
+      "subtemas": [
+        "Estructura de un modelo de gestión de mantenimiento",
+        "Norma ISO 55000 sobre gestión de activos y su integración con el ciclo de vida del activo",
+        "Indicadores clave de desempeño (KPIs)",
+        "Cuadro de mando integral"
+      ]
+    },
+    {
+      "tema": "Análisis del costo del ciclo de vida",
+      "subtemas": [
+        "Introducción al LCCA (Life Cycle Cost Analysis)",
+        "Componentes del costo del ciclo de vida",
+        "Metodologías de cálculo (método del valor presente neto, tasa interna de retorno, retorno de inversión, Woodward)",
+        "Norma IEC 60300-3-3: guía de aplicación del cálculo del costo del ciclo de vida útil"
+      ]
+    },
+    {
+      "tema": "Enfoque INCOSE y pensamiento sistémico",
+      "subtemas": [
+        "Introducción a INCOSE y su relevancia en sistemas complejos",
+        "Principios del enfoque de sistemas aplicados al ciclo de vida",
+        "Relación entre ingeniería de sistemas y gestión de activos"
+      ]
+    },
+    {
+      "tema": "Transformación digital y mantenimiento",
+      "subtemas": [
+        "Transformación digital y su impacto en el mantenimiento",
+        "Internet de las Cosas (IoT) y mantenimiento inteligente",
+        "Big Data y analítica aplicada a la gestión de activos"
+      ]
+    },
+    {
+      "tema": "Toma de decisiones basada en datos",
+      "subtemas": [
+        "Métodos de análisis de datos en mantenimiento",
+        "Indicadores clave de desempeño (KPIs) en mantenimiento",
+        "Uso de inteligencia artificial y machine learning en pronóstico de fallos"
+      ]
+    },
+    {
+      "tema": "Metodologías de diagnóstico de fallos en equipos industriales",
+      "subtemas": [
+        "Identificación de modos de falla y efectos (FMEA)",
+        "Métodos cualitativos y cuantitativos para el diagnóstico",
+        "Herramientas de monitoreo y detección temprana de fallos"
+      ]
+    },
+    {
+      "tema": "Modelos de pronóstico y estimación de vida útil de equipos",
+      "subtemas": [
+        "Algoritmos de pronóstico de fallos",
+        "Enfoques estadísticos y modelos de predicción",
+        "Aplicación de redes neuronales y machine learning"
+      ]
+    },
+    {
+      "tema": "Optimización del mantenimiento a partir del análisis de datos",
+      "subtemas": [
+        "Uso de software de simulación y modelado predictivo",
+        "Optimización de planes de mantenimiento basados en datos",
+        "Estudios de caso y aplicación en la industria"
+      ]
+    },
+    {
+      "tema": "Análisis causa raíz (RCA)",
+      "subtemas": [
+        "Fundamentos del análisis causa raíz según la norma UNE-EN 62740",
+        "Herramientas empleadas para el desarrollo de un RCA",
+        "Aplicación en fallos recurrentes en instalaciones electromecánicas"
+      ]
+    },
+    {
+      "tema": "Gestión del riesgo",
+      "subtemas": [
+        "Identificación, evaluación y mitigación del riesgo",
+        "Desarrollo de matrices de riesgo",
+        "Integración con la gestión del mantenimiento y del ciclo de vida"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán clases magistrales con material audiovisual y discusión en grupo sobre conceptos de gestión del ciclo de vida de instalaciones electromecánicas"
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Analizarán un caso real o simulado de una instalación electromecánica, aplicando técnicas de LCCA para evaluar la viabilidad de distintas alternativas de inversión, operación o mantenimiento."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Construirán un mapa detallado de las fases del ciclo de vida de un sistema, incorporando principios de ingeniería de sistemas según INCOSE."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Asumirán roles (auditores, responsables técnicos, etc.) y realizarán una auditoría simulada basada en un checklist técnico, análisis de KPIs y prácticas organizacionales."
+    },
+    {
+      "consecutivo": 5,
+      "metodologia": "Diseñarán modelos de gestión de mantenimiento para su aplicación en la industria."
+    },
+    {
+      "consecutivo": 6,
+      "metodologia": "Emplearán herramientas digitales o software de modelado para simular la implementación de mantenimiento basado en condición."
+    },
+    {
+      "consecutivo": 7,
+      "metodologia": "Evaluarán el impacto al negocio de la aplicación del mantenimiento basado en condición a través del uso de herramientas de simulación y modelado predictivo."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "Woodward1997",
+        "incose2023",
+        "Smith2004",
+        "IEC6030033",
+        "ISO55000",
+        "UNEEN62740"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "SMO0",
+        "CPS0",
+        "JAC0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE0602",
+        "EE4808"
+      ],
+      "despues": []
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE5006",
+      "nombre": ""
+    }
+  ]
+}

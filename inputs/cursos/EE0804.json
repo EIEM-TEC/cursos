@@ -1,0 +1,205 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE0804",
+  "nombre": "Control por eventos discretos",
+  "creditos": 3,
+  "ubicaciones": [
+    {
+      "plan": "TRC",
+      "area": "AUT",
+      "semestre": 8,
+      "fila": 4,
+      "modalidad": "obligatorio",
+      "horasTeoria": 4,
+      "horasPractica": 0,
+      "requisitos": [
+        "EE0704",
+        "EE0705"
+      ],
+      "correquisitos": [],
+      "saberes": [
+        {
+          "codSaber": [
+            "SCA"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 0,
+      "electivo": 0,
+      "asistencia": 0,
+      "suficiencia": 1,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Desarrollar sistemas de control por eventos discretos utilizando microcontroladores y controladores lógicos programables (PLC)"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Modelar sistemas controlados por eventos discretos usando redes de Petri, haciendo énfasis en redes de colas y máquinas de estado"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Diseñar sistemas controlados por eventos discretos con base en máquinas de estado, Sequential Function Chart (SFC), Stateflow, redes de Petri"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Implementar GRAFCET/SFC para la automatización de sistemas controlados por eventos discretos"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Introducción a los sistemas de eventos discretos",
+      "subtemas": [
+        "Conceptos básicos de sistemas de eventos discretos",
+        "Comparación con sistemas continuos",
+        "Aplicaciones y ejemplos prácticos"
+      ]
+    },
+    {
+      "tema": "Modelado con máquinas de estados",
+      "subtemas": [
+        "Definición y tipos de máquinas de estados",
+        "Diagramas de estados y transiciones"
+      ]
+    },
+    {
+      "tema": "Redes de colas",
+      "subtemas": [
+        "Introducción a las redes de colas",
+        "Modelado y análisis de sistemas de colas",
+        "Aplicaciones en sistemas de control y automatización"
+      ]
+    },
+    {
+      "tema": "Máquinas de estado",
+      "subtemas": [
+        "Introducción a máquinas de estado",
+        "Integración de máquinas de estado utilizando Stateflow de Simulink",
+        "Generación de código"
+      ]
+    },
+    {
+      "tema": "Redes de Petri",
+      "subtemas": [
+        "Introducción a las redes de Petri",
+        "Propiedades dinámicas y estáticas de las redes de Petri",
+        "Ecuación característica y matriz de transición",
+        "Modelado y análisis de sistemas con redes de Petri"
+      ]
+    },
+    {
+      "tema": "Especificación de controladores según norma IEC 60848",
+      "subtemas": [
+        "Levantamiento de requerimientos",
+        "Estructuras de control",
+        "Especificación de entradas y salidas",
+        "Jerarquías"
+      ]
+    },
+    {
+      "tema": "Lenguajes estandarizados de programación según IEC 61131-3",
+      "subtemas": [
+        "Texto estructurado",
+        "Nemotécnico",
+        "Diagramas de escalera",
+        "Bloque de funciones",
+        "Sequential function chart (GRAFCET)",
+        "Implementación de los lenguajes en PLCs"
+      ]
+    },
+    {
+      "tema": "Implementación de lenguajes de programación",
+      "subtemas": [
+        "Implementación de controladores en PLCs",
+        "Implementación de controladores en microcontroladores"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán clases magistrales con material audiovisual y discusión en grupo sobre conceptos de control por eventos discretos."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Analizarán y definirán los requisitos requerimientos del sistema."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Diseñarán distintas propuestas de diseño de sistemas de control y, a través de una evaluación, seleccionarán la mejor."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Demostrarán el funcionamiento de su sistema de control."
+    },
+    {
+      "consecutivo": 5,
+      "metodologia": "Asumirán roles dentro del proyecto con el fin de emular el trabajo en equipo en entornos reales."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "cassandras2021discretos",
+        "nof2023discretos",
+        "john2010discretos",
+        "IEC61131-3",
+        "IEC60848",
+        "banks2010discretos",
+        "pidd2004computer",
+        "law2014simulation",
+        "kulkarni2010modeling",
+        "david1992petri"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "LGG0",
+        "LMS0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE0705",
+        "EE0704",
+        "EE0604"
+      ],
+      "despues": [
+        "EE5203",
+        "EE0902"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE0804",
+      "nombre": ""
+    }
+  ]
+}

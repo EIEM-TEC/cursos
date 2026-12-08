@@ -1,5 +1,8 @@
 """Genera la malla completa y cuatro PDF individuales, además de sus datos derivados."""
 
+from curriculum import read_table
+from import_malla import import_malla
+
 import pandas as pd
 from pathlib import Path
 from pypdf import PdfReader, PdfWriter
@@ -17,9 +20,10 @@ ROOT = Path(__file__).resolve().parent.parent
 INPUTS = ROOT / "inputs"
 MALLA_OUTPUTS = ROOT / "outputs" / "mallas"
 MALLA_OUTPUTS.mkdir(parents=True, exist_ok=True)
+import_malla(ROOT)
 
-cursos = pd.read_csv(INPUTS / "cursos" / "cursos_malla.csv",
-    dtype = {'id':str,'codigo':str,'nombre':str,'area':str,'semestre':int,'fila':int,'horasTeoria':int,'horasPractica':int,'creditos':int})
+cursos = read_table('cursos_malla', placements=True,
+    dtype = {'id':str,'codigo':str,'nombre':str,'area':str,'semestre':int,'fila':int,'creditos':int})
 cursos['sevesreq'] = cursos['creditos'] * 0.0
 cursos['sevreq'] = cursos['creditos'] * 0.0
 
@@ -206,7 +210,7 @@ def generar_malla():
 
 
 datos_malla = pd.DataFrame()
-cursos_malla = cursos[cursos["semestre"]<=10]
+cursos_malla = cursos[(cursos["semestre"]<=10) & (cursos["tipoActividad"] != "trabajo_final_graduacion")]
 datos_malla["cred_TRC"] = cursos_malla.groupby("area")["creditos"].sum(numeric_only=True)
 datos_malla.loc[["INS","AER","SCF"],"cred_TRC"] = 0
 datos_malla["pt_TRC"] = areas["porcTRC"].to_list()[:-2]

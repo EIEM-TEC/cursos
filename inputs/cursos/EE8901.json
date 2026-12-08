@@ -1,0 +1,175 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE8901",
+  "nombre": "Modelado numérico y simulación computacional",
+  "creditos": 3,
+  "ubicaciones": [
+    {
+      "plan": "SCF",
+      "area": "SCF",
+      "semestre": 9,
+      "fila": 1,
+      "modalidad": "obligatorio",
+      "horasTeoria": 2,
+      "horasPractica": 2,
+      "requisitos": [
+        "EE0707",
+        "EE8104"
+      ],
+      "correquisitos": [],
+      "saberes": [
+        {
+          "codSaber": [
+            "MNC"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 2,
+      "electivo": 0,
+      "asistencia": 1,
+      "suficiencia": 0,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Aplicar métodos numéricos avanzados para el modelado y simulación computacional de sistemas electromecánicos complejos"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Analizar ecuaciones diferenciales ordinarias y parciales aplicadas a sistemas electromecánicos"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Diseñar simulaciones numéricas considerando condiciones iniciales y de frontera apropiadas"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Evaluar resultados de simulaciones mediante estudios de caso específicos"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Validar modelos numéricos a través de comparaciones con soluciones analíticas o experimentales"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Introducción al modelado computacional",
+      "subtemas": [
+        "Rol del modelado en la ingeniería",
+        "Tipos de modelos: algebraicos, diferenciales, empíricos",
+        "Relación con el curso de Métodos Numéricos: repaso breve de discretización, errores, estabilidad"
+      ]
+    },
+    {
+      "tema": "Modelado con ecuaciones diferenciales ordinarias (ODEs)",
+      "subtemas": [
+        "Modelos dinámicos de primer y segundo orden",
+        "Sistemas acoplados de ODEs",
+        "Condiciones iniciales y resolución numérica en el dominio temporal",
+        "Estudio de la estabilidad de soluciones y sensibilidad a parámetros"
+      ]
+    },
+    {
+      "tema": "Introducción a ecuaciones en derivadas parciales (PDEs)",
+      "subtemas": [
+        "Clasificación de PDEs: elípticas, parabólicas, hiperbólicas",
+        "Aplicaciones típicas: transferencia de calor, vibraciones, difusiones",
+        "Condiciones de frontera: Dirichlet, Neumann, mixtas",
+        "Formulación del problema físico completo"
+      ]
+    },
+    {
+      "tema": "Simulación numérica por elementos y volúmenes discretos",
+      "subtemas": [
+        "Concepto de malla y discretización espacial",
+        "Análisis de convergencia y refinamiento",
+        "Simulación de fenómenos acoplados: térmico-mecánico, fluido-estructura",
+        "Interpretación de resultados y validación contra modelos teóricos o experimentales"
+      ]
+    },
+    {
+      "tema": "Casos de estudio",
+      "subtemas": [
+        "Microbombas y microfluidos: modelado de flujos en microcanales",
+        "Simulación del calentamiento en sistemas electrónicos embebidos",
+        "Dinámica de fluidos y transferencia de calor en sistemas de refrigeración",
+        "Modelado termomecánico de transformadores eléctricos"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán clases magistrales con material audiovisual y discusión en grupo sobre conceptos de modelado nmérico y simulación computacional"
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Desarrollarán prácticas en laboratorio implementando métodos numéricos específicos para resolver ODEs y PDEs aplicados a problemas reales."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Analizarán estudios de caso específicos que integran aspectos térmicos, mecánicos y eléctricos."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Compararán resultados numéricos con soluciones analíticas o datos experimentales para validar modelos desarrollados."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "chapra2014metodos",
+        "zienkiewicz2005finite",
+        "quarteroni2007numerical",
+        "pryor2012multiphysics"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "LCR0",
+        "FMG0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "ME2208",
+        "CM4108",
+        "EE0607"
+      ],
+      "despues": [
+        "EE9001"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE8901",
+      "nombre": ""
+    }
+  ]
+}

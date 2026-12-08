@@ -1,0 +1,206 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE6807",
+  "nombre": "Materiales en aeronáutica",
+  "creditos": 2,
+  "ubicaciones": [
+    {
+      "plan": "AER",
+      "area": "AER",
+      "semestre": 8,
+      "fila": 7,
+      "modalidad": "obligatorio",
+      "horasTeoria": 3,
+      "horasPractica": 0,
+      "requisitos": [],
+      "correquisitos": [
+        "EE0806"
+      ],
+      "saberes": [
+        {
+          "codSaber": [
+            "AME"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 0,
+      "electivo": 0,
+      "asistencia": 0,
+      "suficiencia": 1,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Analizar el comportamiento de materiales metálicos, compuestos y no metálicos utilizados en aeronaves, aplicando principios de la mecánica e integrando herramientas de modelado y simulación, con el fin de sustentar decisiones técnicas sobre su selección, uso y evaluación estructural"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Analizar las propiedades mecánicas, térmicas y químicas de los materiales aeronáuticos, interpretando su desempeño frente a cargas y condiciones reales de operación"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Simular el comportamiento estructural de materiales aplicados a componentes aeronáuticos, considerando esfuerzos, deformaciones, fatiga y ambientes exigentes"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Seleccionar materiales adecuados para distintos sistemas de aeronaves, justificando la decisión mediante criterios técnicos, normativos y de desempeño"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Diagnosticar posibles fallas o limitaciones en materiales utilizados en aeronáutica, proponiendo soluciones fundamentadas en análisis mecánico y modelado predictivo"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Introducción a los materiales aeronáuticos",
+      "subtemas": [
+        "Clasificación y propiedades mecánicas, térmicas y químicas",
+        "Comportamiento frente a esfuerzos: tracción, compresión, flexión y torsión",
+        "Factores de selección de materiales en aeronaves",
+        "Normas y certificaciones aplicables en la industria aeronáutica"
+      ]
+    },
+    {
+      "tema": "Materiales metálicos ferrosos y no ferrosos",
+      "subtemas": [
+        "Aceros: tipos, nomenclatura y tratamientos térmicos",
+        "Ensayos mecánicos: tracción, fatiga, dureza (Brinell, Vickers, Rockwell, Shore)",
+        "Aleaciones de aluminio, magnesio, titanio, cobre, níquel y superaleaciones",
+        "Ensayos de materiales no ferrosos y comparación de desempeño"
+      ]
+    },
+    {
+      "tema": "Materiales compuestos y no metálicos",
+      "subtemas": [
+        "Clasificación: plásticos, cerámicos, compuestos, sellantes y adhesivos",
+        "Propiedades mecánicas y térmicas de compuestos utilizados en aeronáutica",
+        "Técnicas de inspección: detección y tipos de defectos",
+        "Modelado de fallas en materiales compuestos",
+        "Estrategias de reparación y solución de problemas"
+      ]
+    },
+    {
+      "tema": "Corrosión en materiales aeronáuticos",
+      "subtemas": [
+        "Fundamentos electroquímicos y ambientales",
+        "Tipos de corrosión: galvánica, microbiológica, por presión, entre otras",
+        "Análisis de causas y prevención en estructuras aeronáuticas",
+        "Modelado del deterioro por corrosión en materiales críticos"
+      ]
+    },
+    {
+      "tema": "Dispositivos de fijación en estructuras aeronáuticas",
+      "subtemas": [
+        "Elementos roscados: tornillos, tuercas, espárragos y pasadores",
+        "Nomenclatura, tolerancias y normalización internacional",
+        "Roblones y dispositivos de bloqueo: tipos y aplicación",
+        "Ensayos de esfuerzo y simulación de uniones mecánicas"
+      ]
+    },
+    {
+      "tema": "Transmisiones mecánicas en aeronaves",
+      "subtemas": [
+        "Tipos de engranajes y relaciones de transmisión",
+        "Transmisión por correas, poleas, cadenas y ruedas dentadas",
+        "Análisis de carga en sistemas de transmisión",
+        "Simulación del funcionamiento en sistemas de ala rotativa y fija"
+      ]
+    },
+    {
+      "tema": "Sistemas de mando mecánico",
+      "subtemas": [
+        "Cables de mando, poleas, tensores y conexiones mecánicas",
+        "Sistemas flexibles: cable tipo Bowden",
+        "Análisis de esfuerzo y deformación en componentes de mando"
+      ]
+    },
+    {
+      "tema": "Materiales en sistemas eléctricos de aeronaves",
+      "subtemas": [
+        "Cables, conectores y terminales: tipos y aplicaciones",
+        "Comportamiento térmico y mecánico de cables especializados",
+        "Modelado de fallas eléctricas por degradación de materiales"
+      ]
+    },
+    {
+      "tema": "Otros elementos mecánicos en aeronáutica",
+      "subtemas": [
+        "Resortes: tipos, materiales, vida útil y aplicaciones",
+        "Cojinetes y rodamientos: clasificación, selección y análisis de desgaste"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán clases magistrales con material audiovisual y discusión en grupo sobre conceptos de materiales en aeronáutica."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Resolverán ejercicios aplicados sobre el comportamiento de materiales en componentes aeronáuticos, utilizando principios de la mecánica y datos técnicos para analizar propiedades como resistencia, fatiga o deformación."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Desarrollarán proyectos en los que modelarán situaciones estructurales o funcionales relacionadas con materiales aeronáuticos, integrando herramientas de simulación para predecir su respuesta ante condiciones de carga y ambiente."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Analizarán estudios de caso sobre fallas o decisiones de selección de materiales en aeronaves reales, aplicando criterios normativos y fundamentos técnicos para sustentar propuestas de mejora o diagnóstico."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "liu2016aerospace",
+        "lu2019materials",
+        "diaz2011materiales"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "NUS0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "ME2208",
+        "EE0806"
+      ],
+      "despues": [
+        "EE6906",
+        "EE7203"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE6807",
+      "nombre": ""
+    }
+  ]
+}

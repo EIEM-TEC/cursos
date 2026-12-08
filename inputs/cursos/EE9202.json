@@ -1,0 +1,194 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE9202",
+  "nombre": "Análisis predictivo de series temporales",
+  "creditos": 3,
+  "ubicaciones": [
+    {
+      "plan": "SCF",
+      "area": "SCF",
+      "semestre": 12,
+      "fila": 2,
+      "modalidad": "opcion_electiva",
+      "horasTeoria": 2,
+      "horasPractica": 2,
+      "requisitos": [
+        "EE8903"
+      ],
+      "correquisitos": [],
+      "saberes": []
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 2,
+      "electivo": 1,
+      "asistencia": 1,
+      "suficiencia": 0,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Implementar modelos predictivos para la detección de fallos basados el análisis de series temporales"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Comprender los fundamentos de las series temporales y su aplicación en la predicción de fallos"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Desarrollar modelos predictivos utilizando técnicas de suavizado, regresión, ARIMA, redes neuronales y sistemas de inferencia difusa"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Implementar y optimizar modelos en entornos MATLAB y Python"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Integrar modelos predictivos en sistemas IoT para la monitorización y detección de fallos en tiempo real"
+    },
+    {
+      "consecutivo": 5,
+      "objetivo": "Evaluar el rendimiento de los modelos predictivos y realizar ajustes para mejorar su precisión"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Conceptos básicos de series temporales",
+      "subtemas": [
+        "Características básicas",
+        "Clasificación de series temporales",
+        "Análisis de series temporales",
+        "Deficiencias en datos de series temporales"
+      ]
+    },
+    {
+      "tema": "Herramientas básicas de predicción",
+      "subtemas": [
+        "Herramientas gráficas Herramientas numéricas",
+        "Medida de los errores de predicción",
+        "Intervalos de predicción",
+        "Transformaciones y ajustes"
+      ]
+    },
+    {
+      "tema": "Descomposición de series temporales",
+      "subtemas": [
+        "Principios de descomposición",
+        "Medias móviles",
+        "Suavizado por regresión local",
+        "Descomposición clásica",
+        "Método Census",
+        "Descomposición STL",
+        "Utilidad en predicción"
+      ]
+    },
+    {
+      "tema": "Métodos de suavizado",
+      "subtemas": [
+        "Métodos de promediado",
+        "Suavizado exponencial",
+        "Comparación de modelos"
+      ]
+    },
+    {
+      "tema": "Metodología ARIMA",
+      "subtemas": [
+        "Correlaciones en series temporales",
+        "Examinando la estacionareidad",
+        "Modelos AR y ARMA",
+        "Identificación y estimación de parámetros del modelo",
+        "Re-identificación",
+        "Análisis de residuos",
+        "Predicción con modelos ARIMA"
+      ]
+    },
+    {
+      "tema": "Modelos basados en redes neuronales artificiales",
+      "subtemas": [
+        "La neurona artificial",
+        "Entrenamiento de redes neuronales",
+        "Tipos de redes neuronales usadas en modelos de predicción",
+        "Mapas auto-organizados",
+        "Modelos híbridos Software neurosolutions"
+      ]
+    },
+    {
+      "tema": "Integración en sistemas ciberfísicos",
+      "subtemas": [
+        "Conceptos básicos de sistemas ciberfísicos",
+        "Implementación de modelos predictivos en sistemas ciberfísicos",
+        "Evaluación y mejora de modelos",
+        "Técnicas de evaluación de rendimiento",
+        "Ajustes y mejoras para precisión"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán clases magistrales con material audiovisual y discusión en grupo sobre análisis predictivo de series termporales"
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Implementarán técnicas predictivas avanzadas como ARIMA, redes neuronales y lógica difusa mediante herramientas computacionales."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Desarrollarán prácticas de laboratorio para integrar modelos predictivos en sistemas IoT orientados a la detección de fallos."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Analizarán resultados obtenidos mediante indicadores de desempeño para evaluar y ajustar la precisión de los modelos desarrollados."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "palit2005computational",
+        "kirchgassner2007introduction",
+        "hyndman2018forecasting",
+        "box2015time"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "GGR0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE8903",
+        "EE8907"
+      ],
+      "despues": []
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE9202",
+      "nombre": ""
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE6906",
+  "nombre": "Análisis mecánico de estructuras de la aeronave",
+  "creditos": 3,
+  "ubicaciones": [
+    {
+      "plan": "AER",
+      "area": "AER",
+      "semestre": 9,
+      "fila": 6,
+      "modalidad": "obligatorio",
+      "horasTeoria": 4,
+      "horasPractica": 0,
+      "requisitos": [
+        "EE0806",
+        "EE6807"
+      ],
+      "correquisitos": [
+        "EE6903"
+      ],
+      "saberes": [
+        {
+          "codSaber": [
+            "AME"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 0,
+      "electivo": 0,
+      "asistencia": 0,
+      "suficiencia": 1,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Analizar estructuras de la aeronave mediante la aplicación de principios de elasticidad y mecánica estructural, empleando métodos analíticos y computacionales para evaluar el comportamiento de componentes bajo cargas típicas en aviones"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Comprender los principios básicos de elasticidad y mecánica estructural aplicados a aeronaves"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Aplicar métodos de análisis estructural, incluyendo el análisis de vigas, placas y estructuras de fuselaje"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Evaluar la respuesta de materiales y componentes estructurales bajo cargas típicas en aviones"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Utilizar herramientas computacionales para el modelado y predicción del comportamiento estructural de la aeronave"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Introducción a la teoría de elasticidad",
+      "subtemas": [
+        "Teoría básica de elasticidad",
+        "Problemas de elasticidad en 2D",
+        "Torsión de secciones sólidas",
+        "Flexión de platos delgados"
+      ]
+    },
+    {
+      "tema": "Inestabilidad Estructural",
+      "subtemas": [
+        "Pandeo elástico (Euler) e inelástico de columnas",
+        "Pandeo elástico (Euler) e inelástico de platos delgados",
+        "Inestabilidad local y de paneles rígidos",
+        "Esfuerzos de falla de platos delgados y paneles rígidos"
+      ]
+    },
+    {
+      "tema": "Introducción al análisis matricial",
+      "subtemas": [
+        "Análisis estructural clásico, matricial y de elemento finito",
+        "Clasificación de las estructuras de marco",
+        "Métodos analíticos",
+        "Relaciones fundamentales del análisis estructural",
+        "Análisis lineal vs. análisis no lineal"
+      ]
+    },
+    {
+      "tema": "Cargas típicas de aeronaves",
+      "subtemas": [
+        "Cargas en vuelo",
+        "Cargas en tierra"
+      ]
+    },
+    {
+      "tema": "Estructuras de aeronaves",
+      "subtemas": [
+        "Principios de construcción de estructuras forradas",
+        "Flexión, cortante y torsión de vigas de pared delgada",
+        "Análisis de componentes de la aeronave"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán clases magistrales con material audiovisual y discusión en grupo sobre conceptos de análisis mecánico de estructuras de la aeronave."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Analizarán situaciones reales o hipotéticas de estructuras de la aeronave bajo cargas típicas de la aviación, para extraer aprendizajes aplicables a contextos similares."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Evaluarán diferentes diseños mecánicos bajo un mismo escenario de carga para evaluar, de forma comparativa, la mejor opción de diseño."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Trabajarán en proyectos de modelado y simulación computacional para comprender el comportamiento de estructuras específicas de la aeronave, esto con el fin de desarrollar habilidades técnicas, de investigación, trabajo en equipo y resolución de problemas."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "megson2022aircraft",
+        "peery1982aircraft",
+        "mcguire2014matrix",
+        "hibbeler2011structural"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "VJH0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE6807",
+        "EE0504"
+      ],
+      "despues": [
+        "EE1501"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE6906",
+      "nombre": ""
+    }
+  ]
+}

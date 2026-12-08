@@ -1,0 +1,192 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE7002",
+  "nombre": "Sistemas de propulsión",
+  "creditos": 3,
+  "ubicaciones": [
+    {
+      "plan": "AER",
+      "area": "AER",
+      "semestre": 10,
+      "fila": 2,
+      "modalidad": "obligatorio",
+      "horasTeoria": 3,
+      "horasPractica": 1,
+      "requisitos": [
+        "EE6902"
+      ],
+      "correquisitos": [],
+      "saberes": [
+        {
+          "codSaber": [
+            "ACP"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 2,
+      "electivo": 0,
+      "asistencia": 1,
+      "suficiencia": 0,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Comprender los principios fundamentales de sistemas de propulsión de aeronaves"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Comprender la química de la combustión y la mecanica de los fluidos implicados en el funcionamiento de una turbina de reacción para sistemas de propulsión aeronáutica"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Explicar los principios aerodinámicos y termodinámicos que rigen la propulsión de aeronaves"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Describir los principios de funcionamiento, componentes y tipos de sistemas de propulsión aeronáutica, con énfasis en turbinas de reacción"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Analizar las especificaciones técnicas, subsistemas y su integración con otros sistemas de la aeronave"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Introducción de los sistemas de propulsión",
+      "subtemas": [
+        "El principio de la propulsión a chorro",
+        "Impulso de fluidos y fuerza de reacción",
+        "Cohetes",
+        "Hélices",
+        "Motores turbojet, turbofan y ramjet"
+      ]
+    },
+    {
+      "tema": "Mecánica y termodinámica del flujo de fluidos",
+      "subtemas": [
+        "Ecuaciones fundamentales",
+        "Termodinámica de gases",
+        "Termodinámica de combustión en equilibrio, reacciones químicas"
+      ]
+    },
+    {
+      "tema": "Etapas de compresión de aire",
+      "subtemas": [
+        "Principio de la compresión en turbinas",
+        "Relación compresión-propulsión",
+        "Etapas de ingreso y compresión de aire"
+      ]
+    },
+    {
+      "tema": "Enfriamiento de la turbina",
+      "subtemas": [
+        "Sistemas de enfriamiento convencionales",
+        "Casos específicos",
+        "Fallas en sistema de enfriamiento y caza fallas"
+      ]
+    },
+    {
+      "tema": "Combustión en turbinas",
+      "subtemas": [
+        "Principio de combustión",
+        "Sistema de combustión en aeronaves",
+        "Ejemplos de combustión en motores básicos"
+      ]
+    },
+    {
+      "tema": "Sistema de control de combustible de las turbinas",
+      "subtemas": [
+        "Bomba de combustible",
+        "Generalidades y partes básicas"
+      ]
+    },
+    {
+      "tema": "Montaje y conexiones del motor con el avión",
+      "subtemas": [
+        "Soportes e ingeniería de fijación de la turbina",
+        "Conexiones eléctricas",
+        "Drenajes"
+      ]
+    },
+    {
+      "tema": "Lectura de hojas de especificaciones técnicas",
+      "subtemas": [
+        "General Electric",
+        "SNECMA",
+        "Boeing",
+        "Embraer"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán instrucción sobre los fundamentos que rigen la propulsión en aeronaves y los componentes mecánicos relacionados."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Analizarán diferentes principios aerodinámicos y termodinámicos con el fin de comprender su aplicabilidad en la propulsión de aeronaves."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Evaluarán diferentes sistemas de propulsión con el fin de determinar configuraciones óptimas según necesidades o requerimientos planteados."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Trabajarán en proyectos de investigación de sistemas de propulsión para desarrollar habilidades técnicas, de investigación, trabajo en equipo y resolución de problemas."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "hill1991mechanics",
+        "bathie1987fundamentos",
+        "cohen1983teoria"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "JMJ0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE0607",
+        "EE0707",
+        "EE6906"
+      ],
+      "despues": []
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE7002",
+      "nombre": ""
+    }
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE6901",
+  "nombre": "Aviónica",
+  "creditos": 3,
+  "ubicaciones": [
+    {
+      "plan": "AER",
+      "area": "AER",
+      "semestre": 9,
+      "fila": 1,
+      "modalidad": "obligatorio",
+      "horasTeoria": 3,
+      "horasPractica": 1,
+      "requisitos": [
+        "EE6801"
+      ],
+      "correquisitos": [],
+      "saberes": [
+        {
+          "codSaber": [
+            "ADC"
+          ]
+        }
+      ]
+    },
+    {
+      "plan": "INS",
+      "area": "INS",
+      "semestre": 13,
+      "fila": 1,
+      "modalidad": "opcion_electiva",
+      "horasTeoria": 3,
+      "horasPractica": 1,
+      "requisitos": [],
+      "correquisitos": [
+        "EE6801"
+      ],
+      "saberes": []
+    },
+    {
+      "plan": "SCF",
+      "area": "SCF",
+      "semestre": 13,
+      "fila": 1,
+      "modalidad": "opcion_electiva",
+      "horasTeoria": 3,
+      "horasPractica": 1,
+      "requisitos": [],
+      "correquisitos": [
+        "EE6801"
+      ],
+      "saberes": []
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 2,
+      "electivo": 0,
+      "asistencia": 1,
+      "suficiencia": 0,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Analizar los sistemas aviónicos, con énfasis en la arquitectura electrónica, los sistemas de navegación, comunicación, control automático de vuelo, y el cumplimiento de normativas internacionales aplicables"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Comprender los principios y componentes de los sistemas aviónicos, clasificados en navegación, control, visualización y telecomunicaciones"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Identificar la ubicación física de los sistemas aviónicos en diferentes zonas de la aeronave"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Estudiar los sistemas de navegación y control de vuelo para la comprensión de su funcionamiento detallado, fallas típicas y normativa asociada"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Evaluar sistemas de gestión y control de vuelo con sus rutinas de mantenimiento"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Introducción a la Aviónica",
+      "subtemas": [
+        "Historia y evolución de la aviónica",
+        "Conceptos básicos de electricidad y electrónica"
+      ]
+    },
+    {
+      "tema": "Sistemas de Generación y Distribución de Energía",
+      "subtemas": [
+        "Generadores y alternadores",
+        "Barras colectoras, disyuntores y fusibles",
+        "Sistema de baterías"
+      ]
+    },
+    {
+      "tema": "Sistemas de iluminación",
+      "subtemas": [
+        "Iluminación de aeronaves (navegación, aterrizaje, cabina, emergencia)"
+      ]
+    },
+    {
+      "tema": "Sistemas  de comunicación",
+      "subtemas": [
+        "Sistemas de comunicación aire-tierra e interna"
+      ]
+    },
+    {
+      "tema": "Sistemas de Navegación por Satélite",
+      "subtemas": [
+        "GPS, GLONASS y Galileo",
+        "Integración con el Sistema de Gestión de Vuelo (FMS)"
+      ]
+    },
+    {
+      "tema": "Sistemas de referencia inercial y navegación inercial",
+      "subtemas": [
+        "Sistema de referencia inercial (IRS)",
+        "Sistema de navegación inercial (INS)"
+      ]
+    },
+    {
+      "tema": "Sistemas de navegación basados en radio",
+      "subtemas": [
+        "VOR (VHF Omnidirectional Range)",
+        "DME (Distance Measuring Equipment)",
+        "NDB (Non-Directional Beacon)"
+      ]
+    },
+    {
+      "tema": "Sistema de Gestión de Vuelo (FMS)",
+      "subtemas": [
+        "Funciones y componentes del FMS",
+        "Planificación y gestión de rutas"
+      ]
+    },
+    {
+      "tema": "Sistemas de Control de Vuelo Primarios",
+      "subtemas": [
+        "Alerones (Roll)",
+        "Elevador o estabilizador (Pitch)",
+        "Timón (Yaw)"
+      ]
+    },
+    {
+      "tema": "Sistemas de Control de Vuelo Secundarios",
+      "subtemas": [
+        "Flaps y spoilers",
+        "Dispositivos de borde de ataque",
+        "Sistemas de ajuste (trim)"
+      ]
+    },
+    {
+      "tema": "Sistemas automáticos de estabilización de vuelo",
+      "subtemas": [
+        "Piloto automático (Autopilot)",
+        "Sistema de control de estabilidad (SAS)",
+        "Sistema de control de vuelo por cable (Fly-by-Wire)"
+      ]
+    },
+    {
+      "tema": "Sistemas de Monitoreo y Diagnóstico",
+      "subtemas": [
+        "Monitoreo de motores y sistemas críticos",
+        "Técnicas de diagnóstico y mantenimiento"
+      ]
+    },
+    {
+      "tema": "Normativas y Regulaciones Internacionales",
+      "subtemas": [
+        "RTCA DO-160G y EUROCAE ED-14G",
+        "Regulaciones de la FAA y EASA"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán clases magistrales con material audiovisual y discusión en grupo sobre conceptos de aviónica."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Identificarán la ubicación física de los sistemas aviónicos en distintas zonas de la aeronave utilizando esquemas, diagramas y modelos tridimensionales."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Estudiarán el funcionamiento de los sistemas de navegación y control automático de vuelo, incluyendo fallas comunes y normativas internacionales asociadas."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Evaluarán sistemas de gestión y control de vuelo considerando sus funciones operativas y procedimientos de mantenimiento."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "collinson2011introduction",
+        "spitzer2017digital",
+        "moir2013civil",
+        "pratt2000flight",
+        "mcdonough2011avionics",
+        "hellemans2008avionics"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "NVP0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE6801"
+      ],
+      "despues": [
+        "EE7001"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE6901",
+      "nombre": ""
+    }
+  ]
+}

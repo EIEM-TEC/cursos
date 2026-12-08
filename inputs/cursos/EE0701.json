@@ -1,0 +1,212 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE0701",
+  "nombre": "Administración de proyectos",
+  "creditos": 2,
+  "ubicaciones": [
+    {
+      "plan": "TRC",
+      "area": "FPH",
+      "semestre": 7,
+      "fila": 1,
+      "modalidad": "obligatorio",
+      "horasTeoria": 3,
+      "horasPractica": 0,
+      "requisitos": [
+        "AE4208",
+        "EE0602"
+      ],
+      "correquisitos": [],
+      "saberes": [
+        {
+          "codSaber": [
+            "ADP"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 0,
+      "electivo": 0,
+      "asistencia": 0,
+      "suficiencia": 1,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Evaluar proyectos de ingeniería utilizando herramientas de planeamiento y gestión para la toma de decisiones alineadas con la estrategia de la organización, garantizando el cumplimiento de objetivos técnicos, financieros y de tiempo"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Definir las herramientas técnico-administrativas, legales y ambientales, para el análisis del entorno (contexto nacional e internacional) en la determinación de oportunidades innovadoras de desarrollo, alineadas con los objetivos y metas estratégicas de la organización"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Aplicar las herramientas de planificación, estimación, implementación, evaluación y seguimiento de proyectos para la adecuada gestión de un proyecto"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Emplear herramientas de optimización de recursos financieros, humanos, materiales y tiempo durante la ejecución de proyectos, estableciendo sus indicadores de gestión"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Explorar las nuevas tendencias y desarrollos en el tema de la gestión de proyectos y su aplicación dependiendo del tipo de proyecto"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "El estudio de proyectos",
+      "subtemas": [
+        "Introducción histórica de la administración de proyectos",
+        "Definición y características de un proyecto",
+        "Generación de ideas de proyecto",
+        "Tipología de los proyectos (público-privado-académico)",
+        "Toma de decisiones asociadas a un proyecto",
+        "Establecimiento de antecedentes – problema – justificación – objetivos - metodología"
+      ]
+    },
+    {
+      "tema": "Oportunidades de negocio e investigación",
+      "subtemas": [
+        "El proceso de identificación de oportunidades de negocio e investigación",
+        "Análisis del contexto local y del contexto internacional",
+        "Modelo de negocio",
+        "Estrategias de implementación"
+      ]
+    },
+    {
+      "tema": "Presupuestos electromecánicos",
+      "subtemas": [
+        "Construcción de presupuestos electromecánicos",
+        "Elaboración de herramientas para desarrollar presupuestos",
+        "Casos de estudio de presupuestos"
+      ]
+    },
+    {
+      "tema": "Alcances del estudio de proyectos",
+      "subtemas": [
+        "Perfil, prefactibilidad, factibilidad",
+        "Estudios de viabilidad de un proyecto",
+        "Técnicas de proyección del mercado: métodos cualitativos y modelos causales"
+      ]
+    },
+    {
+      "tema": "Evaluación financiera de proyectos",
+      "subtemas": [
+        "Estimación de costos asociados a un proyecto",
+        "Estimación de capital de trabajo",
+        "Construcción de flujos de caja",
+        "Estimación de horizontes de evaluación",
+        "Estimación de tasas de descuento para proyectos",
+        "Determinación de puntos de equilibrio",
+        "Criterios financieros de evaluación de proyectos"
+      ]
+    },
+    {
+      "tema": "Fundamentos de la gestión de proyectos",
+      "subtemas": [
+        "Ciclo de vida de un proyecto",
+        "Integración de proyectos con el plan estratégico"
+      ]
+    },
+    {
+      "tema": "Estimación de costos y tiempos del proyecto",
+      "subtemas": [
+        "Lineamientos por seguir en la estimación de costos, tiempos y recursos",
+        "Estimación ascendente/descendente y métodos para cálculo de costos y tiempos del proyecto"
+      ]
+    },
+    {
+      "tema": "Construcción de redes de proyectos",
+      "subtemas": [
+        "Desarrollo de la red para el proyecto",
+        "Construcción de una red de proyecto",
+        "Proceso de cálculo de la red de proyecto"
+      ]
+    },
+    {
+      "tema": "Nuevas tendencias en formulación y administración de proyectos",
+      "subtemas": [
+        "Metodologías tradicionales versus metodologías ágiles",
+        "Gestión remota de proyectos",
+        "Programas computacionales para la gestión de proyectos"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán clases magistrales donde se demostrará, mediante ejemplos, videos y software especializado, la aplicación de herramientas de administración de proyectos."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Analizarán y definirán los requerimientos de los proyectos para su correcta formulación."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Evaluarán la viabilidad técnica y financiera de los proyectos."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Asumirán roles dentro del proyecto con el fin de emular el trabajo en entornos reales."
+    },
+    {
+      "consecutivo": 5,
+      "metodologia": "Compararán las características de las diferentes metodologías para la administración ágil de proyectos."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 3
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "sapag2014proyectos",
+        "hernandez2020metodologia",
+        "gray2018proyectos",
+        "project2021proyectos"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "SMO0",
+        "CPS0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE0602"
+      ],
+      "despues": [
+        "EE4808",
+        "EE1101"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE0701",
+      "nombre": ""
+    }
+  ]
+}

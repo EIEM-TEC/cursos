@@ -1,0 +1,286 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE0108",
+  "nombre": "Introducción a la ingeniería electromecánica",
+  "creditos": 1,
+  "ubicaciones": [
+    {
+      "plan": "TRC",
+      "area": "FPH",
+      "semestre": 1,
+      "fila": 8,
+      "modalidad": "obligatorio",
+      "horasTeoria": 2,
+      "horasPractica": 0,
+      "requisitos": [],
+      "correquisitos": [],
+      "saberes": [
+        {
+          "codSaber": [
+            "ECS",
+            "HIP"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 0,
+      "electivo": 0,
+      "asistencia": 0,
+      "suficiencia": 1,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Comprender de manera integral la ingeniería electromecánica, incluyendo sus principios básicos, aplicaciones y metodologías de resolución de problemas, para el desarrollo un pensamiento analítico y una perspectiva interdisciplinaria sobre el diseño, análisis, seguridad y mantenimiento de sistemas electromecánicos"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Contextualizar la ingeniería electromecánica dentro de las ciencias de la ingeniería y su impacto en la industria y la sociedad"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Introducir conceptos fundamentales de mecánica, electricidad, termodinámica y control, resaltando sus interacciones en sistemas electromecánicos, enfatizando la importancia de la eficiencia energética y la sostenibilidad"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Familiarizar a los estudiantes con herramientas y metodologías de análisis y diseño utilizadas en la resolución de problemas técnicos, fomentando el pensamiento crítico e interdisciplinario"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Explorar aplicaciones prácticas en sectores clave como energía, manufactura, robótica y transporte, considerando aspectos de la normativa nacional y la responsabilidad profesional"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Introducción a la ingeniería electromecánica",
+      "subtemas": [
+        "¿Qué es la ingeniería electromecánica?",
+        "Historia y evolución de la ingeniería electromecánica",
+        "Importancia en la industria y la sociedad",
+        "Relación con otras disciplinas (mecánica, eléctrica, electrónica, aeronáutica, sistemas ciber físicos)"
+      ]
+    },
+    {
+      "tema": "El rol de la persona ingeniera electromecánica",
+      "subtemas": [
+        "Perfil profesional y competencias clave",
+        "Ética y responsabilidad en la ingeniería",
+        "Impacto social, ambiental y económico de la profesión",
+        "Experiencias de personas ingenieras en el mundo"
+      ]
+    },
+    {
+      "tema": "Fundamentos de mecánica clásica",
+      "subtemas": [
+        "Leyes de Newton y análisis de fuerzas",
+        "Cinemática y dinámica de cuerpos rígidos",
+        "Visualización Lagrangiana y Hamiltoniana de movimiento",
+        "Energía mecánica y eficiencia",
+        "Aplicaciones en sistemas electromecánicos"
+      ]
+    },
+    {
+      "tema": "Termodinámica y conversión de energía",
+      "subtemas": [
+        "Principios de la termodinámica",
+        "Ciclos termodinámicos",
+        "Aplicaciones en motores térmicos y sistemas de refrigeración"
+      ]
+    },
+    {
+      "tema": "Mecánica de fluidos y transferencia de calor",
+      "subtemas": [
+        "Principios de mecánica de fluidos: ecuación de continuidad y Bernoulli",
+        "Aplicaciones de las ecuaciones de Navier Stokes",
+        "Fundamentos de transferencia de calor: conducción, convección y radiación",
+        "Aplicaciones en sistemas térmicos y de refrigeración"
+      ]
+    },
+    {
+      "tema": "Principios de ingeniería eléctrica",
+      "subtemas": [
+        "Circuitos eléctricos básicos y leyes de Kirchhoff",
+        "Magnetismo y sus aplicaciones en transformadores y motores eléctricos",
+        "Generación, transmisión y distribución de energía"
+      ]
+    },
+    {
+      "tema": "Fundamentos de ingeniería electrónica y de  control",
+      "subtemas": [
+        "Conceptos básicos de circuitos electrónicos",
+        "Sensores y actuadores en sistemas electromecánicos",
+        "Introducción al control automático y sistemas embebidos"
+      ]
+    },
+    {
+      "tema": "Programación aplicada a la electromecánica para diseño y simulación",
+      "subtemas": [
+        "Introducción al modelado y simulación",
+        "Lenguajes comunes",
+        "Control de sistemas electromecánicos con programación",
+        "Simulación de sistemas simples",
+        "Aplicaciones en la industria"
+      ]
+    },
+    {
+      "tema": "Sistemas ciberfísicos y transformación digital",
+      "subtemas": [
+        "Definición y aplicaciones de sistemas ciber físicos",
+        "Internet de las cosas (IoT) en la ingeniería electromecánica",
+        "Gemelos digitales y manufactura inteligente"
+      ]
+    },
+    {
+      "tema": "Ingeniería Aeronáutica",
+      "subtemas": [
+        "Sistemas electromecánicos en aeronaves",
+        "Principios básicos de aerodinámica y propulsión",
+        "Electrificación y automatización en la aviación"
+      ]
+    },
+    {
+      "tema": "Energías renovables, eficiencia energética y sostenibilidad",
+      "subtemas": [
+        "Fuentes de energía tradicionales: hidráulica, geotérmica, térmica",
+        "Fuentes de energía no tradicionales: eólica, solar y oceánica",
+        "Almacenamiento de energía y baterías",
+        "Vehículos eléctricos",
+        "Diseño para la eficiencia energética en sistemas electromecánicos",
+        "Impacto ambiental y normativas de sustentabilidad"
+      ]
+    },
+    {
+      "tema": "Gestión y administración en ingeniería",
+      "subtemas": [
+        "Fundamentos de gestión de proyectos",
+        "Costos y presupuestos en ingeniería electromecánica",
+        "Estrategias clásicas y emergentes de mantenimiento industrial"
+      ]
+    },
+    {
+      "tema": "Desarrollo profesional y oportunidades laborales",
+      "subtemas": [
+        "Normativa nacional y responsabilidad profesional",
+        "Certificaciones y especializaciones clave",
+        "Sectores industriales y áreas de aplicación",
+        "Habilidades y competencias para el mercado laboral"
+      ]
+    },
+    {
+      "tema": "Seguridad en ingeniería electromecánica",
+      "subtemas": [
+        "Normas de seguridad eléctrica, mecánica y térmica",
+        "Protocolos de protección en instalaciones electromecánicas",
+        "Prevención de riesgos en la industria"
+      ]
+    },
+    {
+      "tema": "Tendencias y futuro de la ingeniería electromecánica",
+      "subtemas": [
+        "Transformación digital y manufactura inteligente",
+        "Inteligencia artificial aplicada a sistemas electromecánicos",
+        "Avances en materiales inteligentes y manufactura aditiva",
+        "Perspectivas futuras de la ingeniería electromecánica"
+      ]
+    },
+    {
+      "tema": "La investigación en el campo de la ingeniería electromecánica",
+      "subtemas": [
+        "Las líneas actuales de investigación",
+        "Metodologías científicas aplicadas a la ingeniería",
+        "Vínculos entre academia, industria y sociedad",
+        "Ética, sostenibilidad y responsabilidad en la investigación"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán clases magistrales con material audiovisual y discusión en grupo sobre temas introductorios de la ingeniería electromecánica."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Realizarán juegos, analogías y experimentos controlados con modelos sencillos, para hacer que los conceptos sean más tangibles y atractivos."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Analizarán la evolución y el impacto de la ingeniería electromecánica en la industria y la sociedad."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Conocerán los principios de mecánica, termodinámica, mecánica de fluidos y transferencia de calor en sistemas electromecánicos."
+    },
+    {
+      "consecutivo": 5,
+      "metodologia": "Conocerán las normativas y protocolos de seguridad en entornos industriales."
+    },
+    {
+      "consecutivo": 6,
+      "metodologia": "Conocerán sobre circuitos eléctricos, máquinas eléctricas, sistemas electrónicos de control y componentes electromecánicos en software especializado."
+    },
+    {
+      "consecutivo": 7,
+      "metodologia": "Explorarán aplicaciones en aeronáutica, transporte eléctrico, generación de energía, compararán tecnologías emergentes en automatización, sistemas ciberfísicos y transformación digital."
+    },
+    {
+      "consecutivo": 8,
+      "metodologia": "Entenderán conceptos sobre eficiencia energética y sostenibilidad, innovaciones tecnológicas y tendencias en el sector."
+    },
+    {
+      "consecutivo": 9,
+      "metodologia": "Realizarán giras donde se complementen los conceptos desarrollados del curso."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "lyshevski2008electromechanical",
+        "elliott2007electromechanical",
+        "wildi2007maquinas"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "AGZ0",
+        "JMJ0",
+        "LSM0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [],
+      "despues": [
+        "CS2303"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE0108",
+      "nombre": ""
+    }
+  ]
+}

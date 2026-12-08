@@ -1,0 +1,210 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE8807",
+  "nombre": "Aplicaciones de sistemas embebidos",
+  "creditos": 3,
+  "ubicaciones": [
+    {
+      "plan": "SCF",
+      "area": "SCF",
+      "semestre": 8,
+      "fila": 7,
+      "modalidad": "obligatorio",
+      "horasTeoria": 2,
+      "horasPractica": 2,
+      "requisitos": [
+        "EE0705"
+      ],
+      "correquisitos": [],
+      "saberes": [
+        {
+          "codSaber": [
+            "ASE"
+          ]
+        }
+      ]
+    },
+    {
+      "plan": "INS",
+      "area": "INS",
+      "semestre": 14,
+      "fila": 2,
+      "modalidad": "opcion_electiva",
+      "horasTeoria": 2,
+      "horasPractica": 2,
+      "requisitos": [
+        "EE0705"
+      ],
+      "correquisitos": [],
+      "saberes": []
+    },
+    {
+      "plan": "AER",
+      "area": "AER",
+      "semestre": 14,
+      "fila": 2,
+      "modalidad": "opcion_electiva",
+      "horasTeoria": 2,
+      "horasPractica": 2,
+      "requisitos": [
+        "EE0705"
+      ],
+      "correquisitos": [],
+      "saberes": []
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 2,
+      "electivo": 0,
+      "asistencia": 1,
+      "suficiencia": 0,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Desarrollar aplicaciones de sistemas embebidos basados en microcontroladores y arreglo de compuertas lógicas programable en campo (FPGA)"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Programar microcontroladores en lenguaje C++"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Implementar sistemas operativos en tiempo real (RTOS), en microcontroladores"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Aplicar FPGAs para el control y procesamiento de señales digitales"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Introducción a sistemas embebidos",
+      "subtemas": [
+        "Arquitectura de microcontroladores ARM Cortex-M",
+        "Arquitectura de FPGAs",
+        "Comparación entre sistemas embebidos y sistemas generales",
+        "Aplicaciones modernas de sistemas embebidos: IoT, automatización, y sistemas ciberfísicos"
+      ]
+    },
+    {
+      "tema": "Programación en C++ para Sistemas Embebidos",
+      "subtemas": [
+        "Introducción a C++ para sistemas embebidos",
+        "Uso de clases, herencia, y polimorfismo en sistemas con recursos limitados",
+        "Patrones de diseño para sistemas embebidos (Singleton, State, Observer)",
+        "Manejo de memoria dinámica y optimización de código"
+      ]
+    },
+    {
+      "tema": "Periféricos en ARM Cortex-M",
+      "subtemas": [
+        "Configuración y uso de DMA para transferencias de datos eficientes",
+        "Uso de RTC (Reloj en Tiempo Real) para aplicaciones de temporización",
+        "Implementación de Watchdog Timer para sistemas robustos",
+        "Configuración de periféricos como DAC, PWM, y comunicación serial (UART, SPI, I2C)",
+        "Configuración de protocolos de comunicación avanzados (CAN, Modbus, Ethernet)"
+      ]
+    },
+    {
+      "tema": "Comunicación inalámbrica y IoT",
+      "subtemas": [
+        "Integración de módulos Wi-Fi y Bluetooth en sistemas embebidos",
+        "Protocolos de comunicación IoT (MQTT, CoAP, HTTP)",
+        "Implementación de sistemas embebidos conectados a la nube"
+      ]
+    },
+    {
+      "tema": "Sistemas Operativos en Tiempo Real (RTOS)",
+      "subtemas": [
+        "Introducción a RTOS: FreeRTOS, Zephyr, y otros",
+        "Gestión de tareas, colas, y semáforos en RTOS",
+        "Implementación de sistemas multitarea en microcontroladores ARM"
+      ]
+    },
+    {
+      "tema": "Aplicaciones Embebidas Basadas en FPGA",
+      "subtemas": [
+        "Introducción a aplicaciones embebidas completamente basadas en FPGA",
+        "Diseño de sistemas de control en FPGA (control de motores paso a paso o servomotores)",
+        "Implementación de procesamiento de señales digitales (DSP) en FPGA (filtrado, transformadas, etc.)",
+        "Aplicaciones de FPGA en sistemas ciberfísicos"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán clases magistrales con material audiovisual y discusión en grupo sobre aplicaciones de sistemas embebidos"
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Programarán y configurarán los periféricos de microcontroladores basados en ARM"
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Utilizarán sistemas operativos en tiempo real (RTOS) para gestionar tareas y recursos en sistemas embebidos"
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Sintetizarán aplicaciones de sistemas embebidos sencillas basadas en FPGAs"
+    },
+    {
+      "consecutivo": 5,
+      "metodologia": "Desarrollarán un proyecto integrador que combine microcontroladores y FPGAs para resolver un problema real"
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "barr1999programming",
+        "Yiu2013",
+        "White2011",
+        "Valvano2011",
+        "Wolf2004"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "NVP0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE0705"
+      ],
+      "despues": [
+        "EE8903",
+        "EE8907"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE8807",
+      "nombre": ""
+    }
+  ]
+}

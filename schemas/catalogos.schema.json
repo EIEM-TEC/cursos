@@ -1,0 +1,269 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Catálogos curriculares compartidos",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "const": "../schemas/catalogos.schema.json"
+    },
+    "version": {
+      "const": 2
+    },
+    "orden_cursos": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^EE[0-9]{4}$"
+      },
+      "uniqueItems": true
+    },
+    "descri_metodo": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "tipo": {
+            "type": "integer",
+            "minimum": 0,
+            "enum": [
+              0,
+              1,
+              2
+            ]
+          },
+          "descripcion": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "tipo",
+          "descripcion"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "descri_evalua": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "evaluacion": {
+            "type": "string"
+          },
+          "descripcion": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "evaluacion",
+          "descripcion"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "tipos_evalua": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "tipo": {
+            "type": "integer",
+            "minimum": 0,
+            "enum": [
+              0,
+              1,
+              2
+            ]
+          },
+          "tipoEval": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "consecutivo": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "evaluacion": {
+            "type": "string"
+          },
+          "cantidad": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "porcentaje": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "required": [
+          "tipo",
+          "tipoEval",
+          "consecutivo",
+          "evaluacion",
+          "cantidad",
+          "porcentaje"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "saberes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "nombre": {
+            "type": "string"
+          },
+          "codArea": {
+            "type": "string"
+          },
+          "codSaber": {
+            "type": "string",
+            "minLength": 1
+          },
+          "porcTRC": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100
+          },
+          "porcINS": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100
+          },
+          "porcAER": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100
+          },
+          "porcSCF": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100
+          }
+        },
+        "required": [
+          "nombre",
+          "codArea",
+          "codSaber",
+          "porcTRC",
+          "porcINS",
+          "porcAER",
+          "porcSCF"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "rasgos": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "codSaber": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "codRasgo": {
+            "type": "string"
+          },
+          "rasgo": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "codSaber",
+          "codRasgo",
+          "rasgo"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "saberes_sin_curso": {
+      "description": "Relaciones originales sin curso en la malla; conservar hasta resolver su vigencia.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "codSaber"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "codSaber": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      }
+    },
+    "alias_anteriores": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^[A-Z]{2}[0-9]{4}$"
+      }
+    },
+    "planes": {
+      "type": "object",
+      "required": [
+        "TRC",
+        "INS",
+        "AER",
+        "SCF"
+      ],
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "fuentes_publicas": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "consultado": {
+            "type": "string",
+            "format": "date"
+          }
+        },
+        "required": [
+          "url",
+          "sha256",
+          "consultado"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "$schema",
+    "version",
+    "orden_cursos",
+    "descri_metodo",
+    "descri_evalua",
+    "tipos_evalua",
+    "saberes",
+    "rasgos",
+    "saberes_sin_curso",
+    "alias_anteriores",
+    "planes",
+    "fuentes_publicas"
+  ],
+  "additionalProperties": false
+}

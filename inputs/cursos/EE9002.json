@@ -1,0 +1,194 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE9002",
+  "nombre": "Diseño de interfaces humano-máquina",
+  "creditos": 3,
+  "ubicaciones": [
+    {
+      "plan": "SCF",
+      "area": "SCF",
+      "semestre": 10,
+      "fila": 2,
+      "modalidad": "obligatorio",
+      "horasTeoria": 2,
+      "horasPractica": 2,
+      "requisitos": [],
+      "correquisitos": [
+        "EE9001"
+      ],
+      "saberes": [
+        {
+          "codSaber": [
+            "AYD"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 2,
+      "electivo": 0,
+      "asistencia": 1,
+      "suficiencia": 0,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Diseñar interfases humano-máquina funcionales, usables y centradas en el usuario, que integren tecnologías de hardware y software para su aplicación en sistemas ciberfísicos"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Comprender los fundamentos de la interacción humano-máquina y su importancia en la ingeniería"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Aplicar principios de diseño centrado en el usuario para el desarrollo de interfases físicas y digitales"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Implementar prototipos funcionales de interfases utilizando tecnologías de entrada/salida y plataformas embebidas"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Evaluar la usabilidad y accesibilidad de interfases mediante técnicas de prueba e iteración"
+    },
+    {
+      "consecutivo": 5,
+      "objetivo": "Integrar interfases en sistemas ciberfísicos considerando restricciones técnicas y humanas"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Introducción a la interacción humano-computadora (HCI)",
+      "subtemas": [
+        "Historia y evolución del diseño de interfases",
+        "Principios de usabilidad: eficiencia, seguridad, satisfacción del usuario"
+      ]
+    },
+    {
+      "tema": "Diseño centrado en el usuario",
+      "subtemas": [
+        "Etapas del proceso de diseño iterativo",
+        "Participación del usuario y evaluación temprana",
+        "Identificación de necesidades y perfiles de usuario"
+      ]
+    },
+    {
+      "tema": "Modelos de interacción y diseño conceptual",
+      "subtemas": [
+        "Modelos mentales y estructuras de tareas",
+        "Diseño de flujos de interacción y navegación",
+        "Metáforas y consistencia en la interfaz"
+      ]
+    },
+    {
+      "tema": "Diseño de controles y dispositivos de entrada/salida",
+      "subtemas": [
+        "Tipos de entrada: táctil, teclado, voz, sensores",
+        "Principios de diseño de controles físicos y virtuales",
+        "Retroalimentación visual, auditiva y háptica"
+      ]
+    },
+    {
+      "tema": "Diseño de interfaces gráficas y móviles",
+      "subtemas": [
+        "Componentes de GUI: botones, menús, formularios",
+        "Diseño adaptativo y responsivo para distintos dispositivos",
+        "Buenas prácticas visuales y jerarquía de información"
+      ]
+    },
+    {
+      "tema": "Evaluación de usabilidad",
+      "subtemas": [
+        "Métodos heurísticos y pruebas con usuarios",
+        "Métricas de evaluación: eficiencia, errores, satisfacción",
+        "Análisis e iteración del diseño basado en retroalimentación"
+      ]
+    },
+    {
+      "tema": "Interacción en sistemas ciberfísicos",
+      "subtemas": [
+        "Integración de HMI con sistemas embebidos",
+        "Consideraciones de tiempo real, latencia y robustez",
+        "Comunicación con sensores, actuadores y redes locales"
+      ]
+    },
+    {
+      "tema": "Aspectos humanos, sociales y éticos",
+      "subtemas": [
+        "Accesibilidad para usuarios con diversidad funcional",
+        "Inclusividad, privacidad y ética en el diseño de interfases",
+        "Responsabilidad social del diseñador de sistemas interactivos"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán clases magistrales con material audiovisual y discusión en grupo sobre diseño de interfases humano-máquina."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Desarrollarán actividades prácticas en laboratorio orientadas al diseño, implementación y prueba de prototipos interactivos."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Guiarán procesos de diseño centrado en el usuario a través de ejercicios iterativos de prototipado y retroalimentación."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Fomentarán el trabajo colaborativo en el desarrollo de proyectos aplicados a contextos reales de sistemas ciberfísicos."
+    },
+    {
+      "consecutivo": 5,
+      "metodologia": "Promoverán el análisis crítico de casos y la discusión ética sobre accesibilidad, inclusión y responsabilidad social del diseño."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "shneiderman2010designing"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "LMS0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE0405",
+        "EE8104"
+      ],
+      "despues": []
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE9002",
+      "nombre": ""
+    }
+  ]
+}

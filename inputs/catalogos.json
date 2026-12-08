@@ -1,0 +1,1238 @@
+{
+  "$schema": "../schemas/catalogos.schema.json",
+  "saberes_sin_curso": [
+    {
+      "id": "CIB0105",
+      "codSaber": [
+        "QUI"
+      ]
+    },
+    {
+      "id": "SCF1003",
+      "codSaber": [
+        "LID",
+        "SYC",
+        "IPR"
+      ]
+    }
+  ],
+  "descri_metodo": [
+    {
+      "tipo": 0,
+      "descripcion": "En este curso, se utilizará el enfoque sistémico-complejo para la ejecución de las sesiones magistrales y se integrará la investigación práctica aplicada para las asignaciones extraclase. Esta última se implementará mediante técnicas como el estudio de casos, el aprendizaje basado en proyectos, el modelado y la simulación."
+    },
+    {
+      "tipo": 1,
+      "descripcion": "En este curso, se utilizará la investigación práctica aplicada mediante técnicas como el modelado, simulación, prototipado, experimentación controlada e ingeniería inversa."
+    },
+    {
+      "tipo": 2,
+      "descripcion": "En este curso, se utilizará el enfoque sistémico-complejo para la ejecución de las sesiones magistrales y se integrará la investigación práctica aplicada para las sesiones prácticas. Esta última se implementará mediante técnicas como el modelado, simulación, prototipado y la experimentación controlada."
+    }
+  ],
+  "descri_evalua": [
+    {
+      "evaluacion": "Tareas",
+      "descripcion": "evaluaciones que tienen el propósito de reforzar, aplicar o evaluar el aprendizaje de un tema específico. Pueden requerir investigación, resolución de problemas, desarrollo de habilidades prácticas o aplicación de conocimientos teóricos."
+    },
+    {
+      "evaluacion": "Pruebas parciales",
+      "descripcion": "evaluaciones formales que miden el nivel de comprensión y aplicación de los conceptos clave del curso. Generalmente cubren una parte significativa del contenido visto hasta la fecha y pueden incluir problemas teóricos y prácticos."
+    },
+    {
+      "evaluacion": "Pruebas cortas",
+      "descripcion": "evaluaciones breves y frecuentes que sirven para comprobar el dominio de temas específicos. Suelen ser de menor peso en la calificación final y permiten reforzar el aprendizaje continuo."
+    },
+    {
+      "evaluacion": "Proyecto(s) grupal(es)",
+      "descripcion": "actividad integradora donde los estudiantes aplican conocimientos teóricos y prácticos para resolver un problema real o simulado. Fomenta el desarrollo de habilidades analíticas, de investigación y trabajo en equipo."
+    },
+    {
+      "evaluacion": "Proyecto(s) individual(es)",
+      "descripcion": "actividad integradora en la que las persona estudiante aplica de manera autónoma sus conocimientos teóricos y prácticos para abordar y resolver un problema, ya sea real o simulado. Fomenta el desarrollo de habilidades analíticas y de investigación."
+    },
+    {
+      "evaluacion": "Reportes",
+      "descripcion": "documento técnico que presenta de forma ordenada y estructurada el desarrollo, resultados y análisis de un experimento o práctica de laboratorio."
+    },
+    {
+      "evaluacion": "Defensa",
+      "descripcion": "presentación en la que las personas estudiantes exponen y argumentan los pasos, resultados y conclusiones obtenidos durante el experimento o práctica de laboratorio."
+    },
+    {
+      "evaluacion": "Act. aprendizaje activo",
+      "descripcion": "actividad diseñada para que los estudiantes se involucren de manera directa y práctica en la construcción de su conocimiento, a través de la resolución de problemas, la discusión y la aplicación de conceptos teóricos en contextos reales o simulados."
+    },
+    {
+      "evaluacion": "Avances",
+      "descripcion": "entrega parcial o final del documento del proyecto"
+    }
+  ],
+  "tipos_evalua": [
+    {
+      "tipo": 0,
+      "tipoEval": 1,
+      "consecutivo": 1,
+      "evaluacion": "Pruebas parciales",
+      "cantidad": 2,
+      "porcentaje": 60
+    },
+    {
+      "tipo": 0,
+      "tipoEval": 1,
+      "consecutivo": 2,
+      "evaluacion": "Pruebas cortas",
+      "cantidad": 5,
+      "porcentaje": 25
+    },
+    {
+      "tipo": 0,
+      "tipoEval": 1,
+      "consecutivo": 3,
+      "evaluacion": "Act. aprendizaje activo",
+      "cantidad": 4,
+      "porcentaje": 15
+    },
+    {
+      "tipo": 0,
+      "tipoEval": 2,
+      "consecutivo": 1,
+      "evaluacion": "Pruebas parciales",
+      "cantidad": 2,
+      "porcentaje": 50
+    },
+    {
+      "tipo": 0,
+      "tipoEval": 2,
+      "consecutivo": 2,
+      "evaluacion": "Pruebas cortas",
+      "cantidad": 5,
+      "porcentaje": 25
+    },
+    {
+      "tipo": 0,
+      "tipoEval": 2,
+      "consecutivo": 3,
+      "evaluacion": "Act. aprendizaje activo",
+      "cantidad": 1,
+      "porcentaje": 25
+    },
+    {
+      "tipo": 0,
+      "tipoEval": 3,
+      "consecutivo": 1,
+      "evaluacion": "Pruebas cortas",
+      "cantidad": 4,
+      "porcentaje": 25
+    },
+    {
+      "tipo": 0,
+      "tipoEval": 3,
+      "consecutivo": 2,
+      "evaluacion": "Proyecto(s) grupal(es)",
+      "cantidad": 1,
+      "porcentaje": 60
+    },
+    {
+      "tipo": 0,
+      "tipoEval": 3,
+      "consecutivo": 3,
+      "evaluacion": "Act. aprendizaje activo",
+      "cantidad": 1,
+      "porcentaje": 15
+    },
+    {
+      "tipo": 1,
+      "tipoEval": 1,
+      "consecutivo": 1,
+      "evaluacion": "Reportes",
+      "cantidad": 12,
+      "porcentaje": 60
+    },
+    {
+      "tipo": 1,
+      "tipoEval": 1,
+      "consecutivo": 2,
+      "evaluacion": "Pruebas cortas",
+      "cantidad": 4,
+      "porcentaje": 40
+    },
+    {
+      "tipo": 1,
+      "tipoEval": 2,
+      "consecutivo": 1,
+      "evaluacion": "Reportes",
+      "cantidad": 6,
+      "porcentaje": 60
+    },
+    {
+      "tipo": 1,
+      "tipoEval": 2,
+      "consecutivo": 2,
+      "evaluacion": "Pruebas cortas",
+      "cantidad": 4,
+      "porcentaje": 40
+    },
+    {
+      "tipo": 1,
+      "tipoEval": 3,
+      "consecutivo": 1,
+      "evaluacion": "Avances",
+      "cantidad": 3,
+      "porcentaje": 100
+    },
+    {
+      "tipo": 2,
+      "tipoEval": 1,
+      "consecutivo": 1,
+      "evaluacion": "Pruebas parciales",
+      "cantidad": 2,
+      "porcentaje": 60
+    },
+    {
+      "tipo": 2,
+      "tipoEval": 1,
+      "consecutivo": 2,
+      "evaluacion": "Tareas",
+      "cantidad": 6,
+      "porcentaje": 15
+    },
+    {
+      "tipo": 2,
+      "tipoEval": 1,
+      "consecutivo": 3,
+      "evaluacion": "Act. aprendizaje activo",
+      "cantidad": 1,
+      "porcentaje": 25
+    },
+    {
+      "tipo": 2,
+      "tipoEval": 2,
+      "consecutivo": 1,
+      "evaluacion": "Pruebas parciales",
+      "cantidad": 2,
+      "porcentaje": 50
+    },
+    {
+      "tipo": 2,
+      "tipoEval": 2,
+      "consecutivo": 2,
+      "evaluacion": "Tareas",
+      "cantidad": 6,
+      "porcentaje": 25
+    },
+    {
+      "tipo": 2,
+      "tipoEval": 2,
+      "consecutivo": 3,
+      "evaluacion": "Act. aprendizaje activo",
+      "cantidad": 1,
+      "porcentaje": 25
+    },
+    {
+      "tipo": 2,
+      "tipoEval": 3,
+      "consecutivo": 1,
+      "evaluacion": "Pruebas cortas",
+      "cantidad": 4,
+      "porcentaje": 25
+    },
+    {
+      "tipo": 2,
+      "tipoEval": 3,
+      "consecutivo": 2,
+      "evaluacion": "Proyecto(s) grupal(es)",
+      "cantidad": 1,
+      "porcentaje": 60
+    },
+    {
+      "tipo": 2,
+      "tipoEval": 3,
+      "consecutivo": 3,
+      "evaluacion": "Act. aprendizaje activo",
+      "cantidad": 1,
+      "porcentaje": 15
+    },
+    {
+      "tipo": 2,
+      "tipoEval": 4,
+      "consecutivo": 1,
+      "evaluacion": "Proyecto(s) individual(es)",
+      "cantidad": 1,
+      "porcentaje": 60
+    },
+    {
+      "tipo": 2,
+      "tipoEval": 4,
+      "consecutivo": 1,
+      "evaluacion": "Act. aprendizaje activo",
+      "cantidad": 6,
+      "porcentaje": 40
+    }
+  ],
+  "saberes": [
+    {
+      "nombre": "Matemática",
+      "codArea": "CIB",
+      "codSaber": "MAT",
+      "porcTRC": 11.6,
+      "porcINS": 11.6,
+      "porcAER": 11.6,
+      "porcSCF": 11.6
+    },
+    {
+      "nombre": "Física",
+      "codArea": "CIB",
+      "codSaber": "FIS",
+      "porcTRC": 6.1,
+      "porcINS": 6.1,
+      "porcAER": 6.1,
+      "porcSCF": 6.1
+    },
+    {
+      "nombre": "Química",
+      "codArea": "CIB",
+      "codSaber": "QUI",
+      "porcTRC": 2.2,
+      "porcINS": 2.2,
+      "porcAER": 2.2,
+      "porcSCF": 2.2
+    },
+    {
+      "nombre": "Ética y ciencias sociales",
+      "codArea": "FPH",
+      "codSaber": "ECS",
+      "porcTRC": 3.6,
+      "porcINS": 3.6,
+      "porcAER": 3.6,
+      "porcSCF": 3.6
+    },
+    {
+      "nombre": "Habilidades interpersonales",
+      "codArea": "FPH",
+      "codSaber": "HIP",
+      "porcTRC": 0.8,
+      "porcINS": 0.8,
+      "porcAER": 0.8,
+      "porcSCF": 0.8
+    },
+    {
+      "nombre": "Emprendedurismo",
+      "codArea": "FPH",
+      "codSaber": "EMP",
+      "porcTRC": 2.2,
+      "porcINS": 2.2,
+      "porcAER": 2.2,
+      "porcSCF": 2.2
+    },
+    {
+      "nombre": "Administración de proyectos",
+      "codArea": "FPH",
+      "codSaber": "ADP",
+      "porcTRC": 1.1,
+      "porcINS": 1.1,
+      "porcAER": 1.1,
+      "porcSCF": 1.1
+    },
+    {
+      "nombre": "Comunicación oral y escrita",
+      "codArea": "CYD",
+      "codSaber": "COE",
+      "porcTRC": 1.7,
+      "porcINS": 1.7,
+      "porcAER": 1.7,
+      "porcSCF": 1.7
+    },
+    {
+      "nombre": "Inglés",
+      "codArea": "CYD",
+      "codSaber": "ING",
+      "porcTRC": 0.6,
+      "porcINS": 0.6,
+      "porcAER": 0.6,
+      "porcSCF": 0.6
+    },
+    {
+      "nombre": "Dibujo para ingeniería",
+      "codArea": "CYD",
+      "codSaber": "DPI",
+      "porcTRC": 3.3,
+      "porcINS": 3.3,
+      "porcAER": 3.3,
+      "porcSCF": 3.3
+    },
+    {
+      "nombre": "Circuitos eléctricos y electrónica",
+      "codArea": "IEE",
+      "codSaber": "CEE",
+      "porcTRC": 6.6,
+      "porcINS": 6.6,
+      "porcAER": 6.6,
+      "porcSCF": 6.6
+    },
+    {
+      "nombre": "Máquinas eléctricas",
+      "codArea": "IEE",
+      "codSaber": "MEE",
+      "porcTRC": 4.4,
+      "porcINS": 4.4,
+      "porcAER": 4.4,
+      "porcSCF": 4.4
+    },
+    {
+      "nombre": "Instrumentación y transductores",
+      "codArea": "IEE",
+      "codSaber": "IYT",
+      "porcTRC": 2.1,
+      "porcINS": 2.1,
+      "porcAER": 2.1,
+      "porcSCF": 2.1
+    },
+    {
+      "nombre": "Ciencia e ingeniería de los materiales",
+      "codArea": "IMM",
+      "codSaber": "CIM",
+      "porcTRC": 1.7,
+      "porcINS": 1.7,
+      "porcAER": 1.7,
+      "porcSCF": 1.7
+    },
+    {
+      "nombre": "Mecánica de sólidos y fluidos",
+      "codArea": "IMM",
+      "codSaber": "MSF",
+      "porcTRC": 7.2,
+      "porcINS": 7.2,
+      "porcAER": 7.2,
+      "porcSCF": 7.2
+    },
+    {
+      "nombre": "Termodinámica y transferencia de calor",
+      "codArea": "IMM",
+      "codSaber": "TTC",
+      "porcTRC": 5.5,
+      "porcINS": 5.5,
+      "porcAER": 5.5,
+      "porcSCF": 5.5
+    },
+    {
+      "nombre": "Elementos de máquinas",
+      "codArea": "IMM",
+      "codSaber": "EDM",
+      "porcTRC": 1.7,
+      "porcINS": 1.7,
+      "porcAER": 1.7,
+      "porcSCF": 1.7
+    },
+    {
+      "nombre": "Manufactura",
+      "codArea": "IMM",
+      "codSaber": "MAN",
+      "porcTRC": 2.2,
+      "porcINS": 2.2,
+      "porcAER": 2.2,
+      "porcSCF": 2.2
+    },
+    {
+      "nombre": "Programación",
+      "codArea": "AUT",
+      "codSaber": "PRO",
+      "porcTRC": 0.6,
+      "porcINS": 0.6,
+      "porcAER": 0.6,
+      "porcSCF": 0.6
+    },
+    {
+      "nombre": "Modelado y simulación",
+      "codArea": "AUT",
+      "codSaber": "MYS",
+      "porcTRC": 1.7,
+      "porcINS": 1.7,
+      "porcAER": 1.7,
+      "porcSCF": 1.7
+    },
+    {
+      "nombre": "Microcontroladores y arquitectura de computadores",
+      "codArea": "AUT",
+      "codSaber": "MAC",
+      "porcTRC": 1.7,
+      "porcINS": 1.7,
+      "porcAER": 1.7,
+      "porcSCF": 1.7
+    },
+    {
+      "nombre": "Sistemas de control y automatización",
+      "codArea": "AUT",
+      "codSaber": "SCA",
+      "porcTRC": 3.9,
+      "porcINS": 3.9,
+      "porcAER": 3.9,
+      "porcSCF": 3.9
+    },
+    {
+      "nombre": "Estadística y diseño de experimentos",
+      "codArea": "ADD",
+      "codSaber": "EYD",
+      "porcTRC": 1.0,
+      "porcINS": 1.0,
+      "porcAER": 1.0,
+      "porcSCF": 1.0
+    },
+    {
+      "nombre": "Confiabilidad,disponibilidad,mantenibilidad y seguridad",
+      "codArea": "ADD",
+      "codSaber": "CDM",
+      "porcTRC": 1.0,
+      "porcINS": 1.0,
+      "porcAER": 1.0,
+      "porcSCF": 1.0
+    },
+    {
+      "nombre": "Metrología",
+      "codArea": "ADD",
+      "codSaber": "MET",
+      "porcTRC": 0.5,
+      "porcINS": 0.5,
+      "porcAER": 0.5,
+      "porcSCF": 0.5
+    },
+    {
+      "nombre": "Instalaciones electromecánicas",
+      "codArea": "INS",
+      "codSaber": "IEM",
+      "porcTRC": 0.0,
+      "porcINS": 12.2,
+      "porcAER": 0.0,
+      "porcSCF": 0.0
+    },
+    {
+      "nombre": "Sistemas de generación y almacenamiento de energía",
+      "codArea": "INS",
+      "codSaber": "GAE",
+      "porcTRC": 0.0,
+      "porcINS": 1.9,
+      "porcAER": 0.0,
+      "porcSCF": 0.0
+    },
+    {
+      "nombre": "Sistemas de distribución y transmisión de energía eléctrica",
+      "codArea": "INS",
+      "codSaber": "DTE",
+      "porcTRC": 0.0,
+      "porcINS": 1.9,
+      "porcAER": 0.0,
+      "porcSCF": 0.0
+    },
+    {
+      "nombre": "Gestión del ciclo de vida y transformación digital",
+      "codArea": "INS",
+      "codSaber": "GCV",
+      "porcTRC": 0.0,
+      "porcINS": 2.6,
+      "porcAER": 0.0,
+      "porcSCF": 0.0
+    },
+    {
+      "nombre": "Gestión de la energía",
+      "codArea": "INS",
+      "codSaber": "GEE",
+      "porcTRC": 0.0,
+      "porcINS": 1.9,
+      "porcAER": 0.0,
+      "porcSCF": 0.0
+    },
+    {
+      "nombre": "Liderazgo e inclusión",
+      "codArea": "INS",
+      "codSaber": "LID",
+      "porcTRC": 0.0,
+      "porcINS": 1.3,
+      "porcAER": 0.0,
+      "porcSCF": 0.0
+    },
+    {
+      "nombre": "Sostenibilidad e impacto social de la ingeniería",
+      "codArea": "INS",
+      "codSaber": "SYC",
+      "porcTRC": 0.0,
+      "porcINS": 1.3,
+      "porcAER": 0.0,
+      "porcSCF": 0.0
+    },
+    {
+      "nombre": "Investigación y presentación de resultados",
+      "codArea": "INS",
+      "codSaber": "IPR",
+      "porcTRC": 0.0,
+      "porcINS": 1.9,
+      "porcAER": 0.0,
+      "porcSCF": 0.0
+    },
+    {
+      "nombre": "Aviónica, dinámica de vuelo y control de vuelo",
+      "codArea": "AER",
+      "codSaber": "ADC",
+      "porcTRC": 0.0,
+      "porcINS": 0.0,
+      "porcAER": 5.8,
+      "porcSCF": 0.0
+    },
+    {
+      "nombre": "Aerodinámica y sistemas de propulsión",
+      "codArea": "AER",
+      "codSaber": "ACP",
+      "porcTRC": 0.0,
+      "porcINS": 0.0,
+      "porcAER": 3.8,
+      "porcSCF": 0.0
+    },
+    {
+      "nombre": "Análisis mecánico de materiales, estructuras y mecanismos de la aeronave",
+      "codArea": "AER",
+      "codSaber": "AME",
+      "porcTRC": 0.0,
+      "porcINS": 0.0,
+      "porcAER": 5.1,
+      "porcSCF": 0.0
+    },
+    {
+      "nombre": "Gestión del ciclo de vida de la aeronave",
+      "codArea": "AER",
+      "codSaber": "GCA",
+      "porcTRC": 0.0,
+      "porcINS": 0.0,
+      "porcAER": 3.2,
+      "porcSCF": 0.0
+    },
+    {
+      "nombre": "Seguridad aeronáutica y aeronavegabilidad",
+      "codArea": "AER",
+      "codSaber": "SAA",
+      "porcTRC": 0.0,
+      "porcINS": 0.0,
+      "porcAER": 2.6,
+      "porcSCF": 0.0
+    },
+    {
+      "nombre": "Liderazgo e inclusión",
+      "codArea": "AER",
+      "codSaber": "LID",
+      "porcTRC": 0.0,
+      "porcINS": 0.0,
+      "porcAER": 1.3,
+      "porcSCF": 0.0
+    },
+    {
+      "nombre": "Sostenibilidad e impacto social de la ingeniería",
+      "codArea": "AER",
+      "codSaber": "SYC",
+      "porcTRC": 0.0,
+      "porcINS": 0.0,
+      "porcAER": 1.3,
+      "porcSCF": 0.0
+    },
+    {
+      "nombre": "Investigación y presentación de resultados",
+      "codArea": "AER",
+      "codSaber": "IPR",
+      "porcTRC": 0.0,
+      "porcINS": 0.0,
+      "porcAER": 1.9,
+      "porcSCF": 0.0
+    },
+    {
+      "nombre": "Aplicaciones de sistemas embebidos",
+      "codArea": "SCF",
+      "codSaber": "ASE",
+      "porcTRC": 0.0,
+      "porcINS": 0.0,
+      "porcAER": 0.0,
+      "porcSCF": 1.9
+    },
+    {
+      "nombre": "Automatización y digitalización",
+      "codArea": "SCF",
+      "codSaber": "AYD",
+      "porcTRC": 0.0,
+      "porcINS": 0.0,
+      "porcAER": 0.0,
+      "porcSCF": 3.8
+    },
+    {
+      "nombre": "Robótica",
+      "codArea": "SCF",
+      "codSaber": "RBT",
+      "porcTRC": 0.0,
+      "porcINS": 0.0,
+      "porcAER": 0.0,
+      "porcSCF": 3.8
+    },
+    {
+      "nombre": "Modelado numérico y simulación computacional",
+      "codArea": "SCF",
+      "codSaber": "MNC",
+      "porcTRC": 0.0,
+      "porcINS": 0.0,
+      "porcAER": 0.0,
+      "porcSCF": 1.9
+    },
+    {
+      "nombre": "Ingeniería de sistemas complejos",
+      "codArea": "SCF",
+      "codSaber": "ISC",
+      "porcTRC": 0.0,
+      "porcINS": 0.0,
+      "porcAER": 0.0,
+      "porcSCF": 4.5
+    },
+    {
+      "nombre": "Aplicaciones de Inteligencia Artificial",
+      "codArea": "SCF",
+      "codSaber": "AIA",
+      "porcTRC": 0.0,
+      "porcINS": 0.0,
+      "porcAER": 0.0,
+      "porcSCF": 3.8
+    },
+    {
+      "nombre": "Ciberseguridad",
+      "codArea": "SCF",
+      "codSaber": "CIS",
+      "porcTRC": 0.0,
+      "porcINS": 0.0,
+      "porcAER": 0.0,
+      "porcSCF": 0.8
+    },
+    {
+      "nombre": "Liderazgo e inclusión",
+      "codArea": "SCF",
+      "codSaber": "LID",
+      "porcTRC": 0.0,
+      "porcINS": 0.0,
+      "porcAER": 0.0,
+      "porcSCF": 1.3
+    },
+    {
+      "nombre": "Sostenibilidad e impacto social de la ingeniería",
+      "codArea": "SCF",
+      "codSaber": "SYC",
+      "porcTRC": 0.0,
+      "porcINS": 0.0,
+      "porcAER": 0.0,
+      "porcSCF": 1.3
+    },
+    {
+      "nombre": "Investigación y presentación de resultados",
+      "codArea": "SCF",
+      "codSaber": "IPR",
+      "porcTRC": 0.0,
+      "porcINS": 0.0,
+      "porcAER": 0.0,
+      "porcSCF": 1.9
+    }
+  ],
+  "rasgos": [
+    {
+      "codSaber": [
+        "MAT",
+        "FIS",
+        "QUI"
+      ],
+      "codRasgo": "CIB01",
+      "rasgo": "Conocer y aplicar los fundamentos de la matemática, la física, y la química necesarios para el análisis, diseño y desarrollo de sistemas electromecánicos"
+    },
+    {
+      "codSaber": [
+        "ECS",
+        "HIP"
+      ],
+      "codRasgo": "FPH01",
+      "rasgo": "Actuar con integridad y responsabilidad social en el ejercicio de la ingeniería, fomentando una comunicación efectiva y una actitud colaborativa en equipos de trabajo, y promoviendo una cultura de salud, seguridad y bienestar en el entorno laboral"
+    },
+    {
+      "codSaber": [
+        "EMP"
+      ],
+      "codRasgo": "FPH02",
+      "rasgo": "Identificar oportunidades de negocio en el ámbito de la ingeniería, desarrollando soluciones innovadoras y sostenibles que agreguen valor a la sociedad"
+    },
+    {
+      "codSaber": [
+        "ADP"
+      ],
+      "codRasgo": "FPH03",
+      "rasgo": "Administrar eficientemente proyectos, garantizando el cumplimiento de objetivos técnicos, financieros y de tiempo"
+    },
+    {
+      "codSaber": [
+        "COE",
+        "ING",
+        "DPI"
+      ],
+      "codRasgo": "CYD01",
+      "rasgo": "Estructurar sus ideas de manera clara y transmitirlas de forma oral, escrita o mediante dibujos de ingeniería, tanto en español como en inglés"
+    },
+    {
+      "codSaber": [
+        "CEE"
+      ],
+      "codRasgo": "IEE01",
+      "rasgo": "Conocer y aplicar los principios de los circuitos eléctricos y la electrónica, y analizar su funcionamiento en las diversas aplicaciónes en ingeniería electromecánica"
+    },
+    {
+      "codSaber": [
+        "MEE"
+      ],
+      "codRasgo": "IEE02",
+      "rasgo": "Evaluar el comportamiento de las máquinas eléctricas y sus accionamientos bajo diversas condiciones de operación, así como analizar su diseño y aplicaciones"
+    },
+    {
+      "codSaber": [
+        "IYT"
+      ],
+      "codRasgo": "IEE03",
+      "rasgo": "Implementar sistemas de instrumentación para la medición y modificación de variables físicas en sistemas electromecánicos"
+    },
+    {
+      "codSaber": [
+        "CIM",
+        "MAN"
+      ],
+      "codRasgo": "IMM01",
+      "rasgo": "Evaluar las caracteristicas de los materiales y seleccionar los procesos de manufactura adecuados para el desarrollo y la producción de sistemas electromecánicos"
+    },
+    {
+      "codSaber": [
+        "MSF",
+        "TTC",
+        "EDM"
+      ],
+      "codRasgo": "IMM02",
+      "rasgo": "Aplicar los principios de la mecánica de sólidos y fluidos, termodinámica y transferencia de calor para  analizar el comportamiento de los sistemas electromecánicos"
+    },
+    {
+      "codSaber": [
+        "PRO"
+      ],
+      "codRasgo": "AUT01",
+      "rasgo": "Desarrollar soluciones de software para el control y procesamiento de datos en sistemas electromecánicos"
+    },
+    {
+      "codSaber": [
+        "MAC"
+      ],
+      "codRasgo": "AUT02",
+      "rasgo": "Desarrollar soluciones de hardware usando microcontroladores para el control y procesamiento de datos en sistemas electromecánicos"
+    },
+    {
+      "codSaber": [
+        "SCA",
+        "MYS"
+      ],
+      "codRasgo": "AUT03",
+      "rasgo": "Diseñar e implementar sistemas de control y automatización en sistemas electromecánicos integrando modelado y simulación"
+    },
+    {
+      "codSaber": [
+        "EYD",
+        "CDM"
+      ],
+      "codRasgo": "ADD01",
+      "rasgo": "Aplicar herramientas estadísticas, evaluar datos con rigor científico, y garantizar la confiabilidad, disponibilidad, mantenibilidad y seguridad en sistemas electromecánicos"
+    },
+    {
+      "codSaber": [
+        "MET"
+      ],
+      "codRasgo": "ADD02",
+      "rasgo": "Aplicar principios de metrología para medir variables físicas en sistemas electromecánicos"
+    },
+    {
+      "codSaber": [
+        "GAE"
+      ],
+      "codRasgo": "INS01",
+      "rasgo": "Desarrollar soluciones de generación y almacenamiento de energía para autoconsumo y venta de energía"
+    },
+    {
+      "codSaber": [
+        "DTE"
+      ],
+      "codRasgo": "INS02",
+      "rasgo": "Comprender los fundamentos de los sistemas de distribución y transmisión de energía eléctrica"
+    },
+    {
+      "codSaber": [
+        "IEM",
+        "GEE"
+      ],
+      "codRasgo": "INS03",
+      "rasgo": "Supervisar y gestionar el diseño, especificaciones, instalación, operación y mantenimiento de sistemas electromecánicos, con un enfoque en la gestión eficiente de la energía"
+    },
+    {
+      "codSaber": [
+        "GCV"
+      ],
+      "codRasgo": "INS04",
+      "rasgo": "Gestionar el ciclo de vida de sistemas electromecánicos considerando la viabilidad de su transformación digital"
+    },
+    {
+      "codSaber": [
+        "ADC"
+      ],
+      "codRasgo": "AER01",
+      "rasgo": "Desarrollar sistemas de control automático de vuelo, aplicando conocimientos en aviónica y dinámica de vuelo"
+    },
+    {
+      "codSaber": [
+        "ACP"
+      ],
+      "codRasgo": "AER02",
+      "rasgo": "Comprender los principios fundamentales de aerodinámica y sistemas de propulsión"
+    },
+    {
+      "codSaber": [
+        "AME"
+      ],
+      "codRasgo": "AER03",
+      "rasgo": "Aplicar los principios de la mecánica, integrando modelado y simulación para evaluar el comportamiento de materiales, estructuras y mecanismos en la aeronave"
+    },
+    {
+      "codSaber": [
+        "GCA"
+      ],
+      "codRasgo": "AER04",
+      "rasgo": "Gestionar el ciclo de vida de las aeronaves, optimizando su mantenimiento y eficiencia operativa"
+    },
+    {
+      "codSaber": [
+        "SAA"
+      ],
+      "codRasgo": "AER05",
+      "rasgo": "Asegurar la seguridad aeronáutica y la aeronavegabilidad, aplicando normativa internacional"
+    },
+    {
+      "codSaber": [
+        "ASE"
+      ],
+      "codRasgo": "SCF01",
+      "rasgo": "Desarrollar aplicaciones de sistemas embebidos integrados en sistemas electromecánicos"
+    },
+    {
+      "codSaber": [
+        "AYD"
+      ],
+      "codRasgo": "SCF02",
+      "rasgo": "Automatizar y digitalizar procesos industriales y de servicios   "
+    },
+    {
+      "codSaber": [
+        "RBT"
+      ],
+      "codRasgo": "SCF03",
+      "rasgo": "Desarrollar sistemas de robótica para aplicaciones industriales y de servicios "
+    },
+    {
+      "codSaber": [
+        "MNC"
+      ],
+      "codRasgo": "SCF04",
+      "rasgo": "Modelar y simular sistemas ciberfísicos con herramientas computacionales"
+    },
+    {
+      "codSaber": [
+        "ISC"
+      ],
+      "codRasgo": "SCF05",
+      "rasgo": "Desarrollar sistemas complejos que integren componentes físicos y digitales"
+    },
+    {
+      "codSaber": [
+        "AIA"
+      ],
+      "codRasgo": "SCF06",
+      "rasgo": "Desarrollar aplicaciones de Inteligencia Artificial integrada en sistemas electromecánicos"
+    },
+    {
+      "codSaber": [
+        "CIS"
+      ],
+      "codRasgo": "SCF07",
+      "rasgo": "Conocer e identificar las estrategias fundamentales de ciberseguridad para proteger sistemas y redes"
+    },
+    {
+      "codSaber": [
+        "LID"
+      ],
+      "codRasgo": "LID01",
+      "rasgo": "Liderar equipos de trabajo promoviendo el pensamiento crítico, la colaboración y la innovación, fomentando una convivencia respetuosa e inclusiva"
+    },
+    {
+      "codSaber": [
+        "SYC"
+      ],
+      "codRasgo": "SYC01",
+      "rasgo": "Impulsar el progreso sostenible y la mejora en la calidad de vida del mayor número de personas como objetivos centrales de la ingeniería"
+    },
+    {
+      "codSaber": [
+        "IPR"
+      ],
+      "codRasgo": "IPR01",
+      "rasgo": "Desarrollar habilidades en investigación y presentación de resultados con rigor científico y ético."
+    }
+  ],
+  "version": 2,
+  "orden_cursos": [
+    "EE0107",
+    "EE0108",
+    "EE0207",
+    "EE0303",
+    "EE0304",
+    "EE0305",
+    "EE0307",
+    "EE0403",
+    "EE0404",
+    "EE0405",
+    "EE0407",
+    "EE0503",
+    "EE0504",
+    "EE0507",
+    "EE0508",
+    "EE0602",
+    "EE0604",
+    "EE0605",
+    "EE0607",
+    "EE0608",
+    "EE0609",
+    "EE0701",
+    "EE0702",
+    "EE0703",
+    "EE0704",
+    "EE0705",
+    "EE0706",
+    "EE0707",
+    "EE0708",
+    "EE0802",
+    "EE0803",
+    "EE0804",
+    "EE0805",
+    "EE0806",
+    "EE0902",
+    "EE1101",
+    "EE1102",
+    "EE1103",
+    "EE1104",
+    "EE1501",
+    "EE1502",
+    "EE1503",
+    "EE4801",
+    "EE4806",
+    "EE4807",
+    "EE4808",
+    "EE4901",
+    "EE4903",
+    "EE4904",
+    "EE4906",
+    "EE4907",
+    "EE4908",
+    "EE4909",
+    "EE5003",
+    "EE5006",
+    "EE5007",
+    "EE5201",
+    "EE5202",
+    "EE5203",
+    "EE6801",
+    "EE6807",
+    "EE6808",
+    "EE6901",
+    "EE6902",
+    "EE6903",
+    "EE6906",
+    "EE6908",
+    "EE7001",
+    "EE7002",
+    "EE7003",
+    "EE7201",
+    "EE7202",
+    "EE7203",
+    "EE8104",
+    "EE8807",
+    "EE8808",
+    "EE8901",
+    "EE8903",
+    "EE8906",
+    "EE8907",
+    "EE9001",
+    "EE9002",
+    "EE9007",
+    "EE9201",
+    "EE9202",
+    "EE9302"
+  ],
+  "alias_anteriores": {
+    "CIB0001": "MA0101",
+    "CYD0002": "CI0205",
+    "CIB0101": "MA1102",
+    "CIB0102": "FI1101",
+    "CIB0103": "FI1201",
+    "CIB0104": "QU1902",
+    "CYD0106": "CI1106",
+    "CYD0107": "EE0107",
+    "FPH0108": "EE0108",
+    "CIB0201": "MA1103",
+    "CIB0202": "FI1102",
+    "CIB0203": "FI1202",
+    "AUT0205": "CA0205",
+    "CYD0206": "CI1107",
+    "IMM0207": "EE0207",
+    "FPH0208": "CS2303",
+    "FPH0209": "CS1502",
+    "CIB0301": "MA2105",
+    "CIB0302": "FI2103",
+    "IEE0303": "EE0303",
+    "IEE0304": "EE0304",
+    "IEE0305": "EE0305",
+    "IMM0307": "EE0307",
+    "FPH0308": "CS3404",
+    "FPH0309": "SE1100",
+    "CIB0401": "MA2104",
+    "CIB0402": "CM3207",
+    "IEE0403": "EE0403",
+    "IEE0404": "EE0404",
+    "IEE0405": "EE0405",
+    "IMM0407": "EE0407",
+    "FPH0408": "CS4402",
+    "FPH0409": "SE1200",
+    "FPH0501": "AE4208",
+    "ADD0502": "PI0502",
+    "IEE0503": "EE0503",
+    "AUT0504": "EE0504",
+    "IMM0506": "ME2208",
+    "IMM0507": "EE0507",
+    "IMM0508": "EE0508",
+    "CYD0601": "CI3202",
+    "ADD0602": "EE0602",
+    "IEE0604": "EE0604",
+    "IMM0605": "EE0605",
+    "IMM0606": "CM4108",
+    "IMM0607": "EE0607",
+    "IMM0608": "EE0608",
+    "CYD0609": "EE0609",
+    "FPH0701": "EE0701",
+    "IEE0702": "EE0702",
+    "IEE0703": "EE0703",
+    "AUT0704": "EE0704",
+    "AUT0705": "EE0705",
+    "IMM0706": "EE0706",
+    "IMM0707": "EE0707",
+    "IMM0708": "EE0708",
+    "IEE0802": "EE0802",
+    "IEE0803": "EE0803",
+    "AUT0804": "EE0804",
+    "AUT0805": "EE0805",
+    "FPH0809": "SE1400",
+    "INS0801": "EE4801",
+    "INS0806": "EE4806",
+    "INS0807": "EE4807",
+    "INS0808": "EE4808",
+    "INS0901": "EE4901",
+    "INS0903": "EE4903",
+    "INS0904": "EE4904",
+    "INS0905": "EE1101",
+    "INS0906": "EE4906",
+    "INS0907": "EE4907",
+    "INS0908": "EE4908",
+    "INS0909": "EE4909",
+    "INS1003": "EE5003",
+    "INS1001": "EE1103",
+    "INS1002": "EE1104",
+    "INS1005": "EE1102",
+    "INS1006": "EE5006",
+    "INS1007": "EE5007",
+    "INS1201": "EE5201",
+    "INS1202": "EE5202",
+    "INS1203": "EE5203",
+    "INS1301": "EE6901",
+    "INS1302": "EE6801",
+    "INS1303": "EE6902",
+    "INS1401": "EE8907",
+    "INS1402": "EE8807",
+    "INS1403": "EE8903",
+    "AER0801": "EE6801",
+    "AER0806": "EE0806",
+    "AER0807": "EE6807",
+    "AER0808": "EE6808",
+    "AER0901": "EE6901",
+    "AER0902": "EE6902",
+    "AER0903": "EE6903",
+    "AER0905": "EE1101",
+    "AER0906": "EE6906",
+    "AER0908": "EE6908",
+    "AER1001": "EE7001",
+    "AER1002": "EE7002",
+    "AER1003": "EE7003",
+    "AER1005": "EE1102",
+    "AER1007": "EE1103",
+    "AER1008": "EE1104",
+    "AER1201": "EE7201",
+    "AER1202": "EE7202",
+    "AER1203": "EE7203",
+    "AER1301": "EE5006",
+    "AER1302": "EE4806",
+    "AER1303": "EE5003",
+    "AER1401": "EE8907",
+    "AER1402": "EE8807",
+    "AER1403": "EE8903",
+    "SCF0801": "EE8104",
+    "SCF0806": "EE0806",
+    "SCF0807": "EE8807",
+    "SCF0808": "EE8808",
+    "SCF0901": "EE8901",
+    "SCF0902": "EE0902",
+    "SCF0903": "EE8903",
+    "SCF0905": "EE1101",
+    "SCF0906": "EE8906",
+    "SCF0907": "EE8907",
+    "SCF1001": "EE9001",
+    "SCF1002": "EE9002",
+    "SCF1005": "EE1102",
+    "SCF1007": "EE9007",
+    "SCF1008": "EE1103",
+    "SCF1009": "EE1104",
+    "SCF1201": "EE9201",
+    "SCF1202": "EE9202",
+    "SCF1203": "EE9302",
+    "SCF1301": "EE6901",
+    "SCF1302": "EE6801",
+    "SCF1303": "EE6902",
+    "SCF1401": "EE5006",
+    "SCF1402": "EE4806",
+    "SCF1403": "EE5003",
+    "LEM1501": "EE1501"
+  },
+  "planes": {
+    "TRC": "Tronco común",
+    "INS": "Instalaciones Electromecánicas",
+    "AER": "Aeronáutica",
+    "SCF": "Sistemas Ciberfísicos"
+  },
+  "fuentes_publicas": {
+    "INS": {
+      "url": "https://www.tec.ac.cr/licenciatura-ingenieria-electromecanica-enfasis-instalaciones-electronicas",
+      "sha256": "52cf1346f5d1c4159f9a7987e1ebd0c47dd511ab54543533bc24df6e0da1fd9c",
+      "consultado": "2026-12-06"
+    },
+    "AER": {
+      "url": "https://www.tec.ac.cr/licenciatura-ingenieria-electromecanica-enfasis-aeronautica",
+      "sha256": "e040b49b63ee2aae5cfbc29ae9c8f4e96e3ed0b5d438f42ffee42a630e9a969d",
+      "consultado": "2026-12-06"
+    },
+    "SCF": {
+      "url": "https://www.tec.ac.cr/licenciatura-ingenieria-electromecanica-enfasis-sistemas-ciberfisicos",
+      "sha256": "91f49acb4ad51f427d6ccc9b5b5557eba5af7a74481f8d699a4eb71e709f4292",
+      "consultado": "2026-12-06"
+    }
+  }
+}

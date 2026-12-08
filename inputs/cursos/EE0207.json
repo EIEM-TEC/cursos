@@ -1,0 +1,231 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE0207",
+  "nombre": "Estática",
+  "creditos": 3,
+  "ubicaciones": [
+    {
+      "plan": "TRC",
+      "area": "IMM",
+      "semestre": 2,
+      "fila": 7,
+      "modalidad": "obligatorio",
+      "horasTeoria": 4,
+      "horasPractica": 0,
+      "requisitos": [
+        "EE0107",
+        "FI1101"
+      ],
+      "correquisitos": [],
+      "saberes": [
+        {
+          "codSaber": [
+            "MSF"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 0,
+      "electivo": 0,
+      "asistencia": 0,
+      "suficiencia": 1,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Resolver problemas de equilibrio estático de partículas y cuerpos rígidos aplicando los principios fundamentales de la mecánica vectorial"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Comprender los principios fundamentales de la estática de partículas y cuerpos rígidos"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Analizar diferentes tipos de sistemas mecánicos, como armaduras simples, marcos y máquinas, para la determinación de las fuerzas externas, internas y los efectos de la fricción en sus componentes"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Resolver problemas de equilibrio de cuerpos rígidos utilizando los conceptos centro de gravedad, centro de masa y centroide"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Utilizar el principio de trabajo virtual para el estudio del equilibrio de un sistema mecánico"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Introducción a la mecánica",
+      "subtemas": [
+        "Mecánica clásica (newtoniana), lagrangiana y hamiltoniana",
+        "Ramas de la mecánica",
+        "Cuerpos rígidos y cuerpos deformables",
+        "La estática en el contexto de la mecánica para ingeniería"
+      ]
+    },
+    {
+      "tema": "Equilibrio de una partícula",
+      "subtemas": [
+        "Condiciones para el equilibrio de una partícula",
+        "Diagrama cuerpo libre",
+        "Sistemas de fuerzas tridimensionales"
+      ]
+    },
+    {
+      "tema": "Centroides",
+      "subtemas": [
+        "Centro de gravedad, centro de masa y centroide de un cuerpo",
+        "Cuerpos compuestos",
+        "Teorema de Pappus y Guldinus"
+      ]
+    },
+    {
+      "tema": "Resultante de un sistema de fuerzas",
+      "subtemas": [
+        "Momento de una fuerza",
+        "Momento de una fuerza con respecto a un eje específico",
+        "Momento de un par",
+        "Simplificación de un sistema fuerza y par, fuerzas coplanares y reducción a una llave",
+        "Reducción de una carga distribuida a una puntual"
+      ]
+    },
+    {
+      "tema": "Equilibrio de un cuerpo rígido",
+      "subtemas": [
+        "Condiciones para el equilibrio de un cuerpo rígido",
+        "Diagrama de cuerpo libre",
+        "Elementos a dos fuerzas y tres fuerzas",
+        "Restricciones y determinación estática"
+      ]
+    },
+    {
+      "tema": "Análisis estructural",
+      "subtemas": [
+        "Armaduras simples",
+        "Método de nodos",
+        "Elementos de fuerza cero",
+        "Método de secciones",
+        "Armaduras espaciales",
+        "Bastidores y máquinas"
+      ]
+    },
+    {
+      "tema": "Fuerzas internas",
+      "subtemas": [
+        "Cargas internas desarrolladas en elementos estructurales",
+        "Ecuaciones y diagramas de fuerza cortante y momento flexionante",
+        "Relaciones entre carga distribuida, fuerza cortante y momento flexionante",
+        "Cables"
+      ]
+    },
+    {
+      "tema": "Fricción",
+      "subtemas": [
+        "Características de la fricción seca",
+        "Cuñas",
+        "Tornillos",
+        "Bandas planas",
+        "Chumaceras y discos"
+      ]
+    },
+    {
+      "tema": "Trabajo virtual",
+      "subtemas": [
+        "Definición de trabajo",
+        "Principio del trabajo virtual",
+        "Principio del trabajo virtual para un sistema de cuerpos rígidos conectados"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán instrucción sobre los fundamentos de la mecánica clásica para el análisis de sistemas físicos en equilibrio estático."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Analizarán situaciones reales o hipotéticas de sistemas mecánicos, en los cuales se puede asumir la condición de cuerpo rígido, para extraer aprendizajes aplicables a contextos similares."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Evaluarán múltiples soluciones a un problema mecánico para evaluar, de forma comparativa, la mejor opción."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Diseñarán y ejecutarán experimentos en condiciones controladas para validar conceptos fundamentales teóricos de la mecánica de cuerpos rígidos."
+    },
+    {
+      "consecutivo": 5,
+      "metodologia": "Trabajarán en proyectos prácticos para desarrollar habilidades técnicas, de investigación, prototipado, trabajo en equipo y resolución de problemas en un contexto aplicado a la mecánica de cuerpos rígidos."
+    },
+    {
+      "consecutivo": 6,
+      "metodologia": "Usarán herramientas computacionales para modelar sistemas mecánicos y estimar fuerzas y pares en los mismos."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "hibbeler2017estatica",
+        "beer2017estatica",
+        "meriam2018estatica",
+        "bedford2011estatica"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "CVS0",
+        "LSM0",
+        "LCR0",
+        "MBC0",
+        "JPS0",
+        "JGF0",
+        "MMC0",
+        "JMH0",
+        "GRN0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "MA1102",
+        "FI1101",
+        "EE0107"
+      ],
+      "despues": [
+        "EE0307",
+        "EE0605",
+        "EE0607",
+        "EE0504"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE0207",
+      "nombre": ""
+    }
+  ]
+}

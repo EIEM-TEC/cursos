@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE1501",
+  "nombre": "Trabajo final de graduación instalaciones electromecánicas",
+  "creditos": 7,
+  "ubicaciones": [
+    {
+      "plan": "INS",
+      "area": "INS",
+      "semestre": 10,
+      "fila": 4,
+      "modalidad": "obligatorio",
+      "horasTeoria": 0,
+      "horasPractica": 21,
+      "requisitos": [
+        "EE1101"
+      ],
+      "correquisitos": [
+        "EE1102"
+      ],
+      "saberes": []
+    }
+  ],
+  "tipoActividad": "trabajo_final_graduacion",
+  "estadoPrograma": "pendiente",
+  "equivalencias": []
+}

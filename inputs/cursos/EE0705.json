@@ -1,0 +1,215 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE0705",
+  "nombre": "Microcontroladores",
+  "creditos": 2,
+  "ubicaciones": [
+    {
+      "plan": "TRC",
+      "area": "AUT",
+      "semestre": 7,
+      "fila": 5,
+      "modalidad": "obligatorio",
+      "horasTeoria": 2,
+      "horasPractica": 1,
+      "requisitos": [
+        "EE0604"
+      ],
+      "correquisitos": [
+        "EE0704"
+      ],
+      "saberes": [
+        {
+          "codSaber": [
+            "MAC"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 2,
+      "electivo": 0,
+      "asistencia": 1,
+      "suficiencia": 0,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Desarrollar soluciones de hardware usando microcontroladores para el control y procesamiento de datos en sistemas electromecánicos"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Comprender la arquitectura interna de un microcontrolador"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Programar microcontroladores en lenguaje C"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Aplicar microcontroladores para el control y procesamiento datos"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Introducción a los microcontroladores",
+      "subtemas": [
+        "Arquitectura básica: CPU, memoria, periféricos",
+        "Familias de microcontroladores: diferencias entre arquitecturas de 8, 16 y 32 bits",
+        "Herramientas de desarrollo: compiladores, IDEs, simuladores, y depuradores",
+        "Enfoque en la configuración de registros: ¿Qué son los registros y cómo se usan para controlar el hardware?"
+      ]
+    },
+    {
+      "tema": "Programación en lenguaje C para microcontroladores",
+      "subtemas": [
+        "Sintaxis básica y estructuras de control",
+        "Variables: declaración, tipos de datos (int, char, float, entre otros), alcance (local y global), y modificadores (const, volatile)",
+        "Uso de punteros y direcciones de memoria para acceder a registros",
+        "Manipulación de bits: operaciones AND, OR, XOR, y desplazamientos"
+      ]
+    },
+    {
+      "tema": "GPIO (Entradas y Salidas Digitales)",
+      "subtemas": [
+        "Configuración de registros para definir pines como entrada o salida",
+        "Lectura y escritura de pines GPIO",
+        "Uso de resistencias pull-up y pull-down"
+      ]
+    },
+    {
+      "tema": "Interrupciones",
+      "subtemas": [
+        "Configuración de registros para habilitar interrupciones",
+        "Manejo de vectores de interrupción"
+      ]
+    },
+    {
+      "tema": "Temporizadores (timers) y contadores (counters)",
+      "subtemas": [
+        "Configuración de registros para temporizadores y contadores",
+        "Uso de temporizadores para generar retardos y medición de tiempo",
+        "Uso de contadores para eventos externos"
+      ]
+    },
+    {
+      "tema": "Comunicación serial",
+      "subtemas": [
+        "Configuración de registros para comunicación UART, SPI e I2C",
+        "Transmisión y recepción de datos en UART: Ejemplo práctico de comunicación entre microcontrolador y PC",
+        "Transmisión de datos en SPI",
+        "Transmisión de datos en I2C"
+      ]
+    },
+    {
+      "tema": "Conversión Analógica-Digital (ADC) y Digital-Analógica (DAC)",
+      "subtemas": [
+        "Configuración de registros para el módulo ADC",
+        "Lectura de valores analógicos y su conversión a valores digitales",
+        "Configuración de registros para el módulo DAC",
+        "Generación de señales analógicas a partir de valores digitales"
+      ]
+    },
+    {
+      "tema": "Modulación por Ancho de Pulso (PWM)",
+      "subtemas": [
+        "Configuración de registros para generar señales PWM",
+        "Control de motores DC y servomotores"
+      ]
+    },
+    {
+      "tema": "Memoria",
+      "subtemas": [
+        "Tipos de memoria en microcontroladores: Flash, RAM, EEPROM",
+        "Configuración y manejo de memoria Flash y EEPROM"
+      ]
+    },
+    {
+      "tema": "Reloj en Tiempo Real (RTC)",
+      "subtemas": [
+        "Configuración de registros para el módulo RTC",
+        "Uso del RTC para medición de tiempo y fechas"
+      ]
+    },
+    {
+      "tema": "Acceso Directo a Memoria (DMA)",
+      "subtemas": [
+        "Configuración de registros para el módulo DMA",
+        "Uso del DMA para transferencias de datos sin intervención de la CPU"
+      ]
+    },
+    {
+      "tema": "Watchdog Timer",
+      "subtemas": [
+        "Configuración de registros para el Watchdog Timer",
+        "Uso del Watchdog Timer para prevenir bloqueos del sistema"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán instrucción sobre la arquitectura, la programación y la configuración de periféricos en microcontroladores."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Realizarán prácticas en clase donde configurarán y utilizarán periféricos como GPIO, ADC, DAC, PWM, temporizadores, y comunicación serial (UART, SPI, I2C)."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Desarrollarán un proyecto integrador que combine múltiples periféricos y técnicas avanzadas, como el uso de interrupciones, watchdog timer, y DMA, para resolver un problema real."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "barnett2017micro",
+        "barr1999micro",
+        "sanchez2007micro"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "NVP0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE0604",
+        "EE0503"
+      ],
+      "despues": [
+        "EE8807"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE0705",
+      "nombre": ""
+    }
+  ]
+}

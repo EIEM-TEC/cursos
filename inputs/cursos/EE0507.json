@@ -1,0 +1,204 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE0507",
+  "nombre": "Manufactura",
+  "creditos": 2,
+  "ubicaciones": [
+    {
+      "plan": "TRC",
+      "area": "IMM",
+      "semestre": 5,
+      "fila": 7,
+      "modalidad": "obligatorio",
+      "horasTeoria": 3,
+      "horasPractica": 0,
+      "requisitos": [
+        "EE0307"
+      ],
+      "correquisitos": [],
+      "saberes": [
+        {
+          "codSaber": [
+            "MAN",
+            "CIM"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 0,
+      "electivo": 0,
+      "asistencia": 0,
+      "suficiencia": 1,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Seleccionar los procesos de manufactura necesarios para la creación de productos a partir de la comprensión de las características de los materiales, los recursos disponibles y los procesos de manufactura utilizados en la industria electromecánica y su relación con las etapas de diseño e inspección"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Analizar las características de los materiales y su influencia en la selección de procesos de manufactura para la fabricación de productos"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Clasificar los diferentes procesos de manufactura con base en su aplicabilidad y su relación con las etapas de diseño e inspección"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Determinar las técnicas de manufactura más adecuadas según los requerimientos de diseño, funcionalidad y costos"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Introducción a la manufactura",
+      "subtemas": [
+        "Definición e importancia de la manufactura",
+        "Relación con la ingeniería electromecánica",
+        "Materiales",
+        "Tendencias de la manufactura moderna (transformación digital, manufactura digital, automatización)"
+      ]
+    },
+    {
+      "tema": "Procesos de manufactura",
+      "subtemas": [
+        "Procesos de conformado: fundición, forja, laminado, estampado, extrusión, inyección y moldeo, trefilado",
+        "Procesos de maquinado: torneado, fresado, taladrado, rectificado",
+        "Procesos de unión: soldadura por arco eléctrico y protección gaseosa, soldadura laser, soldadura por ultrasonido, remachado, adhesivos industriales",
+        "Procesos de corte: troquelado, cizallado, por plasma, electroerosionado, por chorro de agua, corte laser",
+        "Procesos de manufactura aditiva: deposición fundida (FDM), sinterizado láser selectivo (SLS), fusión selectiva por láser (SLM), impresión por inyección de aglutinante"
+      ]
+    },
+    {
+      "tema": "Automatización en manufactura",
+      "subtemas": [
+        "CNC y su programación básica (lenguajes de programación)",
+        "Robótica en manufactura",
+        "Celdas de manufactura"
+      ]
+    },
+    {
+      "tema": "Metrología dimensional",
+      "subtemas": [
+        "Metrología de contacto: calibrador Vernier, micrómetro, reloj comparador, máquina de medición por coordenadas (CMM), galgas de espesores y bloques patrón",
+        "Metrología sin contacto: interferometría láser, escaneo 3D, microscopía óptica, perfilómetro óptico",
+        "Tolerancias geométricas y dimensionales",
+        "Medición de rugosidades y acabados superficiales",
+        "Control estadístico de procesos (CEP)"
+      ]
+    },
+    {
+      "tema": "Diseño para manufactura y ensamblaje (DFMA)",
+      "subtemas": [
+        "Principios de diseño para manufactura",
+        "Costos y optimización en el diseño de productos",
+        "Manufacturabilidad y ensamblabilidad"
+      ]
+    },
+    {
+      "tema": "Micromanufactura",
+      "subtemas": [
+        "Semiconductores y silicio",
+        "Crecimiento de cristales y preparación de obleas",
+        "Deposición de películas",
+        "Litografía",
+        "Grabado",
+        "Unión de cables y empaquetado",
+        "Placas de circuitos impresos"
+      ]
+    },
+    {
+      "tema": "Manufactura sostenible",
+      "subtemas": [
+        "Impacto ambiental y estrategias de manufactura verde",
+        "Reciclaje y reutilización de materiales",
+        "Eficiencia energética en procesos de manufactura"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán instrucción sobre los procesos de manufactura utilizados en la ingeniería electromecánica."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Analizarán un caso detallado de manufactura para extraer aprendizajes aplicables a contextos similares."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Compararán múltiples soluciones de manufactura para un mismo problema con el fin de realizar una evaluación comparativa para la elección del proceso de manufactura óptimo."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Desarrollarán un proyecto para especificar la cadena de manufactura de un producto o prototipo con el fin de desarrollar habilidades técnicas, de investigación y resolución de problemas en un contexto aplicado y de trabajo en equipo."
+    },
+    {
+      "consecutivo": 5,
+      "metodologia": "Realizarán una investigación de campo y observación directa de un proceso de manufactura con el fin de recolectar datos del proceso para su posterior análisis."
+    },
+    {
+      "consecutivo": 6,
+      "metodologia": "Evaluarán el impacto ambiental, económico y social de un proceso de manufactura específico."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "kalpakjian2025manufactura",
+        "groover2019manufactura",
+        "kalpakjian2013manufactura",
+        "groover2014manufactura"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "JRG0",
+        "FBG0",
+        "COZ0",
+        "LCR0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE0107",
+        "ME2208"
+      ],
+      "despues": [
+        "EE0609",
+        "EE0706",
+        "EE8906",
+        "EE7203"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE0507",
+      "nombre": ""
+    }
+  ]
+}

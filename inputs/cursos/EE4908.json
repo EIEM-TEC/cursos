@@ -1,0 +1,193 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE4908",
+  "nombre": "Sistemas de vapor",
+  "creditos": 3,
+  "ubicaciones": [
+    {
+      "plan": "INS",
+      "area": "INS",
+      "semestre": 9,
+      "fila": 8,
+      "modalidad": "obligatorio",
+      "horasTeoria": 4,
+      "horasPractica": 0,
+      "requisitos": [
+        "EE4807"
+      ],
+      "correquisitos": [],
+      "saberes": [
+        {
+          "codSaber": [
+            "IEM"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 0,
+      "electivo": 0,
+      "asistencia": 0,
+      "suficiencia": 1,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Diseñar sistemas de vapor garantizando un transporte eficiente de masa y energía, con un enfoque en la gestión del ciclo de vida y el cumplimiento normativo"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Estudiar los principios de combustión; y procesos de recuperación y tratamiento del agua en sistemas de vapor, con énfasis en el mejoramiento de la eficiencia del sistema"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Elaborar planos constructivos de sistemas de vapor utilizando herramientas computacionales de vanguardia y aplicando la normativa y códigos vigentes"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Aplicar técnicas de mantenimiento y gestión de la energía en sistemas de vapor para garantizar su operación eficiente y sostenible"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Desarrollar sistemas de vapor garantizando la eficiencia energética y la sostenibilidad"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Introducción a sistemas de vapor",
+      "subtemas": [
+        "Propiedades de sustancias puras",
+        "La importancia del vapor en la industria",
+        "Componentes del sistema de vapor"
+      ]
+    },
+    {
+      "tema": "Combustibles y combustión",
+      "subtemas": [
+        "Funcionamiento de la combustión y su eficiencia",
+        "Medición de la eficiencia y diseño de chimeneas"
+      ]
+    },
+    {
+      "tema": "Calderas y distribución de vapor",
+      "subtemas": [
+        "Tipos de calderas y su funcionamiento",
+        "Selección y mantenimiento de calderas",
+        "Dimensionamiento de tuberías para distribución de vapor",
+        "Especificación técnica y planos constructivos"
+      ]
+    },
+    {
+      "tema": "Tipos de usuarios de vapor",
+      "subtemas": [
+        "Operación de turbinas de vapor",
+        "Selección de usuarios de vapor",
+        "Sistemas de calentamiento",
+        "Instrumentación y control de temperatura"
+      ]
+    },
+    {
+      "tema": "Tratamiento de aguas de calderas",
+      "subtemas": [
+        "Parámetros, métodos y equipos para el tratamiento del agua",
+        "Eficiencia térmica del sistema de vapor y prevención de corrosión",
+        "Especificación técnica y planos constructivos"
+      ]
+    },
+    {
+      "tema": "Sistemas de recuperación de condensados",
+      "subtemas": [
+        "Tipos de trampas de vapor",
+        "Selección de trampas de vapor",
+        "Dimensionamiento de tuberías de retorno de condensados",
+        "Cálculo de pérdidas y recuperación de energía",
+        "Especificación técnica y planos constructivos"
+      ]
+    },
+    {
+      "tema": "Ahorro de energía en sistemas de vapor y proyectos en vapor",
+      "subtemas": [
+        "Estrategias para la optimización de la eficiencia de sistemas de vapor",
+        "Evaluación de costos y mejora de eficiencia"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán clases magistrales con material audiovisual y discusión en grupo sobre conceptos de sistemas de vapor."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Analizarán y definirán los requisitos del sistema de generación y distribución de vapor."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Evaluarán distintas configuraciones del sistema y su impacto en la eficiencia energética."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Utilizarán herramientas en línea y software especializado para la selección de componentes del sistema de vapor y estudiar su comportamiento."
+    },
+    {
+      "consecutivo": 5,
+      "metodologia": "Implementarán soluciones para mejorar la eficiencia de los sistemas de vapor y reducir costos operativos."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "babcock2005steam",
+        "chattopadhyay1995boiler",
+        "nfpa85_2019",
+        "golden1989termofluidos",
+        "kreith1962principles",
+        "reglamento_calderas_cr"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "AGZ0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE0407",
+        "CM4108",
+        "EE0607"
+      ],
+      "despues": [
+        "EE5003"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE4908",
+      "nombre": ""
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE0305",
+  "nombre": "Transductores",
+  "creditos": 2,
+  "ubicaciones": [
+    {
+      "plan": "TRC",
+      "area": "IEE",
+      "semestre": 3,
+      "fila": 5,
+      "modalidad": "obligatorio",
+      "horasTeoria": 2,
+      "horasPractica": 1,
+      "requisitos": [
+        "CA0205"
+      ],
+      "correquisitos": [
+        "EE0304"
+      ],
+      "saberes": [
+        {
+          "codSaber": [
+            "IYT",
+            "MET"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 2,
+      "electivo": 0,
+      "asistencia": 1,
+      "suficiencia": 0,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Evaluar transductores para su integración en sistemas de instrumentación dedicados a la medición y manipulación de variables físicas en sistemas electromecánicos"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Comprender las características estáticas, dinámicas, eléctricas y de fabricación de los transductores"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Seleccionar transductores según su aplicación en sistemas específicos, considerando sus características y principios de funcionamiento"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Experimentar con transductores mediante prácticas que permitan aprendizajes significativos y el desarrollo de habilidades aplicadas"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Conceptos básicos",
+      "subtemas": [
+        "Señales, estímulos y sistemas",
+        "Modelos y simulaciones",
+        "Sensores, actuadores y transductores",
+        "Clasificaciones"
+      ]
+    },
+    {
+      "tema": "Características de los transductores",
+      "subtemas": [
+        "Función de transferencia",
+        "Entrada y salida a escala completa",
+        "Exactitud y precisión",
+        "Repetibilidad y reproducibilidad",
+        "Histéresis y no linealidad",
+        "Saturación y banda muerta",
+        "Resolución",
+        "Impedancia de salida",
+        "Excitación",
+        "Características dinámicas",
+        "Confiabilidad e incertidumbre"
+      ]
+    },
+    {
+      "tema": "Transductores térmicos",
+      "subtemas": [
+        "Bimetales",
+        "Termoresistivos",
+        "Termoeléctricos",
+        "Termomecánicos",
+        "Inductivos y microondas para calentamiento"
+      ]
+    },
+    {
+      "tema": "Transductores ópticos",
+      "subtemas": [
+        "Fotoconductores",
+        "Fotodiodos",
+        "Fototransistores",
+        "Fotovoltaicos",
+        "Piroeléctricos y termopilas para radiación térmica"
+      ]
+    },
+    {
+      "tema": "Transductores eléctricos y magnéticos",
+      "subtemas": [
+        "Capacitivos",
+        "Inductivos",
+        "Efecto Hall",
+        "Magnetohidrodinámicos",
+        "Magnetoresistivos",
+        "Magnetrostrictivos",
+        "Magnetómetros",
+        "Piezoelectricos",
+        "Piezoresistivos",
+        "Voltaje, corriente y resistencia",
+        "Motores",
+        "Solenoides"
+      ]
+    },
+    {
+      "tema": "Transductores mecánicos",
+      "subtemas": [
+        "Galgas extensiometricas",
+        "Celdas de carga",
+        "Acelerómetros",
+        "Sensores de presión",
+        "Velocidad",
+        "Giroscopios"
+      ]
+    },
+    {
+      "tema": "Transductores acústicos",
+      "subtemas": [
+        "Micrófonos e hidrófonos",
+        "Parlantes",
+        "Ultrasónicos"
+      ]
+    },
+    {
+      "tema": "Transductores químicos",
+      "subtemas": [
+        "Electroquímicos",
+        "Potenciométricos",
+        "Termoquímicos"
+      ]
+    },
+    {
+      "tema": "Transductores de radiación",
+      "subtemas": [
+        "Ionizante",
+        "Microondas"
+      ]
+    },
+    {
+      "tema": "Transductores MEMS",
+      "subtemas": [
+        "Métodos de fabricación",
+        "Unidades de medición inercial (IMU)",
+        "Sensores de presión",
+        "Micrófonos",
+        "Interruptores ópticos"
+      ]
+    },
+    {
+      "tema": "Interfaces de los transductores",
+      "subtemas": [
+        "Amplificadores operacionales",
+        "Amplificadores de potencia",
+        "PWMs para actuadores",
+        "Convertidores A/D y D/A",
+        "Puentes",
+        "Transmisión de datos",
+        "Excitadores",
+        "Ruido e interferencia"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán instrucción sobre los principios físicos que gobiernan el comportamiento de los transductores."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Analizarán alternativas para seleccionar el transductor adecuado de acuerdo con cada aplicación vista en los estudios de caso."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "ida2020sensors",
+        "fraden2016sensors",
+        "pallas2012sensors"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "JRH0",
+        "LMS0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "FI1101",
+        "FI1102"
+      ],
+      "despues": [
+        "EE0405",
+        "EE0504",
+        "EE0704",
+        "EE0804"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE0305",
+      "nombre": ""
+    }
+  ]
+}

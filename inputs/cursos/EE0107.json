@@ -1,0 +1,197 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE0107",
+  "nombre": "Dibujo técnico",
+  "creditos": 3,
+  "ubicaciones": [
+    {
+      "plan": "TRC",
+      "area": "CYD",
+      "semestre": 1,
+      "fila": 7,
+      "modalidad": "obligatorio",
+      "horasTeoria": 1,
+      "horasPractica": 3,
+      "requisitos": [],
+      "correquisitos": [],
+      "saberes": [
+        {
+          "codSaber": [
+            "DPI"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 2,
+      "electivo": 0,
+      "asistencia": 1,
+      "suficiencia": 0,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Aplicar de manera efectiva los fundamentos, normas y herramientas del dibujo técnico para elaborar e interpretar planos de cuerpos geométricos de forma clara y precisa, tanto en español como en inglés"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Desarrollar la inteligencia espacial y la capacidad de la elaboración de bocetos a mano alzada y el uso de instrumentos básicos de dibujo, con el fin de interpretar y comunicar eficazmente ideas en el ámbito de la ingeniería"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Comprender los fundamentos teóricos del dibujo técnico básico necesarios para la correcta construcción de proyecciones ortogonales y axonométricas, escalas y acotado de cuerpos geométricos"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Usar las normas de dibujo, en particular las normas INTE/ISO y ANSI, para construir planos técnicos que representen de forma clara y detallada cuerpos geométricos, incorporando toda la información necesaria para su correcta especificación geométrica y dimensional"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Utilizar herramientas de diseño asistido por computadora (CAD) de vanguardia, de forma integral para leer, diseñar y editar planos de ingeniería"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Introducción al dibujo técnico como lenguaje de comunicación",
+      "subtemas": [
+        "Historia del dibujo técnico",
+        "El dibujo técnico como lenguaje de ingeniería",
+        "Instrumentos y herramientas de dibujo"
+      ]
+    },
+    {
+      "tema": "Conceptos normativos del dibujo técnico",
+      "subtemas": [
+        "Tipos de líneas",
+        "Rotulado",
+        "Formatos",
+        "Cajetín",
+        "Escalas",
+        "Distribución de un plano"
+      ]
+    },
+    {
+      "tema": "Geometría descriptiva",
+      "subtemas": [
+        "Consideraciones fundamentales de la Geometría Descriptiva",
+        "Sistema de proyección y designación de vistas",
+        "Proyección del punto, el segmento y los planos en el espacio",
+        "Longitudes y dimensiones naturales",
+        "Características particulares de la representación de los Cuerpos Geométricos",
+        "Intersección de Cuerpos Geométricos",
+        "Desarrollos de cuerpos geométricos"
+      ]
+    },
+    {
+      "tema": "Proyecciones ortogonales",
+      "subtemas": [
+        "Criterios de selección de la vista frontal y la ubicación de las otras vistas",
+        "Selección de vistas mínimas para definir un objeto"
+      ]
+    },
+    {
+      "tema": "Proyecciones Axonométricas",
+      "subtemas": [
+        "Axonometría isométrica",
+        "Axonometrías dimétricas",
+        "Construcción de proyección axonométrica a partir de proyecciones ortogonales"
+      ]
+    },
+    {
+      "tema": "Acotado",
+      "subtemas": [
+        "Conceptos normativos del acotado",
+        "Criterios para la acotación correcta de proyecciones ortogonales",
+        "Relación entre cota y escala"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán instrucción sobre los fundamentos del dibujo técnico para ingeniería."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Desarrollarán habilidades técnicas en el contexto del dibujo técnico normado."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Validarán planos contra estándares y normas establecidas."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Utilizarán herramientas computacionales para el modelado y representación gráfica de una parte de un producto con el fin de generar un plano técnico que responda a las normas de dibujo."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "giesecke2012dibujo",
+        "sorby2020dibujo",
+        "bogoliubov1985dibujo",
+        "bogoliubov1985practicas",
+        "perez1998expresion"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "LCR0",
+        "CVS0",
+        "NUS0",
+        "JGF0",
+        "HJQ0",
+        "COZ0",
+        "VJH0",
+        "FBG0",
+        "JGC0",
+        "JRG0",
+        "LSM0",
+        "MMC0",
+        "FMG0",
+        "LCG0",
+        "MJC0",
+        "MBC0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "MA0101"
+      ],
+      "despues": [
+        "EE0207",
+        "EE0507",
+        "EE0609"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE0107",
+      "nombre": ""
+    }
+  ]
+}

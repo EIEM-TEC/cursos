@@ -1,0 +1,268 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE0806",
+  "nombre": "Máquinas y mecanismos",
+  "creditos": 3,
+  "ubicaciones": [
+    {
+      "plan": "SCF",
+      "area": "SCF",
+      "semestre": 8,
+      "fila": 6,
+      "modalidad": "obligatorio",
+      "horasTeoria": 4,
+      "horasPractica": 0,
+      "requisitos": [
+        "EE0706"
+      ],
+      "correquisitos": [],
+      "saberes": [
+        {
+          "codSaber": [
+            "RBT"
+          ]
+        }
+      ]
+    },
+    {
+      "plan": "AER",
+      "area": "AER",
+      "semestre": 8,
+      "fila": 6,
+      "modalidad": "obligatorio",
+      "horasTeoria": 4,
+      "horasPractica": 0,
+      "requisitos": [
+        "EE0706"
+      ],
+      "correquisitos": [],
+      "saberes": [
+        {
+          "codSaber": [
+            "AME"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 0,
+      "electivo": 0,
+      "asistencia": 0,
+      "suficiencia": 1,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 1,
+      "objetivo": "Comprender los fenómenos dinámicos relevantes en la evaluación, diseño y optimización de una máquina para aplicaciones en ingeniería mecánica, mediante los principios de la cinética y la cinemática de mecanismos"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Analizar los principios de la cinemática de mecanismos para la comprensión de la geometría de los movimientos y de las relaciones entre el desplazamiento y el tiempo"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Discernir la correcta elección de componentes mecánicos y su dimensionamiento para lograr un movimiento específico, mediante los métodos de diseño de mecanismos"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Aplicar los principios de la cinética para el análisis dinámico y diseño de máquinas y sistemas mecánicos"
+    },
+    {
+      "consecutivo": 5,
+      "objetivo": "Analizar el comportamiento dinámico de mecanismos y sistemas mecánicos, considerando fuerzas y fenómenos que afectan su desempeño para su eventual optimización, mediante herramientas de modelado y simulación"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Introducción a mecanismos",
+      "subtemas": [
+        "Introducción",
+        "Análisis y síntesis",
+        "Ciencia de la mecánica",
+        "Terminología, definiciones y suposiciones",
+        "Mecanismos planos, esféricos y espaciales",
+        "Movilidad",
+        "Características de los mecanismos",
+        "Inversión cinemática",
+        "Ley de Grashof",
+        "Ventaja mecánica"
+      ]
+    },
+    {
+      "tema": "Posición, postura y desplazamiento",
+      "subtemas": [
+        "Postura de un cuerpo rígido",
+        "Ecuaciones de cierre de bucle",
+        "Álgebra polar compleja"
+      ]
+    },
+    {
+      "tema": "Velocidad",
+      "subtemas": [
+        "Definición de velocidad",
+        "Rotación de un cuerpo rígido",
+        "Diferencia de velocidad entre puntos de un cuerpo rígido",
+        "Polígonos de velocidad; imágenes de velocidad",
+        "Velocidad aparente de un punto en un sistema de coordenadas en movimiento",
+        "Velocidad angular aparente",
+        "Contacto directo y contacto rodante",
+        "Estrategia sistemática para el análisis de velocidad",
+        "Análisis algebraico complejo de velocidad",
+        "Método de coeficientes cinemáticos",
+        "Centros instantáneos de velocidad",
+        "Teorema de Aronhold-Kennedy de tres centros",
+        "Localización de centros instantáneos de velocidad",
+        "Análisis de velocidad usando centros instantáneos"
+      ]
+    },
+    {
+      "tema": "Aceleración",
+      "subtemas": [
+        "Definición de aceleración",
+        "Aceleración angular",
+        "Diferencia de aceleración entre puntos de un cuerpo rígido",
+        "Polígonos de aceleración; imágenes de aceleración",
+        "Aceleración aparente de un punto en un sistema de coordenadas en movimiento",
+        "Aceleración angular aparente",
+        "Contacto directo y contacto rodante",
+        "Estrategia sistemática para el análisis de aceleración"
+      ]
+    },
+    {
+      "tema": "Análisis de fuerzas estáticas",
+      "subtemas": [
+        "Introducción",
+        "Leyes de newton",
+        "Sistemas de unidades",
+        "Fuerzas aplicadas y de restricción",
+        "Diagramas de cuerpo libre",
+        "Condiciones para el equilibrio",
+        "Miembros de dos y tres fuerzas",
+        "Miembros de cuatro o más fuerzas",
+        "Modelos de fuerzas de fricción",
+        "Análisis de fuerzas con fricción"
+      ]
+    },
+    {
+      "tema": "Análisis de fuerzas dinámicas",
+      "subtemas": [
+        "Introducción",
+        "Centroide y centro de masa",
+        "Momentos de masa y productos de inercia",
+        "Fuerzas de inercia y principio de d’Alembert",
+        "Principio de superposición"
+      ]
+    },
+    {
+      "tema": "Diseño de levas",
+      "subtemas": [
+        "Introducción",
+        "Clasificación de levas y seguidores",
+        "Diagramas de desplazamiento",
+        "Diseño gráfico de perfiles de levas",
+        "Coeficientes cinemáticos del seguidor",
+        "Levas de alta velocidad",
+        "Movimientos estándar de levas",
+        "Emparejamiento de derivadas de diagramas de desplazamiento",
+        "Leva de placa con seguidor de cara plana reciprocante",
+        "Leva de placa con seguidor de rodillo reciprocante"
+      ]
+    },
+    {
+      "tema": "Engranajes rectos",
+      "subtemas": [
+        "Terminología y definiciones",
+        "Ley fundamental del engranaje dentado",
+        "Propiedades de la evolvente",
+        "Engranajes intercambiables: normas AGMA",
+        "Fundamentos de la acción del diente del engranaje",
+        "Fabricación de dientes de engranaje",
+        "Interferencia y recorte",
+        "Relación de contacto",
+        "Variación de la distancia entre centros",
+        "Dientes de engranaje no estándar",
+        "Análisis de trenes de engranajes epicíclicos por fórmula",
+        "Análisis tabular de trenes de engranajes epicíclicos"
+      ]
+    },
+    {
+      "tema": "Sistemas espaciales y robótica",
+      "subtemas": [
+        "Programas informáticos de análisis de mecanismos generalizados"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán clases magistrales con material audiovisual y discusión en grupo sobre conceptos de máquinas y mecanismos"
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Analizarán situaciones reales o hipotéticas de mecanismos para extraer aprendizajes aplicables a contextos similares."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Trabajarán en proyectos prácticos de diseño y manufactura de mecanismos simples para desarrollar habilidades técnicas, de investigación, prototipado, trabajo en equipo y resolución de problemas en un contexto aplicado al diseño de máquinas."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Usarán herramientas computacionales para modelar y simular mecanismos y realizar análisis dinámicos de éstos."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "Uicker2023",
+        "Mabie1987"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "CVS0",
+        "MMC0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE0307",
+        "EE0605",
+        "EE0609",
+        "EE0706"
+      ],
+      "despues": [
+        "EE8906",
+        "EE6906"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE0806",
+      "nombre": ""
+    }
+  ]
+}

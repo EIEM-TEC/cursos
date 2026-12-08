@@ -1,5 +1,7 @@
 """Genera los gráficos curriculares PDF usados por el documento base."""
 
+from curriculum import read_table
+
 from pathlib import Path
 
 import pandas as pd
@@ -8,7 +10,6 @@ import funciones_graficos as fun
 
 
 ROOT = Path(__file__).resolve().parent.parent
-SABERES_INPUT = ROOT / "inputs" / "saberes" / "saberes.csv"
 AREAS_OUTPUT = ROOT / "outputs" / "mallas" / "areas.csv"
 GRAPH_OUTPUTS = ROOT / "outputs" / "graficos"
 GENERATED_FILES = ("TRC.pdf", "porcTRC.pdf", "INS.pdf", "AER.pdf", "SCF.pdf", "ENF.pdf")
@@ -27,7 +28,7 @@ def generar_graficos() -> None:
         if archivo.exists():
             archivo.unlink()
 
-    saberes = pd.read_csv(SABERES_INPUT)
+    saberes = read_table('saberes')
     areas = pd.read_csv(AREAS_OUTPUT)
 
     lista_trc = ["CIB", "FPH", "CYD", "IEE", "IMM", "AUT", "ADD"]

@@ -1,0 +1,196 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE0504",
+  "nombre": "Modelado y simulación de sistemas",
+  "creditos": 3,
+  "ubicaciones": [
+    {
+      "plan": "TRC",
+      "area": "AUT",
+      "semestre": 5,
+      "fila": 4,
+      "modalidad": "obligatorio",
+      "horasTeoria": 3,
+      "horasPractica": 1,
+      "requisitos": [
+        "EE0307",
+        "EE0405"
+      ],
+      "correquisitos": [],
+      "saberes": [
+        {
+          "codSaber": [
+            "MYS"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 2,
+      "electivo": 0,
+      "asistencia": 0,
+      "suficiencia": 0,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Modelar sistemas electromecánicos, utilizando herramientas matemáticas y computacionales que permitan analizar su comportamiento en diferentes escenarios operativos"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Aplicar herramientas matemáticas de transformación entre el dominio del tiempo y frecuencia"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Aplicar herramientas de modelado matemático para representar sistemas electromecánicos, integrando conceptos físicos de sistemas eléctricos, mecánicos, hidráulicos y térmicos"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Implementar simulaciones computacionales que permitan analizar el comportamiento de los sistemas electromecánicos bajo distintas condiciones de operación"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Evaluar el resultado de las simulaciones para garantizar su validez"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Introducción y modelado de sistemas",
+      "subtemas": [
+        "Definición de modelo y sistema",
+        "Respuesta de modelos lineales"
+      ]
+    },
+    {
+      "tema": "Transformada de Laplace",
+      "subtemas": [
+        "Teoremas de la transformada de Laplace",
+        "Transformada inversa",
+        "Solución de ecuaciones lineales invariantes en el tiempo"
+      ]
+    },
+    {
+      "tema": "Modelos por espacio de estado",
+      "subtemas": [
+        "Estado",
+        "Trasformación entre espacio de estados y otras representaciones",
+        "Observabilidad",
+        "Controlabilidad"
+      ]
+    },
+    {
+      "tema": "Modelado matemático",
+      "subtemas": [
+        "Sistemas mecánicos",
+        "Sistemas eléctricos",
+        "Sistemas térmicos",
+        "Sistemas hidráulicos",
+        "Diagramas de bloques",
+        "Diagramas de flujo",
+        "Linealización de modelos no lineales"
+      ]
+    },
+    {
+      "tema": "Análisis de la respuesta de los modelos",
+      "subtemas": [
+        "Respuesta transitoria y estacionaria en dominio del tiempo y frecuencia",
+        "Evaluación de modelos"
+      ]
+    },
+    {
+      "tema": "Métodos numéricos para la simulación de sistemas",
+      "subtemas": [
+        "Errores asociados a la simulación"
+      ]
+    },
+    {
+      "tema": "Identificación de sistemas en el dominio del tiempo",
+      "subtemas": [
+        "Definiciones: curvas de reacción, sistemas autorregulados y no autorregulados",
+        "Modelos utilizados en la identificación: modelos integradores, modelos de primer orden más tiempo muerto, modelos de segundo orden más tiempo muerto sobreamortiguados, modelos de segundo orden más tiempo muerto subamortiguados",
+        "Métodos de identificación experimental: métodos de recta tangente, métodos de dos puntos, métodos de tres puntos, métodos por minimización de una función de error de predicción",
+        "Obtención de la curva de reacción de un sistema: consideraciones prácticas, caso particular, sistemas de múltiples entradas y múltiples salidas"
+      ]
+    },
+    {
+      "tema": "Introducción a las redes nueronales para el modelado de sistemas",
+      "subtemas": []
+    },
+    {
+      "tema": "Introducción a la lógica difusa para el modelado de sistemas",
+      "subtemas": []
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Analizarán y definirán los requisitos del sistema, estableciendo el mejor modelo que lo representa e identificando las herramientas de simulación."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Evaluarán distintos modelos y los compararán con el fin de determinar cuál es la mejor alternativa que negocie entre complejidad y error deseado."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Aplicarán herramientas computacionales para la solución del modelo."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "chaturvedi2017modeling",
+        "ogata2010modern",
+        "astrom2010feedback",
+        "ogata2001system",
+        "chapra2011applied"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "JGF0",
+        "LMS0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "MA2105",
+        "CM3207",
+        "EE0307"
+      ],
+      "despues": [
+        "EE0704",
+        "EE0707",
+        "EE0607"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE0504",
+      "nombre": ""
+    }
+  ]
+}

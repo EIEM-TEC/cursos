@@ -1,0 +1,192 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE0403",
+  "nombre": "Análisis de circuitos II",
+  "creditos": 3,
+  "ubicaciones": [
+    {
+      "plan": "TRC",
+      "area": "IEE",
+      "semestre": 4,
+      "fila": 3,
+      "modalidad": "obligatorio",
+      "horasTeoria": 4,
+      "horasPractica": 0,
+      "requisitos": [
+        "EE0303",
+        "EE0304"
+      ],
+      "correquisitos": [],
+      "saberes": [
+        {
+          "codSaber": [
+            "CEE"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 0,
+      "electivo": 0,
+      "asistencia": 0,
+      "suficiencia": 1,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Analizar los circuitos eléctricos en corriente alterna, permitiendo su implementación y optimización en diversas aplicaciones de la ingeniería electromecánica"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Identificar los fundamentos de los circuitos eléctricos en corriente alterna, incluyendo sus leyes y componentes principales"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Aplicar métodos de análisis y simulación para la solución de circuitos eléctricos en corriente alterna"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Evaluar circuitos en corriente alterna para su uso en diversas aplicaciones de sistemas electromecánicos"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Determinar el funcionamiento de circuitos en equipos y sistemas eléctricos en diversas aplicaciones para la identificación de su eficiencia y desempeño"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Corriente alterna",
+      "subtemas": [
+        "Parámetros de la onda alterna",
+        "Valor eficaz",
+        "Onda alterna sinusoidal",
+        "Impedancia y admitancia",
+        "Fasores",
+        "Métodos básicos de análisis de circuitos aplicados a CA",
+        "Métodos complejos de análisis de circuitos aplicados a CA"
+      ]
+    },
+    {
+      "tema": "Potencia Eléctrica",
+      "subtemas": [
+        "Potencia instantánea.",
+        "Potencias reactiva, aparente y real.",
+        "Concepto del Factor de potencia",
+        "Potencia compleja",
+        "Corrección del Factor de potencia"
+      ]
+    },
+    {
+      "tema": "Respuesta en frecuencia",
+      "subtemas": [
+        "Resonancia, serie y paralelo",
+        "Factor de calidad y ancho de banda",
+        "Frecuencia compleja, y su relación con circuitos eléctricos",
+        "Función de transferencia, raíces y representación en plano complejo",
+        "Diagramas de Bode, construcción y lectura",
+        "Filtros pasivos, definición y construcción",
+        "Análisis de circuitos RLC de primer y segundo orden usando la Transformada de Laplace en CA"
+      ]
+    },
+    {
+      "tema": "Series de Fourier",
+      "subtemas": [
+        "Motivación histórica, el problema de transferencia de calor que motivo a las series de Fourier",
+        "Definición",
+        "Series trigonométricas y exponenciales",
+        "Cálculo de series para una función periódica no sinusoidal",
+        "Simetría y cómo afecta el cálculo de las series de Fourier",
+        "Contenido armónico, cuándo es útil y cuándo es un problema",
+        "Distorsión armónica total THD, concepto",
+        "Cálculo de VRMS, IRMS, Potencias y THD en una fuente con contenido armónico",
+        "Efecto de filtros en señales con contenido armónico",
+        "Relación del THD con el valor efectivo y el factor de potencia desplazado (FPD) en redes a 60Hz"
+      ]
+    },
+    {
+      "tema": "Redes de dos puertos",
+      "subtemas": [
+        "Concepto",
+        "Aplicaciones",
+        "Tipos principales, impedancia, admitancia, híbrida y de transmisión",
+        "Modelado"
+      ]
+    },
+    {
+      "tema": "Sistemas monofásicos trifilar",
+      "subtemas": [
+        "Circuito monofásico de tres líneas, definición y análisis",
+        "Balance de carga",
+        "Corrección del factor de potencia"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán clases magistrales con material audiovisual y discusión en grupo sobre conceptos fundamentales de circuitos eléctricos monofásicos en corriente alterna."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Resolverán problemas; y validarán sus resultados utilizando simulaciones."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "hayt2023circuits",
+        "boylestad2022circuits",
+        "alexander2023circuits",
+        "dorf2011circuits"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "NVP0",
+        "OGC0",
+        "LAR0",
+        "GBG0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE0303",
+        "EE0305",
+        "MA1102"
+      ],
+      "despues": [
+        "EE0504",
+        "EE0702"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE0403",
+      "nombre": ""
+    }
+  ]
+}

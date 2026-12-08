@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-06",
+  "mode": "local, isolated builds; same faculty snapshot for both versions",
+  "starting_git_revision": "a747ea310062351bae3f6cf22fe004a39cfc9d67",
+  "original_sources": {
+    "cursos/cursos_atributo.csv": {
+      "sha256": "81bfa014975b53a7681d93f4a2cfee6054ae18a4ca980e1c079db35f7872bce8",
+      "rows": 1
+    },
+    "cursos/cursos_bibtex.csv": {
+      "sha256": "dfdd0602594d1bdd8d6dccc6c2d58b159cde896a3eb74856b727c36c63169f2c",
+      "rows": 81
+    },
+    "cursos/cursos_conten.csv": {
+      "sha256": "edca55b0987ccb305abd91f09c28e5ac87c25fa6544f676c14f7645959317616",
+      "rows": 81
+    },
+    "cursos/cursos_cursos.csv": {
+      "sha256": "91dee35291fc04e4a38b4475cac2e1d7bf9042e8f75433f35b3f03b06ab00ccb",
+      "rows": 81
+    },
+    "cursos/cursos_detalles.csv": {
+      "sha256": "b946c2914243df8b45971438d0291db26f58cc5cc5e2b94dba515253d08e0958",
+      "rows": 81
+    },
+    "cursos/cursos_equiv.csv": {
+      "sha256": "1bd40757cff659873ed32ac7b6a1405d008d4cb5a86d21db87a54b5650a6f9d2",
+      "rows": 139
+    },
+    "cursos/cursos_evalua.csv": {
+      "sha256": "aa6e2d81161ffb0885164c8f2076ed414869448a22a31582b226548af1391f0a",
+      "rows": 81
+    },
+    "cursos/cursos_malla.csv": {
+      "sha256": "c62f668244b5ee0e441745b57c55398e1eb526425f87d16f2c0f7a4954ba5c09",
+      "rows": 139
+    },
+    "cursos/cursos_metodo.csv": {
+      "sha256": "66131c49785dbba287c1ca003a8f97bd9312641b6dd0784a44adf2447dc03db0",
+      "rows": 342
+    },
+    "cursos/cursos_obj.csv": {
+      "sha256": "bdd0d80176ec62e27bbb95c3d792e8ead42c87bc72a30a7f593749222ff6f185",
+      "rows": 397
+    },
+    "cursos/cursos_profes.csv": {
+      "sha256": "fd8c177ec1347ab00a7955245b77e9d3767d9378dadb7d50d22e0c9a44910b30",
+      "rows": 81
+    },
+    "cursos/cursos_programas.csv": {
+      "sha256": "09d6efd4a95d760413aa08a5ddd9486f119a2398be2396e45f15a43a607c8c31",
+      "rows": 81
+    },
+    "cursos/cursos_rasgos.csv": {
+      "sha256": "0d3f4948a1ea0cdc44dba2ba29ffbe1545b544d093a9186cae48fba2d61347f3",
+      "rows": 105
+    },
+    "cursos/descri_evalua.csv": {
+      "sha256": "b0ce7cce1684fc4dd7ee2b939ba49e0c9502239cfe5b10fb3cc0ea024342539c",
+      "rows": 9
+    },
+    "cursos/descri_metodo.csv": {
+      "sha256": "2751f2cb603726c0e7c8b290557867eab6b57e734808b1e8a6d9ab435adca2a0",
+      "rows": 3
+    },
+    "cursos/tipos_evalua.csv": {
+      "sha256": "fa9be803d761b6acedf587795a10bcd7c749b710792e82b46d8e346af79a726a",
+      "rows": 25
+    },
+    "saberes/rasgos.csv": {
+      "sha256": "e8080ac1c3c7a3b681afc4bdc50e99ae715b5f8d051bb1628def435c5f9a1108",
+      "rows": 34
+    },
+    "saberes/saberes.csv": {
+      "sha256": "4ea9b07bd99e72261dac9750c1d91909a8ff53054bcbf8b9156558af5c41f0f5",
+      "rows": 51
+    }
+  },
+  "comparison_rules": [
+    "All table fields and rows retained, including duplicate records and original within-course order.",
+    "Course content outline compared by depth and text; blank lines and surrounding whitespace normalized.",
+    "Numeric percentage formatting compared by value (0 and 0.0 equivalent).",
+    "The empty unnamed trailing column in cursos_equiv.csv contained only nulls and was omitted."
+  ],
+  "faculty_sources": {
+    "https://raw.githubusercontent.com/EIEM-TEC/profes/refs/heads/main/00_datos.csv": {
+      "sha256": "93d2cae4a2a76f0b4280116a6ba035226affd9cf808971cc6ca84ec2794521d3"
+    },
+    "https://raw.githubusercontent.com/EIEM-TEC/profes/refs/heads/main/01_grados.csv": {
+      "sha256": "8569a791b2388ef15b27b2e19181b8535d14f30bd13b3109623eae9194143fe0"
+    }
+  },
+  "markdown": {
+    "course_count": 81,
+    "parts_per_course": 2,
+    "identical": true,
+    "original_content_sha256": "4a56cceb9c1d680aeedba45c30c4ba90501c2716f5805ba0f7c7c3a1f243830a"
+  },
+  "program_pdf": {
+    "course_id": "IEE0305",
+    "pages": 7,
+    "text_identical": true,
+    "render_identical_at_scale_1000": true,
+    "page_png_sha256": [
+      "32a1e29a6d0f420bb1b21eb3b2fe4d0291ba8d0d45afb3c42e119c165009edb1",
+      "2e593b2a34b1f0343749f3ba08b94534549015b59372ffd3eb2ae922e00c2136",
+      "170d917405df9321aa94b50586e8ef5222ce6974c6692401d7ce801cc58675c2",
+      "015563e70b62262ead14f2d6aef46a22f3bbdc39d181ffd85f35fe57c9ba1853",
+      "6f5604301ed5685d752694dc2af29f5ea1b7c2552b4036bad6301d0341b4caee",
+      "62a49b1079230782ae42eba0dcbfd5d5fd84bd054d144128328ff7732ec2c4e1",
+      "03a572629b671977aa46ae19007140026ff9bcc62e86188bb2fc43eda2f2a04e"
+    ]
+  },
+  "other_pdfs": {
+    "mallas/malla.pdf": {
+      "pages": 4,
+      "text_identical": true,
+      "render_identical_at_scale_700": true,
+      "page_png_sha256": [
+        "434379183a0b729b3621cc53682928942a2a81562372e579b1307bf4125b39bc",
+        "8e39a42c53dc18acdaa447671cfec892cf8b6535f506da2d61b6cbcb19247d71",
+        "e831a4532c7433cf9585092f47171390b02124b1e729fecd92fd097f8af645ba",
+        "7bcc850149417bd6f39f30d78dc31992c04e5427e07bb0f395bb8ed3b3095abd"
+      ]
+    },
+    "mallas/mallaAER.pdf": {
+      "pages": 1,
+      "text_identical": true,
+      "render_identical_at_scale_700": true,
+      "page_png_sha256": [
+        "e831a4532c7433cf9585092f47171390b02124b1e729fecd92fd097f8af645ba"
+      ]
+    },
+    "mallas/mallaCIB.pdf": {
+      "pages": 1,
+      "text_identical": true,
+      "render_identical_at_scale_700": true,
+      "page_png_sha256": [
+        "7bcc850149417bd6f39f30d78dc31992c04e5427e07bb0f395bb8ed3b3095abd"
+      ]
+    },
+    "mallas/mallaINS.pdf": {
+      "pages": 1,
+      "text_identical": true,
+      "render_identical_at_scale_700": true,
+      "page_png_sha256": [
+        "8e39a42c53dc18acdaa447671cfec892cf8b6535f506da2d61b6cbcb19247d71"
+      ]
+    },
+    "mallas/mallaTRC.pdf": {
+      "pages": 1,
+      "text_identical": true,
+      "render_identical_at_scale_700": true,
+      "page_png_sha256": [
+        "434379183a0b729b3621cc53682928942a2a81562372e579b1307bf4125b39bc"
+      ]
+    },
+    "graficos/AER.pdf": {
+      "pages": 1,
+      "text_identical": true,
+      "render_identical_at_scale_700": true,
+      "page_png_sha256": [
+        "073b2ff7a1bfce2cca840c19e332759493f1904fda92e40d3707c82e9a611b50"
+      ]
+    },
+    "graficos/ENF.pdf": {
+      "pages": 1,
+      "text_identical": true,
+      "render_identical_at_scale_700": true,
+      "page_png_sha256": [
+        "0f0805875333e7ad47031a6ff2b0fd32b3e7ae3d9126ab9b200fcf3f8482005f"
+      ]
+    },
+    "graficos/INS.pdf": {
+      "pages": 1,
+      "text_identical": true,
+      "render_identical_at_scale_700": true,
+      "page_png_sha256": [
+        "25efa7e5f2d486475583acfdb27a8d9d5ce4f4f766cbcb25a11bb04b05ff02e5"
+      ]
+    },
+    "graficos/porcTRC.pdf": {
+      "pages": 1,
+      "text_identical": true,
+      "render_identical_at_scale_700": true,
+      "page_png_sha256": [
+        "c85e18daf153179494297e46300c22cad95c2a93979c95a63f68bcfe79ae4195"
+      ]
+    },
+    "graficos/SCF.pdf": {
+      "pages": 1,
+      "text_identical": true,
+      "render_identical_at_scale_700": true,
+      "page_png_sha256": [
+        "350500c83727a247629e21fbc47ff24603fa63c0b13d558c8ab75082eade565b"
+      ]
+    },
+    "graficos/TRC.pdf": {
+      "pages": 1,
+      "text_identical": true,
+      "render_identical_at_scale_700": true,
+      "page_png_sha256": [
+        "8d6183d762abb53ab426b10da4bbb6c277c31344c6b0238e7b48bf79dd35ed27"
+      ]
+    }
+  },
+  "byte_identical_csv_products": [
+    "mallas/areas.csv",
+    "mallas/datos_malla.csv",
+    "tablas/plan_de_estudios.csv",
+    "tablas/tabla_rasgos.csv",
+    "tablas/cursos_id.csv",
+    "tablas/tabla_profes.csv"
+  ],
+  "compatibility_fix": "proc_rasgos.py converts the unique codRasgo series to NumPy before reshape; the old and new builds were both compared with this same fix.",
+  "publication": "not published; existing repository PDF outputs left intact",
+  "curriculum_approval": "No curricular content change or institutional approval asserted."
+}

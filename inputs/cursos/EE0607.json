@@ -1,0 +1,218 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE0607",
+  "nombre": "Mecánica de fluidos",
+  "creditos": 3,
+  "ubicaciones": [
+    {
+      "plan": "TRC",
+      "area": "IMM",
+      "semestre": 6,
+      "fila": 7,
+      "modalidad": "obligatorio",
+      "horasTeoria": 4,
+      "horasPractica": 0,
+      "requisitos": [
+        "EE0504",
+        "MA2105"
+      ],
+      "correquisitos": [
+        "CM4108"
+      ],
+      "saberes": [
+        {
+          "codSaber": [
+            "MSF"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 0,
+      "electivo": 0,
+      "asistencia": 0,
+      "suficiencia": 1,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Analizar sistemas de transporte de fluidos aplicando sus propiedades, el comportamiento estático y dinámico, y las ecuaciones fundamentales que rigen su movimiento"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Conocer las ecuaciones que gobiernan el movimiento de los fluidos, con énfasis en las ecuaciones de Navier-Stokes y las simplificaciones necesarias para su aplicación en distintos contextos"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Analizar las propiedades de los fluidos y su relación con el comportamiento de sistemas hidráulicos y neumáticos"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Aplicar los principios fundamentales de la estática y dinámica de fluidos en la solución de problemas de ingeniería"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Evaluar la pérdida de energía en sistemas de flujo, diseñando sistemas de transporte de fluidos eficientes"
+    },
+    {
+      "consecutivo": 5,
+      "objetivo": "Implementar herramientas computacionales y metodologías experimentales en el análisis de sistemas de flujo de fluidos"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Fluidos y sus propiedades",
+      "subtemas": [
+        "Definición de fluido",
+        "Propiedades físicas: densidad, viscosidad, presión, temperatura",
+        "Clasificación de los fluidos (ideales, reales, compresibles e incompresibles)"
+      ]
+    },
+    {
+      "tema": "Estática de fluidos",
+      "subtemas": [
+        "Presión en un fluido en reposo",
+        "Principio de Pascal y principio de Arquímedes",
+        "Manometría y medición de presión",
+        "Equilibrio de cuerpos sumergidos y flotación"
+      ]
+    },
+    {
+      "tema": "Cinemática de fluidos (fluidos en movimiento)",
+      "subtemas": [
+        "Descripción del movimiento de los fluidos",
+        "Líneas de corriente, trayectoria y líneas de emisión",
+        "Régimen de flujo: laminar y turbulento",
+        "Ecuación de continuidad"
+      ]
+    },
+    {
+      "tema": "Dinámica de fluidos (principios de energía)",
+      "subtemas": [
+        "Ecuaciones que gobiernan el movimiento de los fluidos: Navier-Stokes, sus supuestos y simplificaciones comunes",
+        "Principio de Bernoulli y su aplicación",
+        "Ecuación general de la energía",
+        "Flujo potencial y circulación",
+        "Concepto de esfuerzo cortante en flujo"
+      ]
+    },
+    {
+      "tema": "Flujo en tuberías",
+      "subtemas": [
+        "Análisis del flujo interno",
+        "Tipos de flujo en tuberías",
+        "Ecuación de Darcy-Weisbach",
+        "Medición de flujo en tuberías"
+      ]
+    },
+    {
+      "tema": "Pérdidas de energía debido a la fricción",
+      "subtemas": [
+        "Pérdidas primarias y secundarias",
+        "Factores que afectan la fricción",
+        "Diagramas de Moody",
+        "Cálculo de pérdidas de carga"
+      ]
+    },
+    {
+      "tema": "Sistemas de tuberías",
+      "subtemas": [
+        "Redes de tuberías",
+        "Bombeo y selección de bombas",
+        "Golpe de ariete y su control",
+        "Aplicaciones en sistemas industriales"
+      ]
+    },
+    {
+      "tema": "Análisis computacional de fluidos",
+      "subtemas": [
+        "Introducción a la dinámica de fluidos computacional (CFD)",
+        "Modelado y simulación de flujos",
+        "Métodos numéricos en mecánica de fluidos",
+        "Aplicaciones en ingeniería"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán clases magistrales con material audiovisual y discusión en grupo sobre conceptos de mecánica de fluidos."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Analizarán los requisitos del sistema de flujo."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Evaluarán distintas configuraciones de sistemas hidráulicos."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Implementarán herramientas computacionales para la simulación de flujos de fluidos."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "cengel2018mecanica",
+        "mott2015mecanica",
+        "chanson2002hidraulica",
+        "crowe2002mecanica",
+        "king1996handbook",
+        "mataix1970mecanica",
+        "munson2004fundamentos",
+        "potter1998mecanica",
+        "sotelo1974hidraulica",
+        "streeter2000mecanica",
+        "white2008mecanica"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "REH0",
+        "GRN0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "MA2105",
+        "EE0504",
+        "EE0407"
+      ],
+      "despues": [
+        "EE0707",
+        "EE4807",
+        "EE4903"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE0607",
+      "nombre": ""
+    }
+  ]
+}

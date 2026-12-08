@@ -1,0 +1,215 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE0609",
+  "nombre": "Dibujo industrial",
+  "creditos": 3,
+  "ubicaciones": [
+    {
+      "plan": "TRC",
+      "area": "CYD",
+      "semestre": 6,
+      "fila": 9,
+      "modalidad": "obligatorio",
+      "horasTeoria": 4,
+      "horasPractica": 0,
+      "requisitos": [
+        "EE0508"
+      ],
+      "correquisitos": [],
+      "saberes": [
+        {
+          "codSaber": [
+            "DPI"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 2,
+      "electivo": 0,
+      "asistencia": 0,
+      "suficiencia": 0,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Aplicar de manera efectiva los fundamentos, normas y herramientas del dibujo técnico para la elaboración e interpretación de planos constructivos de piezas, conjuntos mecánicos y sistemas electromecánicos de forma clara y precisa, tanto en español como en inglés"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Comprender los principios teóricos del dibujo técnico aplicados a vistas auxiliares, cortes, secciones y conjuntos mecánicos, esenciales para la representación gráfica precisa de componentes mecánicos y máquinas"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Implementar las normas de tolerancias geométricas y dimensionales, rugosidades y acabados superficiales, así como de elementos estandarizados, garantizando una representación gráfica adecuada de componentes mecánicos y máquinas"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Utilizar las normativas de dibujo para sistemas electromecánicos en la representación y especificación precisa de instalaciones electromecánicas, tanto de sistemas eléctricos, de transporte de fluidos y mecánico-sanitarios"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Emplear herramientas computacionales de manera integral, para la lectura, diseño y edición de planos técnicos de ingeniería, abarcando tanto máquinas como instalaciones electromecánicas"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Introducción al dibujo industrial",
+      "subtemas": [
+        "Ramas del dibujo industrial",
+        "El dibujo en el contexto de la ingeniería electromecánica"
+      ]
+    },
+    {
+      "tema": "Cortes y secciones",
+      "subtemas": [
+        "Concepto de cortes y secciones",
+        "Achurado",
+        "Tipos de cortes",
+        "Tipos de secciones"
+      ]
+    },
+    {
+      "tema": "Vistas auxiliares",
+      "subtemas": [
+        "Concepto de vistas auxiliares",
+        "Tipos de vistas auxiliares",
+        "Ubicación de las vistas auxiliares",
+        "Elementos desplazados"
+      ]
+    },
+    {
+      "tema": "Ajustes y tolerancias mecánicos",
+      "subtemas": [
+        "Ajustes mecánicos",
+        "Tolerancias de dimensión",
+        "Tolerancias geométricas de forma y posición"
+      ]
+    },
+    {
+      "tema": "Rugosidad y acabados superficiales de piezas mecánicas",
+      "subtemas": [
+        "Parámetros relacionados con la rugosidad",
+        "Criterio para la selección de la rugosidad",
+        "Representación de la rugosidad",
+        "Acabados superficiales"
+      ]
+    },
+    {
+      "tema": "Uniones mecánicas",
+      "subtemas": [
+        "Uniones roscadas",
+        "Uniones remachadas",
+        "Uniones soldadas",
+        "Lengüetas, chavetas y pasadores",
+        "Unión por pegadura (adhesivos)"
+      ]
+    },
+    {
+      "tema": "Conjuntos mecánicos",
+      "subtemas": [
+        "Representación de elementos mecánicos estandarizados",
+        "Representación de bujes y rodamientos",
+        "Representación de elementos para la transmisión de torque",
+        "Especificación de conjuntos mecánicos",
+        "Planos de fabricación"
+      ]
+    },
+    {
+      "tema": "Instalaciones electromecánicas",
+      "subtemas": [
+        "Instalaciones eléctricas",
+        "Instalaciones de transporte y almacenamiento de fluidos",
+        "Instalaciones mecánico-sanitarias",
+        "Instalaciones de climatización (HVAC: Heating, Ventilation, and Air Conditioning)"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán instrucción sobre los fundamentos del dibujo técnico para aplicaciones industriales en ingeniería electromecánica."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Desarrollarán prácticas guiadas dentro de la clase para poner en práctica los conceptos teóricos aprendidos."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Realizarán proyectos fuera de clase para desarrollar habilidades técnicas en el contexto del dibujo técnico normado."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Validarán planos contra estándares y normas establecidas."
+    },
+    {
+      "consecutivo": 5,
+      "metodologia": "Recopilarán planos utilizados en la industria para su respectiva interpretación y valoración de su calidad gráfica y técnica."
+    },
+    {
+      "consecutivo": 6,
+      "metodologia": "Utilizarán herramientas CAD para modelar y representar gráficamente componentes mecánicos, máquinas e instalaciones electromecánicas, con el propósito de generar planos técnicos detallados que cumplan con las normas de dibujo establecidas."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 2
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "giesecke2012dibujo",
+        "sorby2020dibujo",
+        "bogoliubov1985dibujo",
+        "bogoliubov1985practicas",
+        "perez1998expresion"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "LSM0",
+        "FBG0",
+        "JRG0",
+        "VJH0",
+        "HJQ0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE0107",
+        "EE0507",
+        "EE0508"
+      ],
+      "despues": [
+        "EE0706",
+        "EE0806",
+        "EE8906"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE0609",
+      "nombre": ""
+    }
+  ]
+}

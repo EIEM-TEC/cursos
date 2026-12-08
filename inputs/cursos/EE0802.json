@@ -1,0 +1,247 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE0802",
+  "nombre": "Máquinas eléctricas II",
+  "creditos": 3,
+  "ubicaciones": [
+    {
+      "plan": "TRC",
+      "area": "IEE",
+      "semestre": 8,
+      "fila": 2,
+      "modalidad": "obligatorio",
+      "horasTeoria": 4,
+      "horasPractica": 0,
+      "requisitos": [
+        "EE0702",
+        "EE0703"
+      ],
+      "correquisitos": [],
+      "saberes": [
+        {
+          "codSaber": [
+            "MEE"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 0,
+      "electivo": 0,
+      "asistencia": 0,
+      "suficiencia": 1,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Evaluar el comportamiento de las máquinas eléctricas sincrónicas y de corriente directa para la comprensión de su funcionamiento, diseño y aplicaciones en sistemas eléctricos y de accionamiento"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Analizar los principios de operación de las máquinas eléctricas sincrónicas y de corriente directa, comprendiendo su funcionamiento y modelado matemático"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Aplicar métodos de análisis para la interpretación de las curvas características, circuitos equivalentes y parámetros clave en máquinas eléctricas sincrónicas y de corriente directa"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Seleccionar máquinas eléctricas sincrónicas y de corriente directa para aplicaciones específicas en la industria y sistemas de generación, transmisión y distribución de energía"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Alternador sincrónico",
+      "subtemas": [
+        "Principio de funcionamiento",
+        "Construcción de las partes principales",
+        "Tipos de rotor",
+        "Sistemas de control de máquinas sincrónicas",
+        "Excitación de alternadores (con escobillas, sin escobillas)",
+        "Principios de funcionamiento y curva de magnetización",
+        "Modelo en régimen permanente y diagramas fasoriales",
+        "Ecuaciones para modelado",
+        "Inductancias propias de la máquina sincrónica",
+        "Transformación de Park",
+        "Diagramas fasoriales",
+        "Ecuaciones de potencia activa y reactiva",
+        "Límites de estabilidad",
+        "Sistema pu de la máquina sincrónica",
+        "Alternador en funcionamiento aislado",
+        "Regulación de tensión y factor de potencia",
+        "Saturación de la máquina sincrónica",
+        "Características de saturación de circuito abierto",
+        "Características de saturación del entrehierro y cortocircuito",
+        "Pérdidas eléctricas, mecánicas, magnéticas y eficiencia",
+        "Modelado de saturación en sistemas de potencia (S10 y S12)",
+        "Curva de capacidad de la máquina",
+        "Generadores operando en paralelo de forma aislada",
+        "Generador en funcionamiento en una red de potencia infinita",
+        "Análisis de generadores considerando: efecto del gobernador y efecto de la excitación",
+        "Operación del generador conectada a una barra infinita"
+      ]
+    },
+    {
+      "tema": "Motor Sincrónico",
+      "subtemas": [
+        "Principio de funcionamiento",
+        "Modelo en régimen permanente y diagramas fasoriales",
+        "Par desarrollado",
+        "Curvas V y control del factor de potencia",
+        "Pérdidas eléctricas, mecánicas, magnéticas y eficiencia",
+        "Datos de placa",
+        "Condensador sincrónico"
+      ]
+    },
+    {
+      "tema": "Máquinas de corriente directa",
+      "subtemas": [
+        "Principio de funcionamiento",
+        "Partes constructivas (estator, rotor, colector, escobillas, etc)",
+        "Modelo matemático de flujos y corrientes de devanados",
+        "Tensión inducida en una espira giratoria",
+        "Par inducido por una espira giratoria",
+        "El proceso de conmutación",
+        "Problemas de conmutación",
+        "Desplazamiento de escobillas, interpolos y devanados de compensación"
+      ]
+    },
+    {
+      "tema": "Generador de corriente directa",
+      "subtemas": [
+        "Construcción",
+        "Principio de funcionamiento",
+        "Generación en una espira",
+        "Generación en una armadura",
+        "Conmutación",
+        "Reacción de armadura",
+        "Métodos para disminuir la reacción de armadura",
+        "Desplazamiento de escobillas",
+        "Polos de conmutación",
+        "Bobinados de compensación",
+        "Método de excitación de campo",
+        "Generador excitación independiente",
+        "Características",
+        "Generador auto excitadas",
+        "Conexión shunt",
+        "Conexión serie",
+        "Conexión compuesto-acumulativa",
+        "Conexión compuesto-diferencial",
+        "Eficiencia",
+        "Datos de placa",
+        "Escobillas"
+      ]
+    },
+    {
+      "tema": "Motores de corriente directa",
+      "subtemas": [
+        "Principio de funcionamiento",
+        "Producción de par y circuito equivalente",
+        "Motor excitación independiente",
+        "Motor excitación paralela (Shunt)",
+        "Motor excitación serie",
+        "Motor excitación compuesta acumulativa",
+        "Motor excitación compuesta diferencial",
+        "Eficiencia",
+        "Control de velocidad",
+        "Datos de placa"
+      ]
+    },
+    {
+      "tema": "Maquinas eléctricas especiales",
+      "subtemas": [
+        "Motor universal",
+        "Servomotores",
+        "Motor a pasos",
+        "Motores lineales"
+      ]
+    },
+    {
+      "tema": "Fundamentos y convertidores de electrónica de potencia",
+      "subtemas": [
+        "Introducción a la electrónica de potencia y su importancia en la conversión de energía",
+        "Principio de funcionamiento y aplicaciones de variadores de velocidad",
+        "Convertidores AC/DC (rectificadores): funcionamiento, tipos y aplicaciones",
+        "Convertidores DC/DC (choppers): clasificación, regulación de tensión y aplicaciones"
+      ]
+    },
+    {
+      "tema": "Convertidores avanzados y aplicaciones",
+      "subtemas": [
+        "Convertidores DC/AC (inversores): tipos, control y aplicaciones en energías renovables",
+        "Convertidores AC/AC: cicloconvertidores y reguladores de tensión",
+        "Selección y análisis de dispositivos de conmutación en convertidores de potencia",
+        "Aplicaciones prácticas y tendencias en electrónica de potencia"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán clases magistrales con material audiovisual y discusión en grupo sobre conceptos de máquinas eléctricas."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Resolverán problemas; y validarán sus resultados utilizando simulaciones."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "liwschitz1981maquinas",
+        "chapman2012maquinas",
+        "kosow2021maquinas",
+        "wildi2007maquinas",
+        "fraile2016maquinas",
+        "fitzgerald1975maquinas"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "OGC0",
+        "GBG0",
+        "GGR0",
+        "NVP0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE0702",
+        "EE0703"
+      ],
+      "despues": [
+        "EE4801",
+        "EE4901"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE0802",
+      "nombre": ""
+    }
+  ]
+}

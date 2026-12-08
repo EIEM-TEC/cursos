@@ -1,0 +1,184 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE0303",
+  "nombre": "Análisis de circuitos I",
+  "creditos": 3,
+  "ubicaciones": [
+    {
+      "plan": "TRC",
+      "area": "IEE",
+      "semestre": 3,
+      "fila": 3,
+      "modalidad": "obligatorio",
+      "horasTeoria": 4,
+      "horasPractica": 0,
+      "requisitos": [
+        "FI1102",
+        "FI1202"
+      ],
+      "correquisitos": [],
+      "saberes": [
+        {
+          "codSaber": [
+            "CEE"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 0,
+      "electivo": 0,
+      "asistencia": 0,
+      "suficiencia": 1,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Analizar  los circuitos eléctricos en corriente directa, mediante métodos y teoremas, permitiendo su implementación y optimización en diversas aplicaciones de la ingeniería electromecánica"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Comprender la teoría de los circuitos eléctricos en corriente directa, incluyendo sus leyes y componentes principales"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Aplicar métodos de análisis y simulación para la solución de circuitos eléctricos en corriente directa"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Evaluar circuitos en corriente directa para su uso en diversas aplicaciones de sistemas electromecánico"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Conceptos y definiciones",
+      "subtemas": [
+        "Bandas de energía",
+        "Carga eléctrica",
+        "Corriente",
+        "Voltaje",
+        "Resistencia eléctrica",
+        "Ley de Ohm",
+        "Potencia eléctrica",
+        "Energía",
+        "Elementos activos y pasivos",
+        "Corto circuito y circuito abierto",
+        "Fuentes dependientes e independientes"
+      ]
+    },
+    {
+      "tema": "Análisis de circuitos básicos",
+      "subtemas": [
+        "Leyes de Kirchhoff",
+        "Elementos y circuitos en serie",
+        "Divisor de voltaje",
+        "Elementos y circuitos en paralelo",
+        "Divisor de corriente",
+        "Fuentes reales"
+      ]
+    },
+    {
+      "tema": "Técnicas para el análisis de circuitos complejos",
+      "subtemas": [
+        "Análisis de mallas y supermallas",
+        "Análisis de nodos y supernodos",
+        "Superposición",
+        "Conversión de fuentes",
+        "Teoremas de Thévenin y Norton",
+        "Teorema de máxima transferencia de potencia",
+        "Conversión de delta-estrella y estrella-delta",
+        "Circuitos Puente (H, Wheatstone, celda de carga)"
+      ]
+    },
+    {
+      "tema": "Bobinas y condensadores",
+      "subtemas": [
+        "Definición de elementos reactivos, inductivos y capacitivos",
+        "Fundamentos de condensadores y bobinas",
+        "Arreglo de elementos en serie y paralelo",
+        "Respuesta natural y forzada",
+        "La función de singularidad",
+        "Circuitos de primer orden RL y RC",
+        "Circuitos de segundo orden RLC en serie y paralelo"
+      ]
+    },
+    {
+      "tema": "Fundamentos de la transformada de Laplace",
+      "subtemas": [
+        "Definición de la transformada directa e inversa de Laplace",
+        "Solución de ecuaciones diferenciales con la transformada de Laplace",
+        "Propiedades de la transformada directa e inversa de Laplace",
+        "Definición de elementos en el dominio “s”",
+        "Análisis de circuitos RLC en estado transitorio y estable"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán clases magistrales con material audiovisual y discusión en grupo sobre conceptos fundamentales de circuitos eléctricos en corriente directa, abarcando tanto el comportamiento en estado estacionario como el análisis de las respuestas transitorias."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Resolverán problemas; y validarán sus resultados utilizando simulaciones."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "hayt2023circuits",
+        "boylestad2022circuits",
+        "alexander2023circuits",
+        "dorf2011circuits"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "LAR0",
+        "NVP0",
+        "OGC0",
+        "GBG0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "MA1102",
+        "FI1102"
+      ],
+      "despues": [
+        "EE0403",
+        "EE0305",
+        "EE0405"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE0303",
+      "nombre": ""
+    }
+  ]
+}

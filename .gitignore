@@ -1,0 +1,13 @@
+__pycache__/
+outputs/csv/
+
+# Temporary program build files; final PDF/Markdown remain tracked.
+/outputs/programas/*.aux
+/outputs/programas/*.bbl
+/outputs/programas/*.bcf
+/outputs/programas/*.blg
+/outputs/programas/*.log
+/outputs/programas/*.run.xml
+/outputs/programas/*.tex
+/outputs/programas/*.out
+/outputs/programas/*.toc

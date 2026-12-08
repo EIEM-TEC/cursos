@@ -1,0 +1,201 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE0704",
+  "nombre": "Control automático",
+  "creditos": 3,
+  "ubicaciones": [
+    {
+      "plan": "TRC",
+      "area": "AUT",
+      "semestre": 7,
+      "fila": 4,
+      "modalidad": "obligatorio",
+      "horasTeoria": 4,
+      "horasPractica": 0,
+      "requisitos": [
+        "EE0503",
+        "EE0504"
+      ],
+      "correquisitos": [],
+      "saberes": [
+        {
+          "codSaber": [
+            "SCA"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 0,
+      "electivo": 0,
+      "asistencia": 0,
+      "suficiencia": 1,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Diseñar e implementar sistemas de control automático en sistemas electromecánicos integrando modelado y simulación"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Comprender el concepto de sistema de control, el de lazo de control realimentado y definir la función de sus componentes"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Analizar el control por realimentación frente al control en bucle abierto y las acciones básicas de control por realimentación"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Aplicar métodos en el dominio de la frecuencia de análisis y síntesis de controladores de sistemas realimentados"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Sintonizar sistemas de control discretos en autómatas programables"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Introducción a los sistemas de control",
+      "subtemas": [
+        "Conceptos básicos: Lazo abierto, Lazo cerrado, Realimentación, Estabilidad",
+        "Objetivos: Análisis de sistemas y Diseño de controladores",
+        "Ejemplos de sistemas de control",
+        "Definición de dominios de frecuencia y tiempo"
+      ]
+    },
+    {
+      "tema": "Análisis de sistemas en el dominio temporal",
+      "subtemas": [
+        "Entradas del sistema",
+        "Sistemas de primer orden",
+        "Sistemas de segundo orden",
+        "Sistemas de orden superior",
+        "Tipo de sistemas",
+        "Estabilidad",
+        "Diseño de controladores en el dominio temporal",
+        "Diseño de controladores mediante el lugar de raíces",
+        "Compensación de adelanto",
+        "Compensación de retraso",
+        "Compensación de retraso-adelanto"
+      ]
+    },
+    {
+      "tema": "Análisis de sistemas en el dominio de la frecuencia",
+      "subtemas": [
+        "Representación de Funciones de Transferencia en el Dominio de la frecuencia",
+        "Diagrama de Bode",
+        "Diagrama Polar",
+        "Lugar de las raíces",
+        "Criterio de Estabilidad de Nyquist",
+        "Estabilidad Relativa: márgenes de fase y de ganancia",
+        "Especificaciones en frecuencia de los sistemas: ancho de banda, resonancia",
+        "Sistemas de segundo orden Relación respuesta temporal y en frecuencia",
+        "Respuesta en frecuencia en Lazo Cerrado Diagrama de Nichols",
+        "Determinación Experimental de Funciones de Transferencia: método, casos especiales, consideraciones prácticas"
+      ]
+    },
+    {
+      "tema": "El controlador PID",
+      "subtemas": [
+        "Estructura del controlador: Elementos básicos, propiedades y diferentes representaciones",
+        "Controlador Proporcional, definición, usos y propiedades",
+        "Controlador Integral, definición, usos y propiedades",
+        "Controlador Derivativo, definición, usos y propiedades",
+        "Controladores PI, PD, PID, definición, usos y propiedades",
+        "Implementación Digital",
+        "Forma incremental",
+        "Errores de cuantización",
+        "Utilización del PID",
+        "PIDs comerciales",
+        "Métodos de sintonía experimentales y analíticos"
+      ]
+    },
+    {
+      "tema": "Análisis y diseño de sistemas de control  en el espacio de estados",
+      "subtemas": [
+        "Representaciòn en espacion de estado",
+        "Transformación de modelos",
+        "Controlabilidad y Observabilidad",
+        "Diseño de controladores en espacio de estados",
+        "Diseño de servo sistemas en espacio de estados",
+        "Observadores de estado",
+        "Diseño de reguladores y controladores con observadores"
+      ]
+    },
+    {
+      "tema": "Implementación real de los sistemas de control",
+      "subtemas": [
+        "Control Analógico: circuitos electrónicos de control, filtrado analógico de ruido",
+        "Transformada z",
+        "Control Digital: estructura, discretización del controlador, periodo de muestreo, aliasing, filtrado digital del ruido",
+        "Diseño de sistemas de control en tiempo discreto con métodos convencionales"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán clases magistrales con material audiovisual y discusión en grupo sobre conceptos de control automático."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Desarrollarán sistemas de control automático en tiempo continuo o discreto"
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "nise2015control",
+        "ogata2010modern",
+        "ogata2002sistemas",
+        "golnaraghi2009automatic",
+        "wilkie2002introductory"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "JGF0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "MA2105",
+        "EE0504"
+      ],
+      "despues": [
+        "EE0705",
+        "EE8906",
+        "EE8907"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE0704",
+      "nombre": ""
+    }
+  ]
+}

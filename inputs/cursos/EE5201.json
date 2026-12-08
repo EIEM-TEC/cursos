@@ -1,0 +1,201 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE5201",
+  "nombre": "Sistemas de puesta a tierra",
+  "creditos": 3,
+  "ubicaciones": [
+    {
+      "plan": "INS",
+      "area": "INS",
+      "semestre": 12,
+      "fila": 1,
+      "modalidad": "opcion_electiva",
+      "horasTeoria": 4,
+      "horasPractica": 0,
+      "requisitos": [
+        "EE4806"
+      ],
+      "correquisitos": [],
+      "saberes": []
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 0,
+      "electivo": 1,
+      "asistencia": 0,
+      "suficiencia": 1,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Diseñar sistemas de puesta a tierra eficientes y seguros, aplicando normativas internacionales, metodologías de cálculo y criterios técnicos para garantizar su correcto funcionamiento en instalaciones eléctricas"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Aplicar conceptos, normativas y requisitos técnicos para la puesta a tierra en sistemas eléctricos"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Determinar la resistividad del terreno mediante métodos normados, interpretando los resultados para su aplicación en el diseño de sistemas de puesta a tierra"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Diseñar electrodos de puesta a tierra conforme a normativas internacionales, considerando factores como tensiones generadas, sustitución de terreno y protección contra corrosión"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Evaluar la integridad y desempeño de los sistemas de puesta a tierra mediante pruebas técnicas, procedimientos adecuados y planes de mantenimiento preventivo"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Introducción a los sistemas de Protección y Puesta a Tierra",
+      "subtemas": [
+        "Importancia de los sistemas de protección de puesta a tierra",
+        "Aspectos de Seguridad Eléctrica"
+      ]
+    },
+    {
+      "tema": "Conceptos básicos y base normativa",
+      "subtemas": [
+        "NEC, IEEE 142, IEEE 1100, IEEE 80",
+        "Electrodos de puesta a tierra permitidos, características mínimas exigidas",
+        "Cálculo del conductor según corriente de cortocircuito",
+        "Corriente tolerable y valores máximos de tensión que soporta el ser humano"
+      ]
+    },
+    {
+      "tema": "Resistividad",
+      "subtemas": [
+        "Medición de resistividad, método Wenner",
+        "Interpretación de resistividad aparente, uso de Carta Maestra según IEEE Std 80 y programas de cómputo"
+      ]
+    },
+    {
+      "tema": "Diseño de electrodos de puesta a tierra",
+      "subtemas": [
+        "Ecuaciones empíricas IEEE 142, IEEE 80",
+        "Tensiones generadas producto de la corriente de cortocircuito conducida por tierra (GPR, Tensiones de Toque y Paso, Tensión Transferida)",
+        "Diseño de Mallas de puesta a tierra, IEEE 80, Elemento Finito",
+        "Sustitución de terreno",
+        "Corrosión, protección catódica"
+      ]
+    },
+    {
+      "tema": "Pruebas realizadas a los Electrodos de Puesta a Tierra",
+      "subtemas": [
+        "Resistencia",
+        "Integridad",
+        "Tensiones de toque y paso",
+        "Ubicación de Conductore",
+        "Equipos, procedimientos, protocolos"
+      ]
+    },
+    {
+      "tema": "Puesta a tierra de Equipos",
+      "subtemas": [
+        "Tierra Aislada",
+        "Equipo Sensible",
+        "Equipo de Telecomunicaciones"
+      ]
+    },
+    {
+      "tema": "Mantenimiento",
+      "subtemas": [
+        "Valoración de sistemas construidos",
+        "Plan de Mantenimiento de sistemas de puesta a tierra",
+        "Errores frecuentes",
+        "Casos de estudio"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán clases magistrales con material audiovisual y discusión en grupo sobre conceptos de sistemas de puesta a tierra."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Revisarán normativas NEC, IEEE 142, IEEE 1100 e IEEE 80 para el diseño de puesta a tierra."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Medirán la resistividad del suelo con el método Wenner e interpretará los resultados con la Carta Maestra IEEE Std 80."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Diseñarán electrodos de puesta a tierra aplicando IEEE 142 e IEEE 80, considerando tensiones generadas y protección contra corrosión."
+    },
+    {
+      "consecutivo": 5,
+      "metodologia": "Realizarán pruebas de resistencia, integridad y tensiones de toque y paso para evaluar el sistema."
+    },
+    {
+      "consecutivo": 6,
+      "metodologia": "Implementarán puesta a tierra en equipos sensibles, telecomunicaciones y tierra aislada."
+    },
+    {
+      "consecutivo": 7,
+      "metodologia": "Evaluarán sistemas existentes y establecerá planes de mantenimiento preventivo."
+    },
+    {
+      "consecutivo": 8,
+      "metodologia": "Elaborarán un informe técnico que documente el diseño, pruebas y mantenimiento del sistema de puesta a tierra, incluyendo análisis de resultados y recomendaciones."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "IEEE81-1983",
+        "IEEE81.2-1991",
+        "IEEE1100-2005",
+        "IEEE142-2007",
+        "IEEEP80-2013",
+        "Meliopoulos1988",
+        "NFPA70-2009",
+        "TIA-607-2015"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "LMC0",
+        "GGR0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE4806",
+        "EE4801"
+      ],
+      "despues": []
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE5201",
+      "nombre": ""
+    }
+  ]
+}

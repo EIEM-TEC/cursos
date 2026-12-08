@@ -1,0 +1,199 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE1102",
+  "nombre": "Seminario de graduación II",
+  "creditos": 4,
+  "ubicaciones": [
+    {
+      "plan": "INS",
+      "area": "INS",
+      "semestre": 10,
+      "fila": 5,
+      "modalidad": "obligatorio",
+      "horasTeoria": 0,
+      "horasPractica": 0,
+      "requisitos": [
+        "EE1101"
+      ],
+      "correquisitos": [],
+      "saberes": [
+        {
+          "codSaber": [
+            "LID",
+            "SYC",
+            "IPR"
+          ]
+        }
+      ]
+    },
+    {
+      "plan": "AER",
+      "area": "AER",
+      "semestre": 10,
+      "fila": 5,
+      "modalidad": "obligatorio",
+      "horasTeoria": 0,
+      "horasPractica": 0,
+      "requisitos": [
+        "EE1101"
+      ],
+      "correquisitos": [],
+      "saberes": [
+        {
+          "codSaber": [
+            "LID",
+            "SYC",
+            "IPR"
+          ]
+        }
+      ]
+    },
+    {
+      "plan": "SCF",
+      "area": "SCF",
+      "semestre": 10,
+      "fila": 5,
+      "modalidad": "obligatorio",
+      "horasTeoria": 0,
+      "horasPractica": 0,
+      "requisitos": [
+        "EE1101"
+      ],
+      "correquisitos": [],
+      "saberes": []
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 1,
+      "electivo": 0,
+      "asistencia": 1,
+      "suficiencia": 0,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Evaluar de forma crítica el estado de avance del Trabajo Final de Graduación (TFG) con base en los objetivos planteados, la metodología definida y los resultados obtenidos"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Comunicar de manera clara y estructurada los avances técnicos y metodológicos del TFG, mediante informes escritos y presentaciones orales"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Integrar retroalimentación recibida del profesor y pares para mejorar el desarrollo del proyecto y fortalecer la argumentación técnica"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Aplicar criterios de calidad técnica, ética profesional y redacción académica en la elaboración del informe final del TFG"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Preparar y sustentar la defensa oral del TFG, demostrando dominio del tema, claridad expositiva y capacidad de respuesta ante preguntas críticas"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Aplicación de conocimientos del área ciencias básicas",
+      "subtemas": []
+    },
+    {
+      "tema": "Aplicación de conocimientos del área de formación profesional y habilidades interpersonales",
+      "subtemas": []
+    },
+    {
+      "tema": "Aplicación de conocimientos del área comunicación y dibujo",
+      "subtemas": []
+    },
+    {
+      "tema": "Aplicación de conocimientos del área ingeniería mecánica y de materiales",
+      "subtemas": []
+    },
+    {
+      "tema": "Aplicación de conocimientos del área ingeniería eléctrica y electrónica",
+      "subtemas": []
+    },
+    {
+      "tema": "Aplicación de conocimientos del área automática",
+      "subtemas": []
+    },
+    {
+      "tema": "Aplicación de conocimientos del área análisis de datos",
+      "subtemas": []
+    },
+    {
+      "tema": "Aplicación de conocimientos del énfasis",
+      "subtemas": [
+        "Instalaciones electromecánicas",
+        "Aeronáutica",
+        "Sistemas ciberfísicos"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Aplicarán los conocimientos adquiridos durante su formación académica en el desarrollo del Trabajo Final de Graduación (TFG), en cualquiera de las modalidades reconocidas por el TEC, con base en la realidad contextual del entorno del proyecto."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Entregarán avances parciales del TFG, recibiendo retroalimentación del profesor tutor para asegurar el cumplimiento de los objetivos y la calidad técnica del trabajo."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Desarrollarán habilidades de comunicación oral y escrita mediante la redacción de informes técnicos intermedios y la preparación para la defensa final del proyecto."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Reflexionarán de forma crítica sobre los aspectos éticos, técnicos y sociales que surgen durante el desarrollo del TFG, integrando esa reflexión en la toma de decisiones del proyecto."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 3
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "thiel2014research"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "SMO0",
+        "IVG0",
+        "GBG0",
+        "LGG0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE1101"
+      ],
+      "despues": []
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE1102",
+      "nombre": ""
+    }
+  ]
+}

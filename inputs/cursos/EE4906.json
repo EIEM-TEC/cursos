@@ -1,0 +1,188 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE4906",
+  "nombre": "Instalaciones mecánico-sanitarias",
+  "creditos": 3,
+  "ubicaciones": [
+    {
+      "plan": "INS",
+      "area": "INS",
+      "semestre": 9,
+      "fila": 6,
+      "modalidad": "obligatorio",
+      "horasTeoria": 4,
+      "horasPractica": 0,
+      "requisitos": [
+        "EE4807"
+      ],
+      "correquisitos": [],
+      "saberes": [
+        {
+          "codSaber": [
+            "IEM"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 0,
+      "electivo": 0,
+      "asistencia": 0,
+      "suficiencia": 1,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Diseñar sistemas de instalaciones mecánico-sanitarias, aplicando normativa nacional e internacional vigente logrando instalaciones eficientes y sostenibles"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Diseñar sistemas de distribución y manejo de agua potable, de recolección de aguas negras, pluviales y jabonosas; y sistemas hidrónicos, evaluando distintas configuraciones y materiales para la optimización de la eficiencia y sostenibilidad del sistema, con base en normativa nacional e internacional"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Elaborar planos constructivos de sistemas mecánico-sanitarios utilizando herramientas computacionales de vanguardia y aplicando la normativa y códigos vigentes."
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Realizar el análisis de costos y viabilidad económica en el diseño y mantenimiento de sistemas mecánico-sanitarios"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Identificar aplicaciones de sistemas contra incendios en edificaciones e infraestructuras"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Fundamentos de instalaciones mecánico-sanitarias",
+      "subtemas": [
+        "Bombas Centrífugas: curvas características, funcionamiento, partes principales, mantenimiento",
+        "Bombas desplazamiento positivo: tipos, funcionamiento, partes principales, mantenimiento",
+        "Fundamentos para proyección de sistemas suministro agua",
+        "Normativa costarricense para la proyección de instalaciones hidráulicas y sanitarias en edificaciones",
+        "Introducción al análisis de costos y viabilidad económica del perfil del proyecto mecánico sanitario"
+      ]
+    },
+    {
+      "tema": "Diseño de sistemas de agua potable e hidrónico",
+      "subtemas": [
+        "Demanda de agua",
+        "Redes de distribución",
+        "Movimiento del agua en tuberías a presión",
+        "Método para la estimación de caudal",
+        "Método para estimación de diámetro de las tuberías",
+        "Métodos para proporcionar presión independiente y la determinación de las presiones de trabajo y los niveles de agua en el tanque hidroneumático",
+        "Normativa costarricense e internacional",
+        "Especificación técnica y planos constructivos"
+      ]
+    },
+    {
+      "tema": "Diseño de sistemas de aguas servidas",
+      "subtemas": [
+        "Caudales de diseño de recolección de aguas servidas",
+        "Redes de distribución",
+        "Movimiento del agua en tuberías a presión",
+        "Método para la estimación de caudal",
+        "Método para estimación de diámetro de las tuberías",
+        "Sistemas de bombeo para aguas servidas",
+        "Normativa costarricense e internacional",
+        "Especificación técnica y planos constructivos"
+      ]
+    },
+    {
+      "tema": "Sistemas contra incendios",
+      "subtemas": [
+        "Introducción a tipos de sistemas contra incendios",
+        "Sistemas de supresión por agua",
+        "Normativa costarricense e internacional"
+      ]
+    },
+    {
+      "tema": "Estrategias de eficiencia energética en instalaciones sanitarias",
+      "subtemas": [
+        "Optimización de consumo de agua y bombeo",
+        "Tecnologías emergentes para la sostenibilidad"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán instrucción sobre los fundamentos del diseño de instalaciones mecánico-sanitarias."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Analizarán los requisitos y requerimientos de diseño de instalaciones mecánico-sanitarias."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Evaluarán distintas configuraciones del sistema para determinar, de forma comparativa, la mejor opción de diseño."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Trabajarán en proyectos prácticos de diseño de instalaciones mecánico-sanitarias para desarrollar habilidades técnicas y de aplicación de la normativa nacional e internacional vigente."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "rull2014suministro",
+        "ashrae_fundamentals",
+        "ICC2020",
+        "inteco_manual",
+        "CFIA2017",
+        "ashrae_hvac",
+        "aspe_plumbing",
+        "nfpa99_healthcare"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "JAC0",
+        "JGC0",
+        "AGZ0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE0607",
+        "EE0707",
+        "EE4807"
+      ],
+      "despues": [
+        "EE4907",
+        "EE5007",
+        "EE5202"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE4906",
+      "nombre": ""
+    }
+  ]
+}

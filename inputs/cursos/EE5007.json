@@ -1,0 +1,225 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE5007",
+  "nombre": "Neumática y oleohidráulica",
+  "creditos": 2,
+  "ubicaciones": [
+    {
+      "plan": "INS",
+      "area": "INS",
+      "semestre": 10,
+      "fila": 7,
+      "modalidad": "obligatorio",
+      "horasTeoria": 1,
+      "horasPractica": 2,
+      "requisitos": [
+        "EE4907"
+      ],
+      "correquisitos": [],
+      "saberes": [
+        {
+          "codSaber": [
+            "IEM"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 2,
+      "electivo": 0,
+      "asistencia": 1,
+      "suficiencia": 0,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Desarrollar competencias para el diseño, implementación, mantenimiento y diagnóstico de sistemas neumáticos y oleohidráulicos, mediante el estudio de sus principios fundamentales, el uso de herramientas de simulación y la ejecución de prácticas en laboratorio, con el fin de resolver eficientemente problemas técnicos asociados a su operación en entornos industriales"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Comprender los principios básicos de los sistemas neumáticos y oleohidráulicos"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Simular circuitos neumáticos y oleohidráulicos"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Implementar sistemas neumáticos y oleohidráulicos en un entorno de laboratorio"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Resolver problemas comunes en sistemas neumáticos y oleohidráulicos"
+    },
+    {
+      "consecutivo": 5,
+      "objetivo": "Aplicar técnicas de mantenimiento preventivo y correctivo en estos sistemas"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Introducción y Fundamentos",
+      "subtemas": [
+        "Introducción a los sistemas neumáticos y oleohidráulicos",
+        "Historia y evolución de estos sistemas",
+        "Principios físicos básicos: presión, flujo y fuerza",
+        "Comparación entre sistemas neumáticos y oleohidráulicos",
+        "Identificación de componentes y herramientas básicas",
+        "Montaje de un circuito neumático simple",
+        "Medición de presión y flujo en el circuito",
+        "Análisis de fallos comunes y soluciones básicas"
+      ]
+    },
+    {
+      "tema": "Válvulas y actuadores",
+      "subtemas": [
+        "Tipos de válvulas direccionales y su funcionamiento",
+        "Actuadores neumáticos y oleohidráulicos: cilindros, motores, pinzas, ventozas, mezas giratorias, etc",
+        "Selección de válvulas y actuadores según la aplicación",
+        "Cálculo de fuerzas y velocidades en actuadores",
+        "Diseño y montaje de circuitos con válvulas y actuadores",
+        "Ajuste de velocidades y fuerzas en actuadores",
+        "Pruebas de funcionamiento y eficiencia"
+      ]
+    },
+    {
+      "tema": "Electroválvulas y Detectores de Proximidad",
+      "subtemas": [
+        "Principios de funcionamiento de las electroválvulas 2 y 3 vias",
+        "Tipos de detectores de proximidad: inductivos, capacitivos, fotoeléctricos, etc",
+        "Integración de electroválvulas y detectores en sistemas automatizados",
+        "Normativas de seguridad en sistemas con electroválvulas",
+        "Implementación de sistemas con electroválvulas y detectores",
+        "Programación básica de controladores para electroválvulas",
+        "Pruebas de detección y respuesta en sistemas automatizados"
+      ]
+    },
+    {
+      "tema": "Métodos de diseño circuitos neumáticos",
+      "subtemas": [
+        "Interpretación de diagramas de secuencia",
+        "Métodos empíricos de diseño",
+        "Métodos formales de diseño",
+        "Herramientas de software para la simulación de secuencias",
+        "Mandos neumáticos y electroneumáticos: secuenciadores, PLC",
+        "Integración de mandos electroneumáticos en sistemas automatizados",
+        "Normativas y estándares de seguridad en mandos neumáticos",
+        "Creación de diagramas de secuencia para aplicaciones específicas",
+        "Simulación de secuencias en software especializado",
+        "Implementación de secuencias en sistemas reales",
+        "Programación de controladores para mandos electroneumáticos",
+        "Análisis y optimización de secuencias para mejorar la eficiencia"
+      ]
+    },
+    {
+      "tema": "Neumática proporcional y aplicaciones",
+      "subtemas": [
+        "Principios de la neumática proporcional",
+        "Componentes y funcionamiento de sistemas de neumática proporcional",
+        "Aplicaciones industriales de la neumática proporcional",
+        "Ventajas y desventajas de la neumática proporcional",
+        "Implementación de sistemas de neumática proporcional",
+        "Ajuste y calibración de componentes proporcionales",
+        "Pruebas de precisión y respuesta en sistemas proporcionales",
+        "Diagnóstico y solución de problemas en sistemas de neumática proporcional"
+      ]
+    },
+    {
+      "tema": "Sistemas Oleohidráulicos",
+      "subtemas": [
+        "Principios y aplicaciones de sistemas oleohidráulicos",
+        "Tipos de fluidos hidráulicos y sus propiedades",
+        "Componentes de un sistema oleohidráulico: bombas, válvulas y actuadores",
+        "Técnicas de diseño de sistemas oleohidráulicos",
+        "Simulación de sistemas oleohidráulicos",
+        "Normativas y estándares de seguridad en sistemas oleohidráulicos",
+        "Montaje de circuitos oleohidráulicos",
+        "Pruebas de funcionamiento y ajuste de sistemas oleohidráulicos",
+        "Mantenimiento preventivo y correctivo de sistemas oleohidráulicos",
+        "Diagnóstico y solución de problemas en sistemas oleohidráulicos"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán clases magistrales con material audiovisual y discusión en grupo sobre conceptos de neumática y oleohidráulica."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Simularán circuitos neumáticos y oleohidráulicos utilizando herramientas de software especializadas."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Implementarán y probarán sistemas neumáticos y oleohidráulicos en un entorno de laboratorio."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Evaluarán y resolverán problemas comunes en sistemas neumáticos y oleohidráulicos."
+    },
+    {
+      "consecutivo": 5,
+      "metodologia": "Aplicarán normativas y estándares de seguridad en el diseño, implementación y mantenimiento de sistemas neumáticos y oleohidráulicos."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "serrano2009neumatica",
+        "carnicer1994aire",
+        "serrano2002oleohidraulica",
+        "esposito2014fluid",
+        "henke1983fluid",
+        "renedo2015neumatica",
+        "carulla1995circuitos",
+        "festo2000hidraulica",
+        "roca1999oleohidraulica",
+        "vickers1984manual",
+        "guillen1999introduccion"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "OMR0",
+        "OGC0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE4907",
+        "EE0804",
+        "EE4807"
+      ],
+      "despues": []
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE5007",
+      "nombre": ""
+    }
+  ]
+}

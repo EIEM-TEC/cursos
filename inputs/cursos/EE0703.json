@@ -1,0 +1,181 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE0703",
+  "nombre": "Laboratorio de máquinas eléctricas I",
+  "creditos": 1,
+  "ubicaciones": [
+    {
+      "plan": "TRC",
+      "area": "IEE",
+      "semestre": 7,
+      "fila": 3,
+      "modalidad": "obligatorio",
+      "horasTeoria": 0,
+      "horasPractica": 2,
+      "requisitos": [],
+      "correquisitos": [
+        "EE0702"
+      ],
+      "saberes": [
+        {
+          "codSaber": [
+            "MEE",
+            "MET"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 1,
+      "electivo": 0,
+      "asistencia": 1,
+      "suficiencia": 0,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Realizar experimentos de sistemas trifásicos, transformadores y motores de inducción"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Aplicar métodos de medición y metrología para determinar variables eléctricas y mecánicas en sistemas trifásicos, transformadores y motores de inducción"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Evaluar el desempeño de los transformadores y los motores de inducción bajo diferentes condiciones de carga y operación, identificando factores que afectan su eficiencia"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Interpretar los resultados, desarrollando informes y documentos de los experimentos"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Circuito monofásico trifilar",
+      "subtemas": []
+    },
+    {
+      "tema": "Medición de potencia: conexión en estrella balanceada y desbalanceada",
+      "subtemas": []
+    },
+    {
+      "tema": "Medición de potencia: conexión en delta balanceada y desbalanceada",
+      "subtemas": []
+    },
+    {
+      "tema": "Mejoramiento del factor de potencia en redes trifásicas",
+      "subtemas": []
+    },
+    {
+      "tema": "Transformador monofásico: corto circuito, circuito abierto, polaridad y saturación",
+      "subtemas": []
+    },
+    {
+      "tema": "Transformador monofásico: regulación de tensión",
+      "subtemas": []
+    },
+    {
+      "tema": "Autotransformadores: pruebas de corto circuito y circuito abierto",
+      "subtemas": []
+    },
+    {
+      "tema": "Conexiones trifásicas de transformadores",
+      "subtemas": []
+    },
+    {
+      "tema": "Conexión de devanados estatóricos",
+      "subtemas": []
+    },
+    {
+      "tema": "Motor trifásico de jaula de ardilla y rotor devanado",
+      "subtemas": []
+    },
+    {
+      "tema": "Control de velocidad con variadores de frecuencia",
+      "subtemas": []
+    },
+    {
+      "tema": "Motores monofásicos de inducción con doble capacitor",
+      "subtemas": []
+    },
+    {
+      "tema": "Pruebas de rotor bloqueado en motor trifásico de inducción",
+      "subtemas": []
+    },
+    {
+      "tema": "Generador asincrónico",
+      "subtemas": []
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Realizarán experimentos para comprobar los conceptos de sistemas trifásicos, transformadores y motores de inducción."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Redactarán reportes de los experimentos realizados en cada una de las sesiones de laboratorio."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "liwschitz1981maquinas",
+        "chapman2012maquinas",
+        "kosow2021maquinas",
+        "wildi2007maquinas",
+        "fraile2016maquinas",
+        "fitzgerald1975maquinas"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "OGC0",
+        "GBG0",
+        "GGR0",
+        "NVP0",
+        "SMO0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE0403",
+        "EE0404"
+      ],
+      "despues": [
+        "EE0802",
+        "EE0803",
+        "EE4806"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE0703",
+      "nombre": ""
+    }
+  ]
+}

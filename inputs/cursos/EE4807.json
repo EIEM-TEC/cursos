@@ -1,0 +1,161 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE4807",
+  "nombre": "Ventilación y aire comprimido",
+  "creditos": 2,
+  "ubicaciones": [
+    {
+      "plan": "INS",
+      "area": "INS",
+      "semestre": 8,
+      "fila": 7,
+      "modalidad": "obligatorio",
+      "horasTeoria": 3,
+      "horasPractica": 0,
+      "requisitos": [
+        "EE0707",
+        "EE0708"
+      ],
+      "correquisitos": [],
+      "saberes": [
+        {
+          "codSaber": [
+            "IEM"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 0,
+      "electivo": 0,
+      "asistencia": 0,
+      "suficiencia": 1,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Diseñar sistemas electromecánicos de ventilación y aire comprimido, con un enfoque en la gestión eficiente de la energía y el cumplimiento normativo"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Analizar los principios de funcionamiento de los sistemas de ventilación y aire comprimido"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Comprender la normativa nacional e internacional para el diseño de sistemas electromecánicos de ventilación y aire comprimido"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Implementar metodologías para la instalación, operación y mantenimiento de sistemas de ventilación y aire comprimido"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Desarrollar sistemas de ventilación y aire comprimido garantizando la eficiencia energética y la sostenibilidad"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Sistemas de Aire Comprimido",
+      "subtemas": [
+        "Tipos de compresores: funcionamiento, enfriadores, purgadores y mantenimiento",
+        "Dispositivos e instrumentación de redes de aire comprimido",
+        "Cálculo y diseño de sistemas de aire comprimido",
+        "Normativa aplicable (ISO 8573, OSHA, NFPA 99, ASME PTC 9)",
+        "Eficiencia energética y sostenibilidad",
+        "Mantenimiento de sistemas de aire comprimido"
+      ]
+    },
+    {
+      "tema": "Sistemas de Ventilación",
+      "subtemas": [
+        "Ventiladores: Tipos, funcionamiento, curvas características",
+        "Dispositivos e instrumentación de redes de sistemas de ventilación",
+        "Cálculo y diseño de sistemas de ventilación mecánica",
+        "Sistemas de extracción de contaminantes y control de calidad del aire",
+        "Normativa aplicable (ASHRAE 621, NFPA 90A, ISO 14644, EN 16798-3)",
+        "Eficiencia energética y sostenibilidad",
+        "Mantenimiento de sistemas de aire comprimido"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán clases magistrales con material audiovisual y discusión en grupo sobre conceptos de sistemas de ventilación y aire comprimido."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Analizarán los requisitos del sistema de ventilación y aire comprimido."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Evaluarán distintas configuraciones de los sistemas y su impacto en la eficiencia energética."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Diseñaran soluciones conforme a normativa nacional e internacional."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "ashrae2021hvac",
+        "stoecker2023industrial",
+        "cengel2002thermodynamics",
+        "nfpa2021hvac",
+        "osha2022respiratory",
+        "asme2016compressors",
+        "iso2010compressedair",
+        "en2017ventilation",
+        "moran2010fundamentals"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "AGZ0",
+        "IVG0",
+        "OMR0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE0407",
+        "EE0607",
+        "EE0707"
+      ],
+      "despues": [
+        "EE4906",
+        "EE4908"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE4807",
+      "nombre": ""
+    }
+  ]
+}

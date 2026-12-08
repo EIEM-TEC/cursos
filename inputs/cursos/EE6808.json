@@ -1,0 +1,211 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE6808",
+  "nombre": "Metrología aeronáutica",
+  "creditos": 1,
+  "ubicaciones": [
+    {
+      "plan": "AER",
+      "area": "AER",
+      "semestre": 8,
+      "fila": 8,
+      "modalidad": "obligatorio",
+      "horasTeoria": 1,
+      "horasPractica": 1,
+      "requisitos": [
+        "EE0706"
+      ],
+      "correquisitos": [],
+      "saberes": [
+        {
+          "codSaber": [
+            "SAA"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 2,
+      "electivo": 0,
+      "asistencia": 1,
+      "suficiencia": 0,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Aplicar procedimientos de medición de variables físicas y de calibración de instrumentos utilizados en sistemas aeronáuticos, conforme a normas metrológicas y regulaciones técnicas del sector aeronáutico"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Reconocer los principios de trazabilidad, incertidumbre y normativas metrológicas aplicables al entorno aeronáutico"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Utilizar instrumentos de medición para verificar variables físicas en componentes y sistemas de aeronaves"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Calibrar instrumentos empleados en la medición de variables eléctricas, térmicas, geométricas, dinámicas y de fluidos"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Documentar procesos de medición y calibración siguiendo criterios de trazabilidad, exactitud y conformidad normativa"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Fundamentos de la metrología aeronáutica",
+      "subtemas": [
+        "Trazabilidad, exactitud, precisión, repetibilidad e incertidumbre de medición",
+        "Sistemas internacionales de referencia y patrones (NIST, BIPM, OACI)",
+        "Normativas aplicables (RTCA DO-160, ISO 10012, ISO 17025, AS9100)"
+      ]
+    },
+    {
+      "tema": "Medición geométrica aplicada a aeronaves",
+      "subtemas": [
+        "Herramientas de medición dimensional: calibradores, micrómetros, comparadores, relojes, rugosímetros",
+        "Verificación de parámetros geométricos: planeidad, perpendicularidad, paralelismo, concentricidad, entre otros",
+        "Técnicas avanzadas: máquinas de coordenadas (CMM), escaneo 3D, fotogrametría"
+      ]
+    },
+    {
+      "tema": "Medición de variables eléctricas en aeronáutica",
+      "subtemas": [
+        "Instrumentos de medición eléctrica: voltímetro, amperímetro, ohmímetro, megóhmetro",
+        "Verificación de sensores y transductores: presión, nivel, posición, temperatura",
+        "Calibración de equipos eléctricos embarcados"
+      ]
+    },
+    {
+      "tema": "Termometría y pirometría aeronáutica",
+      "subtemas": [
+        "Medición de temperatura con RTD, termopares y sensores NTC",
+        "Uso de pirómetros ópticos e infrarrojos",
+        "Aplicación en motores, sistemas de escape y climatización"
+      ]
+    },
+    {
+      "tema": "Metrología de fluidos en sistemas aeronáuticos",
+      "subtemas": [
+        "Medición de presión, caudal, viscosidad y densidad",
+        "Instrumentos para sistemas hidráulicos, neumáticos y de combustible",
+        "Verificación y ajuste de sensores de presión y caudal"
+      ]
+    },
+    {
+      "tema": "Metrología de vibraciones y dinámica",
+      "subtemas": [
+        "Medición de vibraciones con acelerómetros y sensores dinámicos",
+        "Análisis modal y diagnóstico de desequilibrios",
+        "Aplicación en motores, hélices y estructuras"
+      ]
+    },
+    {
+      "tema": "Medición óptica y de alineación",
+      "subtemas": [
+        "Uso de colimadores, teodolitos, sistemas láser y de interferometría",
+        "Alineación de componentes y verificación óptica de geometría",
+        "Aplicaciones en navegación visual y sistemas estructurales"
+      ]
+    },
+    {
+      "tema": "Medición de condiciones ambientales",
+      "subtemas": [
+        "Sensores de presión barométrica, temperatura, humedad y altitud",
+        "Influencia ambiental en instrumentos de cabina y navegación",
+        "Evaluación y calibración de sensores ambientales"
+      ]
+    },
+    {
+      "tema": "Medición de tiempo y frecuencia",
+      "subtemas": [
+        "Osciladores, relojes de precisión y generadores de pulso",
+        "Sincronización de sistemas electrónicos y de navegación",
+        "Verificación y ajuste de instrumentos dependientes del tiempo"
+      ]
+    },
+    {
+      "tema": "Gestión metrológica y documentación técnica",
+      "subtemas": [
+        "Elaboración de rutinas de calibración con trazabilidad",
+        "Lectura e interpretación de certificados de calibración",
+        "Integración de la metrología con procesos de mantenimiento aeronáutico"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Aplicarán procedimientos de medición y calibración según estándares internacionales y requerimientos aeronáuticos."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Utilizarán instrumentos manuales y digitales para verificar variables físicas en componentes estructurales y sistemas a bordo."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Interpretarán resultados de medición, certificados de calibración y documentación técnica relevante."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Elaborarán rutinas de calibración y registros técnicos con trazabilidad y criterios de aceptación definidos."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "morris2020measurement",
+        "doebelin2017measurement",
+        "gum2008",
+        "karwowski2006metrology",
+        "rtcaDO160G",
+        "iso10012",
+        "cenamdimensional",
+        "desilva2007vibration"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "OMR0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "PI0502"
+      ],
+      "despues": [
+        "EE7001"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE6808",
+      "nombre": ""
+    }
+  ]
+}

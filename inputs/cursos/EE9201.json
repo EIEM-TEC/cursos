@@ -1,0 +1,185 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE9201",
+  "nombre": "Sistemas autónomos y multiagente",
+  "creditos": 3,
+  "ubicaciones": [
+    {
+      "plan": "SCF",
+      "area": "SCF",
+      "semestre": 12,
+      "fila": 1,
+      "modalidad": "opcion_electiva",
+      "horasTeoria": 2,
+      "horasPractica": 2,
+      "requisitos": [
+        "EE8903",
+        "EE8906"
+      ],
+      "correquisitos": [],
+      "saberes": []
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 2,
+      "electivo": 1,
+      "asistencia": 1,
+      "suficiencia": 0,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Diseñar sistemas ciberfísicos inteligentes mediante el uso de modelos de agentes autónomos, razonamiento simbólico, planificación y aprendizaje adaptativo, con el fin de desarrollar soluciones distribuidas y adaptativas en contextos reales"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Comprender los principios fundamentales de los sistemas inteligentes y su integración en arquitecturas ciberfísicas"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Diseñar agentes inteligentes individuales y multiagente con capacidades de razonamiento y cooperación"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Implementar modelos simbólicos, de planificación y aprendizaje en prototipos funcionales"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Evaluar el desempeño de sistemas inteligentes en escenarios distribuidos con restricciones dinámicas"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Fundamentos de sistemas inteligentes",
+      "subtemas": [
+        "Tipos de inteligencia en sistemas embebidos",
+        "Conceptos de autonomía, adaptabilidad y aprendizaje",
+        "Arquitectura básica de sistemas inteligentes distribuidos"
+      ]
+    },
+    {
+      "tema": "Modelos de Agentes Inteligentes",
+      "subtemas": [
+        "Modelos deliberativos, reactivos y BDI",
+        "Estados internos, percepciones y acciones",
+        "Ciclo de razonamiento de un agente",
+        "Implementación básica de un agente"
+      ]
+    },
+    {
+      "tema": "Sistemas multiagente (MAS)",
+      "subtemas": [
+        "Coordinación y cooperación entre agentes",
+        "Organización jerárquica vs distribuida",
+        "Protocolos de comunicación (KQML, ACL)",
+        "Casos de estudio: robótica distribuida, simulación"
+      ]
+    },
+    {
+      "tema": "Razonamiento simbólico y planificación",
+      "subtemas": [
+        "Lógica proposicional y modal en agentes",
+        "Planificación automática (STRIPS, Graphplan)",
+        "Resolución de conflictos y metas múltiples",
+        "Planificación multiagente"
+      ]
+    },
+    {
+      "tema": "Aprendizaje Autónomo y Adaptación",
+      "subtemas": [
+        "Introducción al aprendizaje en línea",
+        "Redes neuronales recurrentes y adaptativas",
+        "Control adaptativo y modelos supervisados",
+        "Aplicaciones en sistemas dinámicos y robótica"
+      ]
+    },
+    {
+      "tema": "Modelado Inteligente en tiempo real",
+      "subtemas": [
+        "Modelado basado en datos",
+        "Inferencia difusa y lógica difusa adaptativa",
+        "Algoritmos genéticos para ajuste dinámico",
+        "Casos prácticos con sistemas COTS"
+      ]
+    },
+    {
+      "tema": "Integración en sistemas ciberfísicos",
+      "subtemas": [
+        "Diseño de una red de agentes inteligentes",
+        "Interoperabilidad entre sensores, actuadores y agentes",
+        "Consideraciones de robustez, latencia y escalabilidad"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán clases magistrales con material audiovisual y discusión en grupo sobre sistemas autónomos y multiagente"
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Diseñarán modelos de agentes autónomos considerando distintos enfoques arquitectónicos y niveles de autonomía."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Implementarán sistemas multiagente en entornos de simulación o prototipos físicos, integrando sensores y actuadores."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Aplicarán técnicas de razonamiento simbólico, planificación y aprendizaje autónomo en contextos dinámicos."
+    },
+    {
+      "consecutivo": 5,
+      "metodologia": "Integrarán los componentes desarrollados en un proyecto final que combine inteligencia distribuida con control en tiempo real."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "fahimi2008autonomous",
+        "wooldridge2009mas",
+        "parker2005multi"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "JGF0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE8903",
+        "EE8906"
+      ],
+      "despues": []
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE9201",
+      "nombre": ""
+    }
+  ]
+}

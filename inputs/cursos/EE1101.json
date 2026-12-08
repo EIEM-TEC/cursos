@@ -1,0 +1,251 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE1101",
+  "nombre": "Seminario de graduación I",
+  "creditos": 3,
+  "ubicaciones": [
+    {
+      "plan": "INS",
+      "area": "INS",
+      "semestre": 9,
+      "fila": 5,
+      "modalidad": "obligatorio",
+      "horasTeoria": 2,
+      "horasPractica": 2,
+      "requisitos": [
+        "EE0701"
+      ],
+      "correquisitos": [],
+      "saberes": [
+        {
+          "codSaber": [
+            "LID",
+            "SYC",
+            "IPR"
+          ]
+        }
+      ]
+    },
+    {
+      "plan": "AER",
+      "area": "AER",
+      "semestre": 9,
+      "fila": 5,
+      "modalidad": "obligatorio",
+      "horasTeoria": 2,
+      "horasPractica": 2,
+      "requisitos": [
+        "EE0701"
+      ],
+      "correquisitos": [],
+      "saberes": [
+        {
+          "codSaber": [
+            "LID",
+            "SYC",
+            "IPR"
+          ]
+        }
+      ]
+    },
+    {
+      "plan": "SCF",
+      "area": "SCF",
+      "semestre": 9,
+      "fila": 5,
+      "modalidad": "obligatorio",
+      "horasTeoria": 2,
+      "horasPractica": 2,
+      "requisitos": [
+        "EE0701"
+      ],
+      "correquisitos": [],
+      "saberes": []
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 2,
+      "electivo": 0,
+      "asistencia": 1,
+      "suficiencia": 0,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Desarrollar en el estudiante las competencias necesarias para la formulación, planificación y sustentación un anteproyecto de investigación en ingeniería, mediante la aplicación de principios metodológicos, éticos y técnicos que orienten el desarrollo del Trabajo Final de Graduación"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Aplicar los conceptos fundamentales de la metodología científica para la definición del problema, objetivos y justificación de un proyecto de investigación en ingeniería"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Desarrollar habilidades para la búsqueda, análisis y síntesis de información técnica y científica relevante mediante una revisión bibliográfica rigurosa"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Elaborar un anteproyecto de investigación estructurado, técnicamente fundamentado y viable, incluyendo cronograma, metodología, y criterios éticos, que sirva como base para el Trabajo Final de Graduación"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Introducción a la investigación en ingeniería",
+      "subtemas": [
+        "¿Qué es la investigación en ingeniería?",
+        "Diferencia entre investigación científica y aplicada",
+        "El papel del ingeniero-investigador"
+      ]
+    },
+    {
+      "tema": "El proceso de investigación",
+      "subtemas": [
+        "Definición de problema",
+        "Planteamiento de hipótesis",
+        "Objetivos de la investigación"
+      ]
+    },
+    {
+      "tema": "Revisión bibliográfica y búsqueda de información técnica",
+      "subtemas": [
+        "Estrategias de búsqueda",
+        "Fuentes confiables y bases de datos académicas",
+        "Cómo hacer una revisión de literatura"
+      ]
+    },
+    {
+      "tema": "Diseño de proyectos de investigación",
+      "subtemas": [
+        "Selección del tema",
+        "Justificación y delimitación del problema",
+        "Diseño metodológico: cualitativo, cuantitativo o mixto"
+      ]
+    },
+    {
+      "tema": "Ética en la investigación",
+      "subtemas": [
+        "Principios éticos",
+        "Plagio y citación adecuada",
+        "Derechos de autor y propiedad intelectual"
+      ]
+    },
+    {
+      "tema": "Metodología cuantitativa y cualitativa",
+      "subtemas": [
+        "Métodos de recolección de datos",
+        "Diseño experimental",
+        "Validación y confiabilidad"
+      ]
+    },
+    {
+      "tema": "Análisis de datos",
+      "subtemas": [
+        "Métodos estadísticos básicos",
+        "Interpretación de resultados",
+        "Herramientas para análisis"
+      ]
+    },
+    {
+      "tema": "Redacción técnica y presentación de proyectos",
+      "subtemas": [
+        "Estructura de informes técnicos",
+        "Uso adecuado de tablas, gráficas y figuras",
+        "Preparación para la defensa oral del proyecto"
+      ]
+    },
+    {
+      "tema": "Gestión de proyectos de investigación",
+      "subtemas": [
+        "Cronograma y planificación",
+        "Evaluación de riesgos",
+        "Indicadores de avance y control"
+      ]
+    },
+    {
+      "tema": "Presentación del anteproyecto de graduación",
+      "subtemas": [
+        "Lineamientos institucionales",
+        "Retroalimentación de pares",
+        "Ajustes finales al anteproyecto"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán orientación teórica y práctica sobre las etapas del proceso de investigación científica aplicada a la ingeniería, mediante sesiones magistrales, discusiones dirigidas y análisis de casos."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Desarrollarán su anteproyecto de investigación de forma progresiva a lo largo del curso, con acompañamiento docente y retroalimentación continua."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Aplicarán técnicas de búsqueda, análisis y citación de fuentes académicas mediante actividades prácticas individuales y en grupo."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Definirán el problema de investigación, objetivos y justificación de su proyecto, cumpliendo con los criterios técnicos y metodológicos establecidos."
+    },
+    {
+      "consecutivo": 5,
+      "metodologia": "Participarán en talleres de redacción técnica y presentación oral, con el fin de preparar el documento final y su defensa ante un jurado académico."
+    },
+    {
+      "consecutivo": 6,
+      "metodologia": "Elaborarán un cronograma detallado de ejecución y planificación de recursos, como parte de la gestión de su proyecto de graduación."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 4
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "thiel2014research"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "SMO0",
+        "CPS0",
+        "GGR0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "PI0502",
+        "EE0602",
+        "EE0701"
+      ],
+      "despues": [
+        "EE1102",
+        "EE1501"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE1101",
+      "nombre": ""
+    }
+  ]
+}

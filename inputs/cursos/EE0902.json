@@ -1,0 +1,192 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE0902",
+  "nombre": "Aplicaciones de circuitos integrados",
+  "creditos": 2,
+  "ubicaciones": [
+    {
+      "plan": "SCF",
+      "area": "SCF",
+      "semestre": 9,
+      "fila": 2,
+      "modalidad": "obligatorio",
+      "horasTeoria": 2,
+      "horasPractica": 1,
+      "requisitos": [
+        "EE0805"
+      ],
+      "correquisitos": [],
+      "saberes": [
+        {
+          "codSaber": [
+            "ISC"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 2,
+      "electivo": 0,
+      "asistencia": 1,
+      "suficiencia": 0,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Desarrollar sistemas complejos mediante el uso de circuitos integrados"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Interpretar hojas de datos de circuitos integrados"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Diseñar aplicaciones funcionales que integren múltiples circuitos integrados en un sistema"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Validar el diseño mediante herramientas de simulación"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Introducción a los circuitos integrados con componentes comerciales salidos del estante (COTS)",
+      "subtemas": [
+        "Clasificación funcional de COTS: potencia, señal, sensado, comunicación, etc.",
+        "Análisis e interpretación de hojas de datos",
+        "Lectura y comprensión de esquemáticos típicos",
+        "Asignación de pines (pin assignment) y funciones especiales",
+        "Recomendaciones para la distribución de elementos (layout) y circuitos de aplicación típica",
+        "Uso de aplicación notes como guía de diseño"
+      ]
+    },
+    {
+      "tema": "Regulación y distribución de energía",
+      "subtemas": [
+        "Reguladores lineales (LDOs): selección y estabilidad",
+        "Convertidores DC-DC integrados (buck, boost, buck-boost)",
+        "Secuenciadores, eFuses y protección contra sobrevoltaje/sobrecorriente",
+        "Interruptores de carga (Load switches) y manejo de encendido/apagado de subsistemas"
+      ]
+    },
+    {
+      "tema": "Manejo de señales analógicas",
+      "subtemas": [
+        "Amplificadores operacionales: rail-to-rail, bajo ruido, bajo offset, fully differential",
+        "Amplificadores de instrumentación y para sensores como termopares",
+        "Comparadores integrados y su aplicación en decisiones de umbral",
+        "Referencias de voltaje de precisión"
+      ]
+    },
+    {
+      "tema": "Sensado y monitoreo",
+      "subtemas": [
+        "Amplificadores de corriente (shunt monitors)",
+        "Sensores integrados de temperatura y voltaje",
+        "Supervisores de sistema: detección de caída de tensión, reinicio, watchdog",
+        "ADCs y DACs autónomos para adquisición y generación de señales"
+      ]
+    },
+    {
+      "tema": "Controladores y drivers",
+      "subtemas": [
+        "Drivers para servomotores, motores DC y stepper",
+        "Drivers para MOSFETs (low-side, high-side, half-bridge, full-bridge)",
+        "Controladores de LEDs de alta potencia",
+        "Controladores PWM para fuentes conmutadas y otras aplicaciones"
+      ]
+    },
+    {
+      "tema": "Interfaz y comunicación",
+      "subtemas": [
+        "Transceptores RS-485, RS-232, CAN, LIN",
+        "Conversores USB a UART",
+        "Conversores de nivel lógico (level shifters)",
+        "Interruptores y multiplexores analógicos",
+        "Aislamiento de señales en buses de comunicación"
+      ]
+    },
+    {
+      "tema": "Integración de sistemas",
+      "subtemas": [
+        "Diseño modular de subsistemas usando múltiples COTS",
+        "Simulación funcional con herramientas como LTspice o similares",
+        "Buenas prácticas de diseño y prototipado en PCB",
+        "Preparación para fabricación y depuración"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán instrucción sobre el uso y aplicación de circuitos integrados comerciales (COTS) en el diseño de sistemas."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Analizarán hojas de datos, notas de aplicación y esquemáticos típicos para comprender el funcionamiento de circuitos integrados."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Seleccionarán componentes adecuados para casos de uso específicos en áreas como potencia, sensado, señal y comunicación."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Simularán el comportamiento de circuitos integrados utilizando herramientas de simulación."
+    },
+    {
+      "consecutivo": 5,
+      "metodologia": "Diseñarán esquemáticos y ruteo de PCBs utilizando software de diseño electrónico."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "wolfe_prototype_2013",
+        "horowitz_art_2015",
+        "scherz_practical_2016"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "JRH0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE0805"
+      ],
+      "despues": [
+        "EE9001"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE0902",
+      "nombre": ""
+    }
+  ]
+}

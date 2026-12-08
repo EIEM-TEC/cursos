@@ -1,0 +1,181 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE9007",
+  "nombre": "Visión de máquina",
+  "creditos": 3,
+  "ubicaciones": [
+    {
+      "plan": "SCF",
+      "area": "SCF",
+      "semestre": 10,
+      "fila": 7,
+      "modalidad": "obligatorio",
+      "horasTeoria": 2,
+      "horasPractica": 2,
+      "requisitos": [],
+      "correquisitos": [
+        "EE8907"
+      ],
+      "saberes": [
+        {
+          "codSaber": [
+            "AIA"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 2,
+      "electivo": 0,
+      "asistencia": 1,
+      "suficiencia": 0,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Desarrollar sistemas de visión de máquina, utilizando técnicas avanzadas de procesamiento de imágenes y aprendizaje automático, con aplicaciones prácticas en sistemas ciberfísicos"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Comprender los fundamentos teóricos de la visión de máquina y el procesamiento de imágenes"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Desarrollar habilidades prácticas en el uso de herramientas y software de visión artificial, gratuito como como OpenCV y TensorFlow o con software con licencia como MATLAB o Vision Builder de National Instrument"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Implementar algoritmos de procesamiento de imágenes y aprendizaje automático para la detección y reconocimiento de objetos"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Integrar sistemas de visión de máquina con hardware y software con otros sistemas"
+    },
+    {
+      "consecutivo": 5,
+      "objetivo": "Evaluar y optimizar el rendimiento de los sistemas de visión de máquina en aplicaciones reales"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Introducción a la Visión de Máquina",
+      "subtemas": [
+        "Conceptos básicos y aplicaciones",
+        "Historia y evolución de la visión artificial"
+      ]
+    },
+    {
+      "tema": "Fundamentos del procesamiento de imágenes",
+      "subtemas": [
+        "Técnicas de filtrado (filtros espaciales y frecuenciales)",
+        "Análisis espectral (transformada de Fourier y wavelets)"
+      ]
+    },
+    {
+      "tema": "Morfología Matemática",
+      "subtemas": [
+        "Operaciones morfológicas básicas (erosión, dilatación, apertura, cierre)",
+        "Aplicaciones de la morfología en la segmentación de imágenes"
+      ]
+    },
+    {
+      "tema": "Detección de bordes y análisis de formas",
+      "subtemas": [
+        "Técnicas de detección de bordes (Sobel, Canny, Laplaciano)",
+        "Análisis de contornos y formas"
+      ]
+    },
+    {
+      "tema": "Detección y clasificación de objetos",
+      "subtemas": [
+        "Algoritmos de detección de objetos (HOG, SIFT, SURF)",
+        "Redes neuronales y aprendizaje profundo para clasificación"
+      ]
+    },
+    {
+      "tema": "Herramientas y tecnologías de Visión de Máquina",
+      "subtemas": [
+        "Introducción a OpenCV y TensorFlow",
+        "Ejercicios prácticos con Python"
+      ]
+    },
+    {
+      "tema": "Casos de estudio y aplicaciones avanzadas",
+      "subtemas": [
+        "Análisis de casos reales en la industria",
+        "Desarrollo de soluciones innovadoras"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán clases magistrales con material audiovisual y discusión en grupo sobre Visión de Máquina."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Desarrollarán proyectos prácticos utilizando herramientas como OpenCV, TensorFlow, MATLAB o Vision Builder para resolver problemas reales."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Implementarán algoritmos de detección y reconocimiento de objetos basados en técnicas de procesamiento de imágenes y aprendizaje automático."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Integrarán y evaluarán sistemas de visión de máquina con hardware y software en entornos ciberfísicos, considerando criterios de desempeño y optimización."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "howse2020",
+        "shanmugamani2018",
+        "szeliski2010",
+        "solem2012",
+        "davies2012",
+        "gonzalez2018"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "LMS0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE8906",
+        "EE8907"
+      ],
+      "despues": []
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE9007",
+      "nombre": ""
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE4901",
+  "nombre": "Sistemas de generación y almacenamiento de energía",
+  "creditos": 3,
+  "ubicaciones": [
+    {
+      "plan": "INS",
+      "area": "INS",
+      "semestre": 9,
+      "fila": 1,
+      "modalidad": "obligatorio",
+      "horasTeoria": 4,
+      "horasPractica": 0,
+      "requisitos": [
+        "EE4801"
+      ],
+      "correquisitos": [],
+      "saberes": [
+        {
+          "codSaber": [
+            "GAE"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 0,
+      "electivo": 0,
+      "asistencia": 0,
+      "suficiencia": 1,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Desarrollar en los estudiantes las competencias necesarias para la evaluación de sistemas de generación y almacenamiento de energía, tanto para autoconsumo como para la venta de energía en pequeña y gran escala, utilizando tecnologías sostenibles y eficientes"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Comprender los principios fundamentales de las tecnologías de generación de energía renovable y no renovable"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Analizar diferentes sistemas de almacenamiento de energía y su integración en redes eléctricas"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Dimensionar soluciones de generación y almacenamiento de energía adaptadas a diferentes contextos y necesidades"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Aplicar técnicas de análisis de estabilidad para la evaluación de sistemas de generación y almacenamiento de energía, mediante el uso de herramientas de simulación y modelado"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Introducción a las energías renovables y no renovables",
+      "subtemas": [
+        "Contexto nacional internacional",
+        "Tipos de energías renovables y no renovables",
+        "Importancia del almacenamiento de energía",
+        "Marco regulatorio"
+      ]
+    },
+    {
+      "tema": "Energías renovables: tecnologías e integración a la red",
+      "subtemas": [
+        "Generación hidroeléctrica",
+        "Generación geotérmica",
+        "Generación solar fotovoltaica",
+        "Generación eólica",
+        "Generación por biomasa",
+        "Generación por energía de las olas"
+      ]
+    },
+    {
+      "tema": "Energías no renovables",
+      "subtemas": [
+        "Fundamentos de la energía no renovable",
+        "Tecnologías de las energías no renovables",
+        "Integración a la red de las energías no renovables"
+      ]
+    },
+    {
+      "tema": "Almacenamiento de energía: baterías electroquímicas",
+      "subtemas": [
+        "Tipos de baterías y sus aplicaciones",
+        "Diseño y dimensionamiento de sistemas de baterías",
+        "Ciclo de vida y reciclaje",
+        "Integración a la red eléctrica"
+      ]
+    },
+    {
+      "tema": "Almacenamiento de energía: hidrógeno y combustibles sintéticos",
+      "subtemas": [
+        "Producción y almacenamiento de hidrógeno",
+        "Aplicaciones de combustibles sintéticos",
+        "Integración a la red eléctrica"
+      ]
+    },
+    {
+      "tema": "Otros tipos de almacenamiento de energía",
+      "subtemas": [
+        "Principios de funcionamiento del almacenamiento mecánico, químico, térmico, eléctrico",
+        "Aplicaciones prácticas y alternativas modernas de almacenamiento",
+        "Comparación con otras tecnologías"
+      ]
+    },
+    {
+      "tema": "Operación económica de la generación de electricidad",
+      "subtemas": [
+        "Costos y beneficios de la generación de electricidad",
+        "Distribución de cargas entre unidades de una misma central",
+        "Pérdidas de transmisión en función de la producción, cálculo de los coeficientes de pérdidas, distribución de la carga entre centrales, factores de penalización",
+        "Despacho económico de la generación"
+      ]
+    },
+    {
+      "tema": "Integración de sistemas de generación y almacenamiento al sistema de potencia",
+      "subtemas": [
+        "Modelado y simulación de sistemas integrados",
+        "Análisis de estabilidad, el problema de estabilidad",
+        "Estabilidad en régimen permanente y estabilidad en régimen transitorio",
+        "Ecuación de oscilación",
+        "Principios de regulación de tensión y frecuencia en un sistema interconectado",
+        "Estrategias de control y regulación",
+        "Casos de estudio"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán clases magistrales con material audiovisual y discusión en grupo sobre conceptos de sistemas de generación y almacenamiento de energía."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Realizarán exposiciones teóricas, combinadas con ejercicios prácticos y simulaciones de la generación de electricidad renovable y no renovable, y se analizarán la integración a la red eléctrica de transmisión y distribución. Se hará análisis de tecnologías mediante estudios de caso y evaluación de impacto ambiental."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Realizarán cálculos de costos y optimización del despacho económico con ejercicios prácticos con la finalidad de determinar las unidades más económicas. "
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Utilizarán herramientas de modelado y simulación para analizar estabilidad y estrategias de control ante una presencia de energías renovables y no renovables, almacenamiento y su interacción con los otros elementos del sistema de potencia."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "rufer2017energy",
+        "sterner2019handbook",
+        "grainger1996gendis",
+        "eremia2013handbook",
+        "glover2003sistemas",
+        "chapman2012maquinas",
+        "kundur1994potencia",
+        "grisby2000potencia",
+        "wildi2007maquinas"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "GGR0",
+        "GMJ0",
+        "LMC0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE4801",
+        "EE0802"
+      ],
+      "despues": [
+        "EE5003"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE4901",
+      "nombre": ""
+    }
+  ]
+}

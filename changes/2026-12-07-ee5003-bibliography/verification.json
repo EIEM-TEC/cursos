@@ -1,0 +1,16 @@
+{
+  "course": "EE5003",
+  "pages": 7,
+  "issues": [],
+  "biber_warnings": [],
+  "references": 6,
+  "pdf_sha256": "ea3b86d26494e5a62883d209b77c474b5e6de580760689f693cde5f4d3d4ba0e",
+  "md_sha256": "86b5ba7cab5f47461d61e5ad9d8cc758587085419ad3479020cba0c0aab7cff8",
+  "all_pages_rendered": true,
+  "visual_review": "pass: all seven pages reviewed",
+  "sources": [
+    "https://www.riverpublishers.com/book_details.php?book_id=890",
+    "https://www.riverpublishers.com/book_details.php?book_id=864"
+  ],
+  "removed_unverified_entry": "@book{hohenthal2021footprint,\n  title     = {Water and Carbon Footprint: Reduction Strategies for a Sustainable Future},\n  author    = {Hohenthal, Johannes and others},\n  year      = {2021},\n  publisher = {Springer},\n  isbn      = {9783030656170}\n}\n"
+}

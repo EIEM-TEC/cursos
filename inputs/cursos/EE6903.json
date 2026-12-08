@@ -1,0 +1,205 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE6903",
+  "nombre": "Dinámica de vuelo",
+  "creditos": 3,
+  "ubicaciones": [
+    {
+      "plan": "AER",
+      "area": "AER",
+      "semestre": 9,
+      "fila": 3,
+      "modalidad": "obligatorio",
+      "horasTeoria": 3,
+      "horasPractica": 1,
+      "requisitos": [],
+      "correquisitos": [
+        "EE6902"
+      ],
+      "saberes": [
+        {
+          "codSaber": [
+            "ADC"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 2,
+      "electivo": 0,
+      "asistencia": 1,
+      "suficiencia": 0,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Analizar los principios fundamentales de la dinámica de vuelo y su aplicación en el diseño y control de aeronaves"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Comprender los sistemas de referencia y los ángulos de Euler para describir con precisión la actitud de la aeronave y su comportamiento en el espacio tridimensional"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Analizar las condiciones de equilibrio y estabilidad estática (longitudinal, lateral y direccional) mediante el estudio del trimado y las fuerzas aerodinámicas actuantes en la aeronave"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Resolver problemas que involucren ecuaciones de movimiento de aeronaves rígidas, tanto en su forma completa como en versiones linealizadas y de orden reducido, aplicando métodos como funciones de transferencia y representación en espacio de estados"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Evaluar la dinámica longitudinal, lateral y direccional de la aeronave, identificando modos de respuesta, cualidades de vuelo y características de maniobrabilidad bajo diversas condiciones de operación"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Introducción a dinámica de vuelo",
+      "subtemas": [
+        "Consideraciones generales",
+        "Cualidades de vuelo maniobrabilidad",
+        "Ecuaciones de movimiento del avión",
+        "Aerodinámica",
+        "Simulación"
+      ]
+    },
+    {
+      "tema": "Sistemas de referencia y notación",
+      "subtemas": [
+        "Ejes de referencia terrestres",
+        "Fuselaje del avión y ejes de referencia fijos",
+        "Ángulos de Euler y actitud de la aeronave",
+        "Transformaciones de los ejes",
+        "Geometría de referencia del avión"
+      ]
+    },
+    {
+      "tema": "Equilibrio estático y ajuste",
+      "subtemas": [
+        "Equilibrio de ajuste",
+        "Estabilidad estática longitudinal, lateral y direccional",
+        "Cálculo de condición de ajuste de la aeronave"
+      ]
+    },
+    {
+      "tema": "Ecuaciones de movimiento",
+      "subtemas": [
+        "Ecuaciones de movimiento de aeronaves rígidas simétricas",
+        "Ecuaciones linealizadas de movimiento",
+        "Formas alternativas de ecuaciones de movimiento"
+      ]
+    },
+    {
+      "tema": "Métodos de solución para las ecuaciones de movimiento",
+      "subtemas": [
+        "Métodos de solución",
+        "Regla de Cramer",
+        "Funciones de transferencia de la respuesta de la aeronave",
+        "Respuesta a controles",
+        "Funciones de transferencia a respuestas de aceleración",
+        "Método de estado espacio"
+      ]
+    },
+    {
+      "tema": "Dinámica longitudinal, lateral y direccional",
+      "subtemas": [
+        "Respuesta a controles",
+        "Modos de estabilidad dinámica",
+        "Modelos de orden reducida",
+        "Respuesta de frecuencia",
+        "Cualidades de vuelo maniobrabilidad",
+        "Modo de excitación"
+      ]
+    },
+    {
+      "tema": "Maniobrabilidad",
+      "subtemas": [
+        "Principios de maniobrabilidad",
+        "Dinámica de la aeronave y maniobrabilidad"
+      ]
+    },
+    {
+      "tema": "Estabilidad",
+      "subtemas": [
+        "Principios de Estabilidad",
+        "Interpretación gráfica de estabilidad"
+      ]
+    },
+    {
+      "tema": "Modelado de aerodinámica",
+      "subtemas": []
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán clases magistrales con material audiovisual y discusión en grupo sobre conceptos de sistemas de dinámica de vuelo."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Analizarán sistemas de referencia y ángulos de Euler mediante ejercicios gráficos y simulaciones, para comprender la actitud de la aeronave en el espacio tridimensional."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Estudiarán las condiciones de equilibrio y estabilidad estática a partir del análisis del trimado y las fuerzas aerodinámicas, aplicando estos conceptos en casos prácticos."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Resolverán problemas utilizando ecuaciones de movimiento en modelos completos y simplificados de aeronaves, mediante funciones de transferencia y representación en espacio de estados."
+    },
+    {
+      "consecutivo": 5,
+      "metodologia": "Simularán la dinámica longitudinal, lateral y direccional en distintos escenarios operativos, evaluando la respuesta de la aeronave y sus cualidades de maniobrabilidad."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "cook2007flight"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "JMJ0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE0307",
+        "EE0504"
+      ],
+      "despues": [
+        "EE7003"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE6903",
+      "nombre": ""
+    }
+  ]
+}

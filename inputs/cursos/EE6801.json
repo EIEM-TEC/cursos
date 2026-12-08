@@ -1,0 +1,245 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE6801",
+  "nombre": "Sistemas de la aeronave",
+  "creditos": 3,
+  "ubicaciones": [
+    {
+      "plan": "AER",
+      "area": "AER",
+      "semestre": 8,
+      "fila": 1,
+      "modalidad": "obligatorio",
+      "horasTeoria": 4,
+      "horasPractica": 0,
+      "requisitos": [],
+      "correquisitos": [
+        "EE0802"
+      ],
+      "saberes": [
+        {
+          "codSaber": [
+            "GCA"
+          ]
+        }
+      ]
+    },
+    {
+      "plan": "INS",
+      "area": "INS",
+      "semestre": 13,
+      "fila": 2,
+      "modalidad": "opcion_electiva",
+      "horasTeoria": 4,
+      "horasPractica": 0,
+      "requisitos": [
+        "EE0802"
+      ],
+      "correquisitos": [],
+      "saberes": []
+    },
+    {
+      "plan": "SCF",
+      "area": "SCF",
+      "semestre": 13,
+      "fila": 2,
+      "modalidad": "opcion_electiva",
+      "horasTeoria": 4,
+      "horasPractica": 0,
+      "requisitos": [
+        "EE0802"
+      ],
+      "correquisitos": [],
+      "saberes": []
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 0,
+      "electivo": 0,
+      "asistencia": 0,
+      "suficiencia": 1,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Evaluar la estructura y funcionamiento de los sistemas que conforman una aeronave, mediante el estudio de sus componentes, principios de operación y su integración en el conjunto aeronáutico"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Identificar los principales sistemas que integran una aeronave describiendo sus funciones dentro del conjunto del vehículo aéreo"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Analizar el principio de funcionamiento y los componentes fundamentales de los sistemas eléctricos, neumáticos e hidráulicos de una aeronave"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Evaluar el desempeño y operación de los sistemas de aire acondicionado, combustión y presurización en distintas fases de vuelo"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Comprender los mecanismos de los sistemas de seguridad y protección de la aeronave, y su papel en la prevención de fallas y emergencias"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Introducción a los sistemas de la aeronave",
+      "subtemas": [
+        "Definición y clasificación de los sistemas aeronáuticos",
+        "Principales sistemas a bordo",
+        "Interdependencia entre sistemas"
+      ]
+    },
+    {
+      "tema": "Sistemas eléctricos y electrónicos en aeronaves",
+      "subtemas": [
+        "Componentes principales y funcionamiento",
+        "Fuentes de energía: generadores, baterías, alternadores",
+        "Distribución y protección eléctrica",
+        "Sistemas de control eléctrico"
+      ]
+    },
+    {
+      "tema": "Sistemas neumáticos de la aeronave",
+      "subtemas": [
+        "Principios del aire comprimido en aeronaves",
+        "Componentes: compresores, válvulas, ductos",
+        "Aplicaciones: frenos, instrumentos, sistemas de control"
+      ]
+    },
+    {
+      "tema": "Sistema hidráulico de la aeronave",
+      "subtemas": [
+        "Principios de hidráulica aplicados en la aeronave",
+        "Bombas, actuadores, acumuladores",
+        "Tipos de fluidos hidráulicos",
+        "Aplicaciones: tren de aterrizaje, frenos, control de superficies",
+        "Mantenimiento y detección de fallas",
+        "Seguridad y redundancia"
+      ]
+    },
+    {
+      "tema": "Sistema de combustión y combustible para aeronaves",
+      "subtemas": [
+        "Tipos de combustible aeronáutico",
+        "Sistema de almacenamiento y suministro de combustible",
+        "Bombas, válvulas, sensores",
+        "Combustión en motores de aviación",
+        "Inyección, encendido, mezcla aire-combustible",
+        "Control y monitoreo del sistema"
+      ]
+    },
+    {
+      "tema": "Sistema de aire acondicionado y presurización para aeronaves",
+      "subtemas": [
+        "Control ambiental en cabina",
+        "Ciclo de aire acondicionado",
+        "Intercambiadores de calor, ventiladores, compresores",
+        "Sistema de presurización",
+        "Control de temperatura y presión",
+        "Riesgos por pérdida de presurización"
+      ]
+    },
+    {
+      "tema": "Sistemas de protección y seguridad en aeronaves",
+      "subtemas": [
+        "Alarmas, sistemas de detección de fuego y humo",
+        "Extinción de incendios",
+        "Detección de hielo y sistemas antihielo",
+        "Evacuación y oxígeno de emergencia",
+        "Sistemas de monitoreo y control de fallas",
+        "Caja negra y registro de datos"
+      ]
+    },
+    {
+      "tema": "Integración de sistemas en la aeronave",
+      "subtemas": [
+        "Ejemplos de integración: fly-by-wire, buses de datos",
+        "Consideraciones de diseño y mantenimiento integrado",
+        "Diagnóstico de fallas multicomponente",
+        "Casos reales de fallos en sistemas",
+        "Análisis de causas raíz",
+        "Evaluación de impacto operacional"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán clases magistrales con material audiovisual y discusión en grupo sobre conceptos de sistemas de la aeronave."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Analizarán los requisitos del sistema de una aeronave en función de su ciclo de vida."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Evaluarán distintas configuraciones de sistemas para optimizar el rendimiento y seguridad."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Aplicarán metodologías de gestión de mantenimiento para aeronaves."
+    },
+    {
+      "consecutivo": 5,
+      "metodologia": "Desarrollarán estrategias para la optimización de costos operativos y mantenimiento."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "moir2023aircraft",
+        "tooley2022electrical",
+        "farokhi2021propulsion",
+        "langton2020hydraulic",
+        "davis2019environmental"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "OMR0",
+        "VJH0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE0706",
+        "EE0707",
+        "EE0702"
+      ],
+      "despues": [
+        "EE6901",
+        "EE7001",
+        "EE7201"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE6801",
+      "nombre": ""
+    }
+  ]
+}

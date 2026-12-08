@@ -1,0 +1,177 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE0707",
+  "nombre": "Sistemas térmicos",
+  "creditos": 3,
+  "ubicaciones": [
+    {
+      "plan": "TRC",
+      "area": "IMM",
+      "semestre": 7,
+      "fila": 7,
+      "modalidad": "obligatorio",
+      "horasTeoria": 3,
+      "horasPractica": 0,
+      "requisitos": [
+        "EE0607",
+        "EE0609"
+      ],
+      "correquisitos": [],
+      "saberes": [
+        {
+          "codSaber": [
+            "TTC"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 0,
+      "electivo": 0,
+      "asistencia": 0,
+      "suficiencia": 1,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Aplicar los principios de la mecánica de sólidos y fluidos, termodinámica y transferencia de calor analizando el comportamiento de los sistemas térmicos"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Analizar el comportamiento de los sistemas térmicos según los principios de la termodinámica y la transferencia de calor"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Evaluar el desempeño y eficiencia de los sistemas electromecánicos relacionados con la mecánica de fluidos y transferencia de calor"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Seleccionar elementos de ventilación, refrigeración y aire acondicionado"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Aplicar metodologías de modelado y simulación para el análisis de sistemas térmicos en contextos industriales"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Fundamentos de termodinámica y transferencia de calor",
+      "subtemas": [
+        "Principios básicos de la termodinámica",
+        "Mecanismos de transferencia de calor"
+      ]
+    },
+    {
+      "tema": "Propiedades de los fluidos y mecánica de fluidos aplicada",
+      "subtemas": [
+        "Propiedades de los fluidos y ecuaciones de estado",
+        "Análisis de flujo de fluidos en sistemas térmicos"
+      ]
+    },
+    {
+      "tema": "Sistemas de ventilación y aire comprimido",
+      "subtemas": [
+        "Principios de ventilación y diseño de sistemas",
+        "Aplicaciones en la industria y la construcción"
+      ]
+    },
+    {
+      "tema": "Sistemas de refrigeración y aire acondicionado",
+      "subtemas": [
+        "Ciclos de refrigeración y termodinámica aplicada",
+        "Diseño de sistemas de refrigeración",
+        "Diseño de sistemas de aire acondicionado"
+      ]
+    },
+    {
+      "tema": "Modelado y Simulación de sistemas térmicos",
+      "subtemas": [
+        "Herramientas de modelado computacional",
+        "Simulaciones para optimización de diseños"
+      ]
+    },
+    {
+      "tema": "Evaluación de eficiencia energética en sistemas electromecánicos",
+      "subtemas": [
+        "Criterios de eficiencia y análisis energético",
+        "Estrategias de optimización energética"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán clases magistrales con material audiovisual y discusión en grupo sobre conceptos de sistemas térmicos."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Analizarán los requisitos del sistema térmico."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Evaluarán distintas configuraciones del sistema para mejorar su eficiencia."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Aplicarán herramientas de modelado y simulación en el diseño y optimización de sistemas térmicos."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "moran2018fundamentals",
+        "cengel2019termo",
+        "incropera1996fundamentals",
+        "white2008mecanica",
+        "holman2009heat"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "IVG0",
+        "AGZ0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE0407",
+        "CM4108",
+        "EE0607"
+      ],
+      "despues": [
+        "EE4807",
+        "EE4908",
+        "EE6902"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE0707",
+      "nombre": ""
+    }
+  ]
+}

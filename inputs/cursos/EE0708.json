@@ -1,0 +1,147 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE0708",
+  "nombre": "Laboratorio de sistemas térmicos",
+  "creditos": 1,
+  "ubicaciones": [
+    {
+      "plan": "TRC",
+      "area": "IMM",
+      "semestre": 7,
+      "fila": 8,
+      "modalidad": "obligatorio",
+      "horasTeoria": 0,
+      "horasPractica": 2,
+      "requisitos": [],
+      "correquisitos": [
+        "EE0707"
+      ],
+      "saberes": [
+        {
+          "codSaber": [
+            "TTC",
+            "MET"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 1,
+      "electivo": 0,
+      "asistencia": 1,
+      "suficiencia": 0,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Aplicar los principios de la mecánica de sólidos y fluidos, termodinámica y transferencia de calor analizando el comportamiento de los sistemas térmicos, al realizar experiencias prácticas de laboratorio"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Ejecutar experimentos que validen los principios de la termodinámica y transferencia de calor en sistemas reales"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Aplicar principios de metrología para la medición y análisis de variables en sistemas térmicos"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Interpretar los resultados experimentales mediante el uso de gráficas, tablas y análisis comparativos"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Elaborar informes técnicos que incluyan procedimientos, resultados y conclusiones fundamentadas"
+    }
+  ],
+  "contenidos": [
+    {
+      "texto": "Introducción a la metrología térmica e instrumentos de medición"
+    },
+    {
+      "texto": "Determinación de propiedades termodinámicas de sustancias"
+    },
+    {
+      "texto": "Evaluación experimental de ciclos termodinámicos simples"
+    },
+    {
+      "texto": "Transferencia de calor: conducción, convección y radiación"
+    },
+    {
+      "texto": "Determinación del coeficiente de transferencia de calor"
+    },
+    {
+      "texto": "Evaluación de intercambiadores de calor"
+    },
+    {
+      "texto": "Uso de software para análisis térmico"
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Realizarán experimentos para comprobar los conceptos de sistemas térmicos."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Redactarán reportes de los experimentos realizados en cada una de las sesiones de laboratorios."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "moran2018fundamentals",
+        "cengel2019termo",
+        "incropera1996fundamentals",
+        "white2008mecanica",
+        "holman2009heat"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "IVG0",
+        "AGZ0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE0407",
+        "CM4108",
+        "EE0607"
+      ],
+      "despues": [
+        "EE4807",
+        "EE4908",
+        "EE6902"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE0708",
+      "nombre": ""
+    }
+  ]
+}

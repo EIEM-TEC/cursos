@@ -1,0 +1,322 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE0706",
+  "nombre": "Elementos de máquinas",
+  "creditos": 3,
+  "ubicaciones": [
+    {
+      "plan": "TRC",
+      "area": "IMM",
+      "semestre": 7,
+      "fila": 6,
+      "modalidad": "obligatorio",
+      "horasTeoria": 4,
+      "horasPractica": 0,
+      "requisitos": [
+        "EE0605",
+        "EE0609"
+      ],
+      "correquisitos": [],
+      "saberes": [
+        {
+          "codSaber": [
+            "EDM"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 0,
+      "electivo": 0,
+      "asistencia": 0,
+      "suficiencia": 1,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Aplicar los fundamentos de la mecánica, para el diseño y selección de componentes mecánicos, enfocándose en los principios que rigen la elección y especificación de materiales y geometrías, el análisis de esfuerzos y deformaciones, factores de seguridad, la prevención de fallos y la optimización de componentes para aplicaciones de la ingeniería mecánica"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Analizar esfuerzos y deformaciones para la estimación de factores de seguridad en componentes mecánicos, utilizando teorías de falla estática y dinámica"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Seleccionar materiales adecuados para componentes mecánicos, teniendo en cuenta sus propiedades y el comportamiento frente a esfuerzos estáticos y dinámicos"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Evaluar la falla en componentes mecánicos, considerando factores como la fatiga, el desgaste y la fractura, garantizando la seguridad y durabilidad de los diseños"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Optimizar el diseño de componentes mecánicos, mediante el uso de métodos de análisis y simulación, mejorando su desempeño y la seguridad en aplicaciones de ingeniería"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Introducción al diseño en Ingeniería Mecánica",
+      "subtemas": [
+        "Fases e interacciones del proceso de diseño",
+        "Economía, seguridad, estándares y códigos",
+        "Incertidumbre, factor de diseño y de seguridad",
+        "Confiabilidad y probabilidad de falla",
+        "Dimensiones y tolerancias"
+      ]
+    },
+    {
+      "tema": "Materiales de ingeniería y su caracterización",
+      "subtemas": [
+        "Resistencia y rigidez del material",
+        "Deformación plástica y trabajo en frío",
+        "Dureza, resistencia al impacto",
+        "Tratamiento térmico del acero",
+        "Aceros aleados e inoxidables",
+        "Metales no ferrosos",
+        "Materiales poliméricos",
+        "Materiales compuestos"
+      ]
+    },
+    {
+      "tema": "Análisis de esfuerzo y deformación,",
+      "subtemas": [
+        "Fuerza cortante y momentos flectores en vigas",
+        "Esfuerzo, componentes cartesianos del esfuerzo",
+        "Círculo de Mohr de esfuerzo plano",
+        "Esfuerzo tridimensional general",
+        "Esfuerzo normales y cortantes en vigas a flexión",
+        "Torsión",
+        "Concentración del esfuerzo"
+      ]
+    },
+    {
+      "tema": "Deflexión y rigidez",
+      "subtemas": [
+        "Índices de resorte",
+        "Tensión, compresión y torsión",
+        "Deflexión debida a flexión",
+        "Métodos de deflexión en vigas (superposición, funciones de singularidad)",
+        "Energía de deformación",
+        "Teorema de Castigliano"
+      ]
+    },
+    {
+      "tema": "Falla resultante por carga estática",
+      "subtemas": [
+        "Teoría de esfuerzo cortante máximo para materiales dúctiles",
+        "Teoría de la energía de distorsión de materiales dúctiles",
+        "Teoría de Mohr-Coulomb de materiales dúctiles",
+        "Teoría del esfuerzo normal máximo de materiales frágiles",
+        "Modificaciones de la teoría de Mohr para materiales frágiles"
+      ]
+    },
+    {
+      "tema": "Fallas por fatiga debidas a cargas variables",
+      "subtemas": [
+        "Formación y propagación de grietas",
+        "Métodos de fatiga-vida",
+        "Método de mecánica de la fractura lineal elástica",
+        "Método de deformación-vida",
+        "El método esfuerzo-vida y el diagrama S-N",
+        "Diagrama S-N idealizado para aceros",
+        "Concentración del esfuerzo y sensibilidad a la muesca",
+        "Caracterización y diagramas de esfuerzos fluctuantes",
+        "Curvas de vida constante",
+        "Criterios de falla por fatiga"
+      ]
+    },
+    {
+      "tema": "Diseño de ejes y sus componentes",
+      "subtemas": [
+        "Materiales y disposición del eje",
+        "Diseño de ejes para esfuerzo",
+        "Consideraciones sobre deflexión",
+        "Velocidades críticas de ejes",
+        "Diversos componentes de los ejes",
+        "Límites y ajustes"
+      ]
+    },
+    {
+      "tema": "Rodamientos de contacto rodante",
+      "subtemas": [
+        "Tipos de cojinetes",
+        "Tiempo de vida de un cojinete",
+        "Vida útil de la carga de los cojinetes a confiabilidad nominal",
+        "Confiabilidad contra tiempo de vida: distribución de Weibull",
+        "Relación entre carga, tiempo de vida y confiabilidad",
+        "Carga radial y de empuje combinadas y carga variable",
+        "Selección de cojinetes de contacto rodante, lubricación, montaje y cubierta"
+      ]
+    },
+    {
+      "tema": "Rodamientos de contacto deslizante y lubricación",
+      "subtemas": [
+        "Tipos de lubricación",
+        "Viscosidad",
+        "Ecuación de Petroff",
+        "Lubricación estable y  de película gruesa",
+        "Teoría hidrodinámica",
+        "Holgura",
+        "Cargas y materiales",
+        "Tipos de cojinetes",
+        "Cojinetes lisos cargados dinámicamente",
+        "Cojinetes de lubricación límite"
+      ]
+    },
+    {
+      "tema": "Engranajes descripción general y trenes de engranajes",
+      "subtemas": [
+        "Tipos, nomenclatura, acción conjugada, involuta",
+        "Interferencia, manufactura",
+        "Engranajes cónicos rectos",
+        "Engranajes helicoidales paralelos",
+        "Engranajes de tornillo sinfín",
+        "Sistemas de dientes",
+        "Trenes de engranajes"
+      ]
+    },
+    {
+      "tema": "Tornillos, sujetadores y diseño de juntas no permanentes",
+      "subtemas": [
+        "Estándares y definiciones de roscas",
+        "Mecánica de los tornillos de potencia",
+        "Sujetadores roscados",
+        "Uniones: rigidez de los sujetadores",
+        "Uniones: rigidez del miembro",
+        "Resistencia del perno",
+        "Uniones en tracción: la carga externa",
+        "Relación del par del perno con la tracción del perno",
+        "Unión en tracción cargada estáticamente con precarga",
+        "Uniones con empaquetadura",
+        "Carga de fatiga sobre las uniones en tracción",
+        "Uniones atornilladas y remachadas  cargadas en cortante"
+      ]
+    },
+    {
+      "tema": "Soldadura, adhesión y diseño de uniones permanentes",
+      "subtemas": [
+        "Símbolos de soldadura",
+        "Soldaduras a tope y de filete",
+        "Esfuerzos en uniones soldadas sujetas a torsión",
+        "Esfuerzos en uniones soldadas sujetas a flexión",
+        "Resistencia de las uniones soldadas",
+        "Carga estática",
+        "Carga por fatiga",
+        "Soldadura por resistencia",
+        "Uniones con adhesivo"
+      ]
+    },
+    {
+      "tema": "Resortes mecánicos",
+      "subtemas": [
+        "Esfuerzos en resortes helicoidales",
+        "Efecto de curvatura",
+        "Deflexión de resortes helicoidales",
+        "Resortes de compresión",
+        "Estabilidad",
+        "Materiales para fabricar resortes",
+        "Diseño de un resorte de compresión helicoidal para servicio estático",
+        "Frecuencia crítica de los resortes helicoidales",
+        "Carga de fatiga de resortes de compresión helicoidales",
+        "Diseño de resortes de compresión helicoidal para carga por fatiga",
+        "Resortes de extensión",
+        "Resortes de torsión helicoidales",
+        "Resortes Belleville",
+        "Resortes diversos"
+      ]
+    },
+    {
+      "tema": "Elementos mecánicos flexibles",
+      "subtemas": [
+        "Bandas",
+        "Transmisiones por banda plana  y redonda",
+        "Bandas en V",
+        "Bandas dentadas",
+        "Cadena de rodillos",
+        "Cables metálicos",
+        "Flechas flexibles"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán instrucción sobre los fundamentos del diseño de elementos de máquinas, para la selección, evaluación y diseño de componentes mecánicos."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Analizarán componentes mecánicos reales bajo cargas estáticas o dinámicas, para extraer aprendizajes aplicables a contextos similares."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Evaluarán diferentes diseños mecánicos bajo un mismo escenario de carga para evaluar, de forma comparativa, la mejor opción de diseño."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Trabajarán en proyectos prácticos de diseño y manufactura de componentes mecánicos, para desarrollar habilidades técnicas, de investigación, prototipado, trabajo en equipo y resolución de problemas en un contexto aplicado al diseño de componentes mecánicos."
+    },
+    {
+      "consecutivo": 5,
+      "metodologia": "Usarán herramientas computacionales para modelar partes de máquinas y estimar esfuerzos, deformaciones, vida esperada y factores de seguridad en las mismas."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "budynas2021elemaq",
+        "juvinall2024elemaq",
+        "stolarski2000elemaq"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "NUS0",
+        "MMC0",
+        "CVS0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE0605",
+        "ME2208",
+        "EE0507",
+        "EE0508",
+        "EE0609"
+      ],
+      "despues": [
+        "EE0806",
+        "EE8906",
+        "EE6906"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE0706",
+      "nombre": ""
+    }
+  ]
+}

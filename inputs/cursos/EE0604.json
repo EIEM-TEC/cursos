@@ -1,0 +1,219 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE0604",
+  "nombre": "Sistemas digitales",
+  "creditos": 2,
+  "ubicaciones": [
+    {
+      "plan": "TRC",
+      "area": "IEE",
+      "semestre": 6,
+      "fila": 4,
+      "modalidad": "obligatorio",
+      "horasTeoria": 3,
+      "horasPractica": 1,
+      "requisitos": [
+        "EE0503"
+      ],
+      "correquisitos": [],
+      "saberes": [
+        {
+          "codSaber": [
+            "CEE"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 2,
+      "electivo": 0,
+      "asistencia": 0,
+      "suficiencia": 0,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Desarrollar circuitos digitales con circuitos integrados y/o componentes programados"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Aplicar técnicas de simplificación de variables en circuitos combinacionales"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Implementar conectivas lógicas en lógica digital y lógica programada en FPGA"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Analizar el funcionamiento, diseño e implementación de contadores digitales, MUX y Decos y ADC"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Implementar circuitos digitales combinacionales y secuenciales usando lenguajes como VHDL o Verilog"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Introducción a los Sistemas Digitales",
+      "subtemas": [
+        "Conceptos básicos",
+        "Diferencias entre sistemas digitales y analógicos"
+      ]
+    },
+    {
+      "tema": "Reducción de expresiones booleanas",
+      "subtemas": [
+        "Álgebra de Boole",
+        "Teoremas y postulados",
+        "Variables y funciones booleanas",
+        "Simplificación de funciones booleanas",
+        {
+          "tema": "Mapas de Karnaugh",
+          "subtemas": [
+            "Mapas cícliclos, semi-cíclicos",
+            "Mapas de variable ingresada"
+          ]
+        },
+        "Suma de productos y Producto de Sumas"
+      ]
+    },
+    {
+      "tema": "Circuitos Combinacionales",
+      "subtemas": [
+        "Puertas lógicas básicas (AND, OR, NOT, NAND, NOR, XOR, XNOR)",
+        "Diseño y análisis de circuitos combinacionales",
+        "Sumadores y restadores",
+        "Multiplexores (MUX)",
+        "Demultiplexores (DEMUX)",
+        "Codificadores y decodificadores (ENCODERS y DECODERS)"
+      ]
+    },
+    {
+      "tema": "Circuitos Secuenciales",
+      "subtemas": [
+        "Conceptos de memoria y almacenamiento",
+        "Flip-Flops (SR, D, JK, T)",
+        "Contadores y registros",
+        "Máquinas de estados finitos (FSM)",
+        "Maquinas de Mealy / Moore"
+      ]
+    },
+    {
+      "tema": "Elementos de Memoria",
+      "subtemas": [
+        "Tipos de flip-flops y sus aplicaciones",
+        "Diseño de registros y contadores",
+        "Memorias RAM y ROM"
+      ]
+    },
+    {
+      "tema": "Unidad Aritmética y Lógica (ALU)",
+      "subtemas": [
+        "Diseño y funcionamiento de una ALU",
+        "Operaciones aritméticas y lógicas"
+      ]
+    },
+    {
+      "tema": "Lenguaje de Descripción de Hardware (VHDL)",
+      "subtemas": [
+        "Introducción a VHDL",
+        "Modelado de circuitos combinacionales y secuenciales en VHDL",
+        "Simulación y síntesis de diseños en VHDL"
+      ]
+    },
+    {
+      "tema": "FPGAs (Field-Programmable Gate Arrays)",
+      "subtemas": [
+        "Introducción a las FPGAs",
+        "Tipos de FPGAs y sus aplicaciones",
+        "Arquitectura interna de una FPGA",
+        "Ventajas y desventajas de las FPGAs"
+      ]
+    },
+    {
+      "tema": "Programación de FPGAs con VHDL",
+      "subtemas": [
+        "Diseño del circuito en VHDL",
+        "Simulación y verificación del diseño",
+        "Síntesis y generación del bitstream",
+        "Implementación y programación en la FPGA"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Analizarán y definirán los requisitos del sistema, estableciendo el mejor circuito que solucione el problema planteado."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Contrastarán distintos circuitos con el fin de determinar cuál es la mejor alternativa que equilibre la complejidad y el margen de error aceptable."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Aplicarán herramientas de simulación para verificar el funcionamiento de la solución planteada."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "brown2013digital",
+        "mano2015digital",
+        "harris2012digital",
+        "katz2005digital",
+        "floyd2015digital",
+        "nelson1995digital",
+        "hayes1993digital",
+        "sandige2002digital",
+        "short2008digital",
+        "chu2017digital"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "NVP0",
+        "LAR0",
+        "LGG0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE0503",
+        "CA0205"
+      ],
+      "despues": [
+        "EE0705",
+        "EE0804"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE0604",
+      "nombre": ""
+    }
+  ]
+}

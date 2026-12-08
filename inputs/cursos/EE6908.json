@@ -1,0 +1,198 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE6908",
+  "nombre": "Seguridad aeronáutica y aeronavegabilidad",
+  "creditos": 3,
+  "ubicaciones": [
+    {
+      "plan": "AER",
+      "area": "AER",
+      "semestre": 9,
+      "fila": 8,
+      "modalidad": "obligatorio",
+      "horasTeoria": 4,
+      "horasPractica": 0,
+      "requisitos": [
+        "EE6808"
+      ],
+      "correquisitos": [],
+      "saberes": [
+        {
+          "codSaber": [
+            "SAA"
+          ]
+        }
+      ]
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 0,
+      "electivo": 0,
+      "asistencia": 0,
+      "suficiencia": 1,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Proporcionar conocimientos fundamentales sobre seguridad aeronáutica y aeronavegabilidad, enfatizando la aplicación práctica de estándares regulatorios, gestión de riesgos y procedimientos operacionales para garantizar la seguridad de las operaciones aéreas"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Analizar los requisitos regulatorios nacionales e internacionales para la seguridad aeronáutica y aeronavegabilidad"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Evaluar procedimientos de gestión de seguridad operacional y mantenimiento aeronáutico para asegurar la conformidad normativa"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Aplicar técnicas de investigación de accidentes e incidentes aeronáuticos, considerando factores humanos, técnicos y ambientales"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Implementar prácticas adecuadas para el manejo seguro de mercancías peligrosas y la protección física en contextos aeroportuarios"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Conceptos Fundamentales",
+      "subtemas": [
+        "Definiciones de seguridad aeronáutica y aeronavegabilidad.",
+        "Marco legal y normativo nacional e internacional."
+      ]
+    },
+    {
+      "tema": "Gestión de la Seguridad",
+      "subtemas": [
+        "Sistemas de gestión de seguridad operacional (SMS).",
+        "Identificación y gestión de riesgos en aviación.",
+        "Factores humanos y culturales en seguridad."
+      ]
+    },
+    {
+      "tema": "Aeronavegabilidad",
+      "subtemas": [
+        "Certificación inicial y continua de aeronaves.",
+        "Procedimientos de inspección y mantenimiento aeronáutico.",
+        "Documentación técnica y registros de mantenimiento."
+      ]
+    },
+    {
+      "tema": "Investigación de Accidentes e Incidentes",
+      "subtemas": [
+        "Técnicas y procedimientos de investigación.",
+        "Análisis de factores humanos en accidentes.",
+        "Elaboración de informes técnicos."
+      ]
+    },
+    {
+      "tema": "Mercancías Peligrosas",
+      "subtemas": [
+        "Clasificación y manejo de mercancías peligrosas.",
+        "Procedimientos operacionales y emergencias."
+      ]
+    },
+    {
+      "tema": "Protección Ambiental",
+      "subtemas": [
+        "Normativa sobre ruido y emisiones de motores aeronáuticos.",
+        "Gestión ambiental en operaciones aéreas."
+      ]
+    },
+    {
+      "tema": "Seguridad Física de la Aviación",
+      "subtemas": [
+        "Prevención y control de actos de interferencia ilícita.",
+        "Procedimientos de seguridad aeroportuaria."
+      ]
+    },
+    {
+      "tema": "Auditoría y Supervisión",
+      "subtemas": [
+        "Auditorías internas y externas en aviación.",
+        "Supervisión continua del cumplimiento normativo."
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán clases magistrales con material audiovisual y discusión en grupo sobre conceptos de seguridad aeronáutica y aeronavegabilidad."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Realizarán estudios de caso analizando accidentes e incidentes aeronáuticos históricos y contemporáneos para identificar causas, factores contribuyentes y recomendaciones preventivas."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Desarrollarán ejercicios prácticos y simulaciones sobre inspecciones técnicas y procedimientos operacionales relacionados con la aeronavegabilidad y manejo de mercancías peligrosas."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Participarán en proyectos colaborativos para implementar y evaluar sistemas de gestión de seguridad operacional (SMS), fortaleciendo competencias técnicas, analíticas, de trabajo en equipo y resolución de problemas."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "DGAC2000",
+        "DGAC2004",
+        "DGAC1999",
+        "ICAOConvenio",
+        "Rodriguez2012",
+        "Wood2003",
+        "Onante2007",
+        "Wensveen2011",
+        "Strauch2004",
+        "Wood2006",
+        "Kinnison2012",
+        "FAA2022",
+        "EASA2021",
+        "Reason2003",
+        "ICAO97602021"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "OMR0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE6808"
+      ],
+      "despues": [
+        "EE7001",
+        "EE7201"
+      ]
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE6908",
+      "nombre": ""
+    }
+  ]
+}

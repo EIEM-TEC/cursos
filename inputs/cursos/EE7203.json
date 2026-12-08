@@ -1,0 +1,163 @@
+{
+  "$schema": "../../schemas/curso.schema.json",
+  "version": 2,
+  "codigo": "EE7203",
+  "nombre": "Manufactura en la cadena de valor aeroespacial",
+  "creditos": 3,
+  "ubicaciones": [
+    {
+      "plan": "AER",
+      "area": "AER",
+      "semestre": 12,
+      "fila": 3,
+      "modalidad": "opcion_electiva",
+      "horasTeoria": 4,
+      "horasPractica": 0,
+      "requisitos": [
+        "EE6807"
+      ],
+      "correquisitos": [],
+      "saberes": []
+    }
+  ],
+  "tipoActividad": "curso",
+  "estadoPrograma": "disponible",
+  "detalles": [
+    {
+      "tipo": 0,
+      "electivo": 1,
+      "asistencia": 0,
+      "suficiencia": 1,
+      "reconocimiento": 1,
+      "aprobacion": [
+        "01",
+        "01",
+        "2026",
+        "01-2026"
+      ]
+    }
+  ],
+  "objetivos": [
+    {
+      "consecutivo": 0,
+      "objetivo": "Gestionar eficientemente los procesos de manufactura en la industria aeroespacial, aplicando herramientas de administración industrial, asegurando la calidad según estándares internacionales y cumpliendo los requisitos regulatorios del sector"
+    },
+    {
+      "consecutivo": 1,
+      "objetivo": "Aplicar técnicas de administración industrial como secuenciamiento, determinación de capacidad productiva, gestión de cuellos de botella y metodologías Lean en la manufactura aeroespacial"
+    },
+    {
+      "consecutivo": 2,
+      "objetivo": "Implementar sistemas de gestión de calidad basados en normativas AS9100, AS9110, AS9120 y certificaciones NADCAP"
+    },
+    {
+      "consecutivo": 3,
+      "objetivo": "Asegurar el cumplimiento de requisitos regulatorios de los entes DGAC, FAA, EASA, así como normativas ITAR y EAR en los procesos productivos"
+    },
+    {
+      "consecutivo": 4,
+      "objetivo": "Gestionar proyectos de manufactura aeroespacial aplicando metodologías específicas como AS9102 (FAI) y AS9145 (APQP)"
+    }
+  ],
+  "contenidos": [
+    {
+      "tema": "Administración Industrial en procesos aeroespaciales",
+      "subtemas": [
+        "Programación de la producción y secuenciamiento",
+        "Gestión de capacidad productiva y balanceo de planta",
+        "Administración de cuellos de botella (Teoría de restricciones)",
+        "Lean Manufacturing: técnicas de mejora continua (5S, Kaizen, SMED, TPM, Kanban)"
+      ]
+    },
+    {
+      "tema": "Sistemas de gestión de calidad aeroespacial",
+      "subtemas": [
+        "Normativas AS9100, AS9110 y AS9120",
+        "Certificaciones NADCAP para procesos especiales",
+        "Herramientas básicas de calidad: SPC, gráficos de control, FMEA"
+      ]
+    },
+    {
+      "tema": "Requisitos regulatorios en manufactura aeroespacial",
+      "subtemas": [
+        "Alcance de regulaciones DGAC, FAA, EASA",
+        "Análisis y gestión de requisitos ITAR y EAR",
+        "Trazabilidad y gestión documental electrónica (PLM/ERP)"
+      ]
+    },
+    {
+      "tema": "Gestión de proyectos bajo estándares aeroespaciales",
+      "subtemas": [
+        "Metodología AS9102: Primera Inspección del Artículo (FAI)",
+        "Planificación avanzada de calidad del producto (AS9145 - APQP)",
+        "Gestión integrada de proyectos con ERP/PLM"
+      ]
+    }
+  ],
+  "metodologia": [
+    {
+      "consecutivo": 1,
+      "metodologia": "Recibirán clases magistrales con material audiovisual y discusión en grupo sobre las particularidades de la manufactura en la cadena de valor aeroespacial."
+    },
+    {
+      "consecutivo": 2,
+      "metodologia": "Desarrollarán ejercicios prácticos de programación de producción, análisis de capacidad y secuenciamiento de procesos."
+    },
+    {
+      "consecutivo": 3,
+      "metodologia": "Implementarán actividades prácticas para aplicar conceptos de Lean Manufacturing, gestión de calidad y aseguramiento de procesos según estándares AS9100, AS9110, AS9120 y NADCAP."
+    },
+    {
+      "consecutivo": 4,
+      "metodologia": "Realizarán trabajos en equipo sobre casos integradores que incluyan análisis de requisitos regulatorios (DGAC, FAA, EASA, ITAR, EAR), elaboración de documentos de calidad (FAI-AS9102, APQP-AS9145) y propuestas de mejora continua."
+    },
+    {
+      "consecutivo": 5,
+      "metodologia": "Presentarán informes técnicos y exposiciones orales para demostrar el dominio integral del contenido del curso, con énfasis en la aplicación efectiva de la gestión industrial, calidad y regulaciones específicas del sector aeroespacial."
+    }
+  ],
+  "evaluacion": [
+    {
+      "tipoEval": 1
+    }
+  ],
+  "bibliografia": [
+    {
+      "bibtex": [
+        "womack2003lean",
+        "SAE-AS9100",
+        "SAE-AS9110",
+        "SAE-AS9120",
+        "SAE-AS9102",
+        "SAE-AS9145",
+        "NADCAP",
+        "FAA-EASA",
+        "ITAR-EAR"
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "profesores": [
+        "VJH0"
+      ]
+    }
+  ],
+  "atributos": [],
+  "relaciones": [
+    {
+      "antes": [
+        "EE0701",
+        "EE0602",
+        "EE6801"
+      ],
+      "despues": []
+    }
+  ],
+  "equivalencias": [
+    {
+      "codigo": "EE7203",
+      "nombre": ""
+    }
+  ]
+}
