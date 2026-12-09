@@ -165,7 +165,7 @@ def export_ii(src, course):
     theoretical = d["tipo"] == "0"
     out.append("De conformidad con el artículo 78 del Reglamento del Régimen Enseñanza-Aprendizaje del Instituto Tecnológico de Costa Rica y sus Reformas, en este curso la persona estudiante " + ("tiene derecho a presentar un examen de reposición si su nota luego de redondeo es 60 o 65." if theoretical else "no tiene derecho a presentar un examen de reposición."))
     keys = ids(src.one("cursos_bibtex", course)["bibtex"])
-    out += ["### 7. Bibliografía", src.references(keys), export_faculty(src, course)]
+    out += ["### 7. Bibliografía", src.references(keys), export_faculty(src, course).rstrip()]
     return "\n\n".join(out) + "\n"
 
 
@@ -187,7 +187,8 @@ def refresh_faculty(part_ii, faculty):
     start = headings[0].start()
     following = re.search(r"(?m)^### \d+\. ", part_ii[headings[0].end():])
     end = headings[0].end() + following.start() if following else len(part_ii)
-    return part_ii[:start] + faculty.rstrip() + "\n\n" + part_ii[end:]
+    separator = "\n\n" if part_ii[end:] else "\n"
+    return part_ii[:start] + faculty.rstrip() + separator + part_ii[end:]
 
 
 def source_metadata(src, course):
