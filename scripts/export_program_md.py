@@ -165,12 +165,29 @@ def export_ii(src, course):
     theoretical = d["tipo"] == "0"
     out.append("De conformidad con el artículo 78 del Reglamento del Régimen Enseñanza-Aprendizaje del Instituto Tecnológico de Costa Rica y sus Reformas, en este curso la persona estudiante " + ("tiene derecho a presentar un examen de reposición si su nota luego de redondeo es 60 o 65." if theoretical else "no tiene derecho a presentar un examen de reposición."))
     keys = ids(src.one("cursos_bibtex", course)["bibtex"])
-    out += ["### 7. Bibliografía", src.references(keys), "### 8. Persona docente"]
+    out += ["### 7. Bibliografía", src.references(keys), export_faculty(src, course)]
+    return "\n\n".join(out) + "\n"
+
+
+def export_faculty(src, course):
+    """Only the operational teaching team, without profile/contact details."""
+    out = ["### 8. Persona docente"]
     reference_codes = ids(src.one("cursos_profes", course)["profesores"])
     team = src.faculty.team(course, reference_codes)
     out.append(team_description(team))
     out.append("\n".join('- ' + display_name(person) for person in team['personas']) or 'Por definir.')
     return "\n\n".join(out) + "\n"
+
+
+def refresh_faculty(part_ii, faculty):
+    """Replace section 8 only; retain every byte outside that section."""
+    headings = list(re.finditer(r"(?m)^### 8\. Persona docente\s*$", part_ii))
+    if len(headings) != 1:
+        raise ValueError("Local Part II must have exactly one '### 8. Persona docente' heading")
+    start = headings[0].start()
+    following = re.search(r"(?m)^### \d+\. ", part_ii[headings[0].end():])
+    end = headings[0].end() + following.start() if following else len(part_ii)
+    return part_ii[:start] + faculty.rstrip() + "\n\n" + part_ii[end:]
 
 
 def source_metadata(src, course):
@@ -221,6 +238,7 @@ def main():
     parser.add_argument("--profes-dir", type=Path, help="Faculty checkout; defaults to sibling profes, then published data")
     parser.add_argument("--course-dir", type=Path, help="Refresh one course checkout; preserve local Part II")
     parser.add_argument("--reset-part-ii", action="store_true", help="Explicitly replace local Part II from central JSON")
+    parser.add_argument("--refresh-faculty", action="store_true", help="Refresh only section 8 from current faculty agreements; preserve other local operational sections")
     parser.add_argument("--check", action="store_true", help="Check without writing")
     args = parser.parse_args()
     args.part = args.part or ("I" if args.course_dir else "both")
@@ -235,10 +253,13 @@ def main():
         parser.error("Select course IDs; --course-dir requires exactly one")
     if args.reset_part_ii and (not args.course_dir or args.part == "I"):
         parser.error("--reset-part-ii requires --course-dir and --part II or both")
+    if args.refresh_faculty and (not args.course_dir or args.reset_part_ii or args.part == "I"):
+        parser.error("--refresh-faculty requires --course-dir and --part II or both, without --reset-part-ii")
     pending = []
     for course in ids_to_export:
         part_i = export_i(src, course) if args.part != "II" else None
-        part_ii = export_ii(src, course) if args.part != "I" else None
+        part_ii = export_ii(src, course) if args.part != "I" and not args.refresh_faculty else None
+        faculty = export_faculty(src, course) if args.refresh_faculty else None
         meta = source_metadata(src, course)
         if args.course_dir:
             target = args.course_dir / "program"
@@ -254,6 +275,8 @@ def main():
                 if not expected or digest(old_i.encode()) != expected:
                     raise ValueError("Local Part I does not match its baseline; resolve edits before refresh")
             else:
+                if args.refresh_faculty:
+                    raise ValueError("Initialize both program parts before refreshing faculty")
                 if args.part != "both":
                     raise ValueError("Initialize a new local program with --part both")
                 old_i, old_ii = "", ""
@@ -261,11 +284,13 @@ def main():
                 raise ValueError("Target course identity does not match")
             new_i = part_i if part_i is not None else old_i
             new_ii = part_ii if existing is None or args.reset_part_ii else old_ii
+            if args.refresh_faculty:
+                new_ii = refresh_faculty(old_ii, faculty)
             updated = new_i + MARKER + new_ii
             if args.check:
                 if existing != updated:
                     raise ValueError("Local program differs from the requested export")
-                print(f"PASS: {course}; local Part II preserved")
+                print(f"PASS: {course}; " + ("faculty current; other local sections preserved" if args.refresh_faculty else "local Part II preserved"))
                 continue
             if part_i is not None:
                 old_meta.update(meta)
@@ -273,8 +298,10 @@ def main():
                 old_meta.setdefault("protected_prefix_sha256", digest(new_i.encode()))
             if existing is None or args.reset_part_ii:
                 old_meta["part_ii_seed"] = meta
+            if args.refresh_faculty:
+                old_meta["faculty_refresh"] = meta
             pending += [(path, updated), (baseline_path, json.dumps(old_meta, ensure_ascii=False, indent=2) + "\n")]
-            print(f"{course}: Part II " + ("seeded/reset explicitly" if existing is None or args.reset_part_ii else "preserved"))
+            print(f"{course}: Part II " + ("faculty refreshed; other sections preserved" if args.refresh_faculty else "seeded/reset explicitly" if existing is None or args.reset_part_ii else "preserved"))
         else:
             filename, content = central_program(src, course, part_i, part_ii, meta, args.part)
             path = args.output_dir / filename

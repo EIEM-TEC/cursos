@@ -57,3 +57,9 @@ publication, or institutional approval.
 - `EE0305-Transductores` aligns delivery to EE0305; no automatic synchronization exists.
 - Historical consumers in `profes` and `transicion` still point to `CLIE`;
   review their baseline before proposing a source change.
+
+## Faculty-only local refresh
+
+`export_program_md.py --course-dir PATH --part II --refresh-faculty` updates
+only section 8, preserving all other local content and the protected Part I.
+The faculty owner remains profes; agreement period/status must stay visible.

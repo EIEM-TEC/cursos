@@ -65,6 +65,31 @@ class ExportChecks(unittest.TestCase):
         self.assertTrue(self.text().startswith("# EE0305"))
         self.assertEqual(self.text().count(export.MARKER), 1)
 
+    def test_faculty_refresh_preserves_local_sections_and_part_i(self):
+        path = self.program / "program.md"
+        before_team = self.local + "\n### 8. Persona docente\n\nOld Teacher\n\n"
+        after_team = "### 9. Notas locales\n\nKeep these semester notes.\n"
+        path.write_text(self.first + export.MARKER + before_team + after_team, encoding="utf-8")
+        self.run_export("--part", "II", "--refresh-faculty")
+        actual_i, actual_ii = self.text().split(export.MARKER)
+        self.assertEqual(actual_i, self.first)
+        self.assertTrue(actual_ii.startswith(self.local + "\n"))
+        self.assertTrue(actual_ii.endswith(after_team))
+        self.assertNotIn("Old Teacher", actual_ii)
+        self.assertIn("Equipo docente en definición", actual_ii)
+        self.assertIn("I semestre de 2027", actual_ii)
+        self.assertNotIn("**Correo:**", actual_ii)
+        saved = {p.name: p.read_bytes() for p in self.program.iterdir()}
+        self.run_export("--part", "II", "--refresh-faculty", "--check")
+        self.assertEqual(saved, {p.name: p.read_bytes() for p in self.program.iterdir()})
+        self.run_export("--part", "II", "--refresh-faculty")
+        self.assertEqual(path.read_bytes(), saved['program.md'])
+
+    def test_faculty_refresh_missing_heading_does_not_write(self):
+        before = {p.name: p.read_bytes() for p in self.program.iterdir()}
+        self.run_export("--part", "II", "--refresh-faculty", success=False)
+        self.assertEqual(before, {p.name: p.read_bytes() for p in self.program.iterdir()})
+
     def test_central_export_combines_both_parts_and_matches_pdf_basename(self):
         target = self.course / "central"
         command = [sys.executable, str(export.ROOT / "scripts/export_program_md.py"), "EE0305", "--output-dir", str(target)]

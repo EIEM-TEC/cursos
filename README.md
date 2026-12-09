@@ -281,3 +281,19 @@ específicos leen directamente los JSON o los dos CSV según necesiten.
 - `gen_programa_resumen.py` y los CSV de resumen.
 - `malla_MI.*`, `cursos_malla_MI.csv` y `proc_req_MI.py`.
 - `proc_descrip.py`, porque depende de un archivo inexistente y no tiene salidas activas.
+
+## Actualizar docentes de un programa local sin reiniciar la II parte
+
+Los equipos se resuelven desde profes/asignaciones_docentes.json. No copie sus
+asignaciones a los JSON curriculares como una segunda fuente de período.
+
+```powershell
+python scripts/export_program_md.py EE0305 --course-dir ../EE0305-Transductores --part II --refresh-faculty
+python scripts/export_program_md.py EE0305 --course-dir ../EE0305-Transductores --part II --refresh-faculty --check
+```
+
+Solo cambia la sección 8. Las demás secciones locales y la I parte se conservan.
+El comando es explícito: refresh normal sigue preservando toda la II parte.
+Una sección docente ausente/duplicada, una I parte alterada o un curso sin
+inicializar producen error sin escribir. Los acuerdos en definición se muestran
+como provisionales; no se exportan contactos ni expedientes de CV.
